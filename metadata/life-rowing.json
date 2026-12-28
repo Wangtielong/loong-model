@@ -1,0 +1,43 @@
+{
+  "id": "life-rowing",
+  "family": 77,
+  "name": "水阻划船器",
+  "category": "健身",
+  "label": "",
+  "variant": null,
+  "file": "../models/life-rowing.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.502,
+    "depth": 2.099,
+    "height": 0.486
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "life-rowing",
+    "水阻划船器",
+    "健身"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.243,
+      0
+    ],
+    "size": [
+      0.502,
+      0.486,
+      2.099
+    ]
+  },
+  "triangles": 2044,
+  "bytes": 51772,
+  "actions": 0,
+  "collection": "residence",
+  "placement": "floor"
+}

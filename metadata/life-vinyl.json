@@ -1,0 +1,43 @@
+{
+  "id": "life-vinyl",
+  "family": 70,
+  "name": "独立黑胶唱机",
+  "category": "影音琴房",
+  "label": "",
+  "variant": null,
+  "file": "../models/life-vinyl.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.472,
+    "depth": 0.46892,
+    "height": 0.43408
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "life-vinyl",
+    "独立黑胶唱机",
+    "影音琴房"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.21704,
+      0
+    ],
+    "size": [
+      0.472,
+      0.43408,
+      0.46892
+    ]
+  },
+  "triangles": 3096,
+  "bytes": 85004,
+  "actions": 0,
+  "collection": "residence",
+  "placement": "countertop"
+}

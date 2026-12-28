@@ -1,0 +1,43 @@
+{
+  "id": "life-pit",
+  "family": 96,
+  "name": "环边火盆",
+  "category": "露台",
+  "label": "",
+  "variant": null,
+  "file": "../models/life-pit.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.312,
+    "depth": 1.312,
+    "height": 0.386
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "life-pit",
+    "环边火盆",
+    "露台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.193,
+      0
+    ],
+    "size": [
+      1.312,
+      0.386,
+      1.312
+    ]
+  },
+  "triangles": 4288,
+  "bytes": 80676,
+  "actions": 0,
+  "collection": "residence",
+  "placement": "floor"
+}

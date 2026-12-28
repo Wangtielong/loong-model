@@ -1,0 +1,43 @@
+{
+  "id": "isle-twin",
+  "family": 174,
+  "name": "高低双盆洗涤岛",
+  "category": "岛台",
+  "label": "",
+  "variant": null,
+  "file": "../models/isle-twin.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2.185,
+    "depth": 0.906,
+    "height": 1.261
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "isle-twin",
+    "高低双盆洗涤岛",
+    "岛台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.6305,
+      0
+    ],
+    "size": [
+      2.185,
+      1.261,
+      0.906
+    ]
+  },
+  "triangles": 11316,
+  "bytes": 463820,
+  "actions": 8,
+  "collection": "islands",
+  "tier": "中定"
+}

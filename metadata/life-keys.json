@@ -1,0 +1,43 @@
+{
+  "id": "life-keys",
+  "family": 69,
+  "name": "双层电子琴架",
+  "category": "影音琴房",
+  "label": "",
+  "variant": null,
+  "file": "../models/life-keys.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.178,
+    "depth": 0.549,
+    "height": 1.003
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "life-keys",
+    "双层电子琴架",
+    "影音琴房"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.5015,
+      0
+    ],
+    "size": [
+      1.178,
+      1.003,
+      0.549
+    ]
+  },
+  "triangles": 15512,
+  "bytes": 294880,
+  "actions": 0,
+  "collection": "residence",
+  "placement": "floor"
+}

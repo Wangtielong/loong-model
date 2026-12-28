@@ -1,0 +1,43 @@
+{
+  "id": "life-spring",
+  "family": 78,
+  "name": "滑床普拉提器",
+  "category": "健身",
+  "label": "",
+  "variant": null,
+  "file": "../models/life-spring.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.742,
+    "depth": 2.43,
+    "height": 0.794
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "life-spring",
+    "滑床普拉提器",
+    "健身"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.397,
+      0
+    ],
+    "size": [
+      0.742,
+      0.794,
+      2.43
+    ]
+  },
+  "triangles": 4288,
+  "bytes": 117688,
+  "actions": 0,
+  "collection": "residence",
+  "placement": "floor"
+}

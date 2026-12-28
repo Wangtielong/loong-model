@@ -1,0 +1,40 @@
+{
+  "id": "bar-stool",
+  "family": 13,
+  "name": "吧椅",
+  "category": "餐厅",
+  "label": "",
+  "variant": null,
+  "file": "../models/bar-stool.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.47944,
+    "depth": 0.46959,
+    "height": 0.974
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "bar-stool",
+    "吧椅"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.487,
+      0
+    ],
+    "size": [
+      0.47944,
+      0.974,
+      0.46959
+    ]
+  },
+  "triangles": 5520,
+  "bytes": 109240,
+  "actions": 0
+}

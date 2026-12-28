@@ -1,0 +1,45 @@
+{
+  "id": "sofa-four",
+  "family": 1,
+  "name": "直排沙发",
+  "category": "客厅",
+  "label": "四人",
+  "variant": "four",
+  "file": "../models/sofa-four.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 3.88547,
+    "depth": 1.01082,
+    "height": 0.85677
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "sofa",
+    "直排沙发"
+  ],
+  "collision": {
+    "type": "compound-box",
+    "boxes": [
+      {
+        "center": [
+          0,
+          0.428385,
+          0
+        ],
+        "size": [
+          3.88547,
+          0.85677,
+          1.01082
+        ]
+      }
+    ]
+  },
+  "triangles": 10416,
+  "bytes": 190104,
+  "seatCount": 4,
+  "sideViewedFromFront": null
+}

@@ -1,0 +1,40 @@
+{
+  "id": "court-banquet",
+  "family": 54,
+  "name": "六席转盘圆桌",
+  "category": "餐厅",
+  "label": "",
+  "variant": null,
+  "file": "../models/court-banquet.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.38,
+    "depth": 1.38,
+    "height": 1.01464
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "court-banquet",
+    "六席转盘圆桌"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.50732,
+      0
+    ],
+    "size": [
+      1.38,
+      1.01464,
+      1.38
+    ]
+  },
+  "triangles": 15936,
+  "bytes": 316592,
+  "actions": 1
+}

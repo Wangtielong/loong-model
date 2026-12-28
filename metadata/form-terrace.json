@@ -1,0 +1,42 @@
+{
+  "id": "form-terrace",
+  "family": 147,
+  "name": "阶台茶几",
+  "category": "茶几",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-terrace.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.3435,
+    "depth": 0.671,
+    "height": 0.405
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-terrace",
+    "阶台茶几",
+    "茶几"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.2025,
+      0
+    ],
+    "size": [
+      1.3435,
+      0.405,
+      0.671
+    ]
+  },
+  "triangles": 10400,
+  "bytes": 196172,
+  "actions": 0,
+  "collection": "classics"
+}

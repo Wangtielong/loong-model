@@ -1,0 +1,42 @@
+{
+  "id": "form-pivot",
+  "family": 112,
+  "name": "双片旋座椅",
+  "category": "休闲椅",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-pivot.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.733,
+    "depth": 0.7446,
+    "height": 0.88587
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-pivot",
+    "双片旋座椅",
+    "休闲椅"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.442935,
+      0
+    ],
+    "size": [
+      0.733,
+      0.88587,
+      0.7446
+    ]
+  },
+  "triangles": 13216,
+  "bytes": 244128,
+  "actions": 1,
+  "collection": "classics"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "life-grand",
+  "family": 67,
+  "name": "小型三角钢琴",
+  "category": "影音琴房",
+  "label": "",
+  "variant": null,
+  "file": "../models/life-grand.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.47,
+    "depth": 1.62703,
+    "height": 1.09988
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "life-grand",
+    "小型三角钢琴",
+    "影音琴房"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.54994,
+      0
+    ],
+    "size": [
+      1.47,
+      1.09988,
+      1.62703
+    ]
+  },
+  "triangles": 13160,
+  "bytes": 325748,
+  "actions": 0,
+  "collection": "residence",
+  "placement": "floor"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "form-fan",
+  "family": 118,
+  "name": "扇骨餐椅",
+  "category": "餐椅",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-fan.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.56683,
+    "depth": 0.52047,
+    "height": 0.89997
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-fan",
+    "扇骨餐椅",
+    "餐椅"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.449985,
+      0
+    ],
+    "size": [
+      0.56683,
+      0.89997,
+      0.52047
+    ]
+  },
+  "triangles": 4392,
+  "bytes": 94360,
+  "actions": 0,
+  "collection": "classics"
+}

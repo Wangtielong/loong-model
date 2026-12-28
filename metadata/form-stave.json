@@ -1,0 +1,42 @@
+{
+  "id": "form-stave",
+  "family": 107,
+  "name": "弧排木梳椅",
+  "category": "休闲椅",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-stave.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.7575,
+    "depth": 0.69048,
+    "height": 0.80085
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-stave",
+    "弧排木梳椅",
+    "休闲椅"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.400425,
+      0
+    ],
+    "size": [
+      0.7575,
+      0.80085,
+      0.69048
+    ]
+  },
+  "triangles": 6560,
+  "bytes": 134320,
+  "actions": 0,
+  "collection": "classics"
+}

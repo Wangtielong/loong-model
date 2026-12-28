@@ -1,0 +1,43 @@
+{
+  "id": "ritual-glass",
+  "family": 200,
+  "name": "倒挂杯架酒台",
+  "category": "酒吧",
+  "label": "",
+  "variant": null,
+  "file": "../models/ritual-glass.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.025,
+    "depth": 0.41,
+    "height": 1.864
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "ritual-glass",
+    "倒挂杯架酒台",
+    "酒吧"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.932,
+      0
+    ],
+    "size": [
+      1.025,
+      1.864,
+      0.41
+    ]
+  },
+  "triangles": 4760,
+  "bytes": 92828,
+  "actions": 2,
+  "collection": "studio",
+  "placement": "floor"
+}

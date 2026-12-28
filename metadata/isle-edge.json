@@ -1,0 +1,43 @@
+{
+  "id": "isle-edge",
+  "family": 167,
+  "name": "斜板悬挑中岛",
+  "category": "岛台",
+  "label": "",
+  "variant": null,
+  "file": "../models/isle-edge.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2.84,
+    "depth": 0.985,
+    "height": 1.067
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "isle-edge",
+    "斜板悬挑中岛",
+    "岛台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.5335,
+      0
+    ],
+    "size": [
+      2.84,
+      1.067,
+      0.985
+    ]
+  },
+  "triangles": 6404,
+  "bytes": 195952,
+  "actions": 2,
+  "collection": "islands",
+  "tier": "高定"
+}

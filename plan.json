@@ -1,0 +1,509 @@
+[
+  {
+    "x": -4.24,
+    "z": -2.02,
+    "gap": 0.43,
+    "ids": [
+      "sofa-four",
+      "sofa-double",
+      "armchair"
+    ]
+  },
+  {
+    "x": -4.24,
+    "z": 0.17,
+    "gap": 0.42,
+    "ids": [
+      "sofa-triple",
+      "sculptural",
+      "lounge"
+    ]
+  },
+  {
+    "x": -4.24,
+    "z": 3.08,
+    "gap": 0.46,
+    "ids": [
+      "sectional-chaise-left",
+      "sectional-chaise-right",
+      "side-table"
+    ]
+  },
+  {
+    "x": -4.24,
+    "z": 6.78,
+    "gap": 0.46,
+    "ids": [
+      "sectional-corner-left",
+      "sectional-corner-right"
+    ]
+  },
+  {
+    "x": -4.24,
+    "z": -4.02,
+    "gap": 0.46,
+    "ids": [
+      "storage-tv",
+      "storage-sideboard",
+      "vase",
+      "books"
+    ]
+  },
+  {
+    "x": -1.82,
+    "z": 7.97,
+    "gap": 0.46,
+    "ids": [
+      "nesting",
+      "organic"
+    ]
+  },
+  {
+    "x": 4.12,
+    "z": -1.69,
+    "gap": 0.46,
+    "ids": [
+      "tree"
+    ]
+  },
+  {
+    "x": 3.76,
+    "z": 0.8,
+    "gap": 0.46,
+    "ids": [
+      "floor-lamp"
+    ]
+  },
+  {
+    "x": 3.98,
+    "z": 2.56,
+    "gap": 0.46,
+    "ids": [
+      "table-lamp"
+    ]
+  },
+  {
+    "x": 3.6,
+    "z": 5.62,
+    "gap": 0.46,
+    "ids": [
+      "pendant"
+    ]
+  },
+  {
+    "x": 5.95,
+    "z": -2.21,
+    "gap": 0.46,
+    "ids": [
+      "island-1800",
+      "island-2400",
+      "island-3000"
+    ]
+  },
+  {
+    "x": 5.9,
+    "z": -0.21,
+    "gap": 0.46,
+    "ids": [
+      "dining-long-2400",
+      "dining-long-2000",
+      "dining-long-1600"
+    ]
+  },
+  {
+    "x": 5.52,
+    "z": 2.44,
+    "gap": 0.46,
+    "ids": [
+      "dining-round-1800",
+      "dining-round-1500",
+      "dining-round-1200"
+    ]
+  },
+  {
+    "x": 5.44,
+    "z": 4.1,
+    "gap": 0.46,
+    "ids": [
+      "dining-chair",
+      "spindle-chair",
+      "bar-stool"
+    ]
+  },
+  {
+    "x": -12.54,
+    "z": -3.53,
+    "gap": 0.46,
+    "ids": [
+      "vanity-1500",
+      "vanity-1200",
+      "vanity-1000",
+      "stool",
+      "bedside"
+    ]
+  },
+  {
+    "x": -12.54,
+    "z": -0.45,
+    "gap": 0.37,
+    "ids": [
+      "door-flush",
+      "door-groove",
+      "door-pull",
+      "door-frame",
+      "door-vitrine",
+      "door-reed"
+    ]
+  },
+  {
+    "x": -12.54,
+    "z": 2.68,
+    "gap": 0.37,
+    "ids": [
+      "door-louvre",
+      "door-line",
+      "door-split",
+      "door-relief",
+      "door-fold",
+      "door-screen"
+    ]
+  },
+  {
+    "x": -9.78,
+    "z": 6.61,
+    "gap": 0.46,
+    "ids": [
+      "bed-1800"
+    ]
+  },
+  {
+    "x": -12.54,
+    "z": 8.02,
+    "gap": 0.46,
+    "ids": [
+      "bed-bench-1800",
+      "bed-bench-1500",
+      "bed-bench-1200"
+    ]
+  },
+  {
+    "x": -12.54,
+    "z": -12.4,
+    "gap": 0.46,
+    "ids": [
+      "design-pier",
+      "design-gallery",
+      "design-portal",
+      "design-entry",
+      "design-bureau"
+    ]
+  },
+  {
+    "x": -12.54,
+    "z": -9.17,
+    "gap": 0.39,
+    "ids": [
+      "design-pantry",
+      "design-bar",
+      "design-tea",
+      "design-case",
+      "design-grid",
+      "design-center"
+    ]
+  },
+  {
+    "x": -12.54,
+    "z": -5.83,
+    "gap": 0.46,
+    "ids": [
+      "design-media",
+      "design-book",
+      "design-floating",
+      "design-low",
+      "design-buffet"
+    ]
+  },
+  {
+    "x": -12.54,
+    "z": 11.19,
+    "gap": 0.4,
+    "ids": [
+      "bookcase",
+      "storage-wardrobe",
+      "storage-entry"
+    ]
+  },
+  {
+    "x": -12.54,
+    "z": 13.11,
+    "gap": 0.46,
+    "ids": [
+      "desk-1800",
+      "desk-1500",
+      "desk-1200",
+      "office-chair"
+    ]
+  },
+  {
+    "x": -12.54,
+    "z": 15,
+    "gap": 0.46,
+    "ids": [
+      "console-2000",
+      "console-1600",
+      "console-1200"
+    ]
+  },
+  {
+    "x": -12.54,
+    "z": 16.27,
+    "gap": 0.46,
+    "ids": [
+      "entry-bench-1200",
+      "entry-bench-1000",
+      "entry-bench-800"
+    ]
+  },
+  {
+    "x": -4.6,
+    "z": 16.12,
+    "gap": 0.4,
+    "ids": [
+      "curtain-4800",
+      "curtain-3600",
+      "curtain-2400"
+    ]
+  },
+  {
+    "x": -4.33,
+    "z": 11.76,
+    "gap": 0.4,
+    "ids": [
+      "curtain-1800",
+      "blind-roller",
+      "blind-roman",
+      "blind-sheer"
+    ]
+  },
+  {
+    "x": 7.65,
+    "z": 16.8,
+    "gap": 0.46,
+    "ids": [
+      "rug-1600",
+      "rug-2000",
+      "rug-2400"
+    ]
+  },
+  {
+    "x": 3.77,
+    "z": 7.62,
+    "gap": 0.46,
+    "ids": [
+      "screen-1800",
+      "screen-1400",
+      "screen-1000",
+      "shower"
+    ]
+  },
+  {
+    "x": 3.77,
+    "z": 9.21,
+    "gap": 0.46,
+    "ids": [
+      "basin-cabinet-1600",
+      "basin-cabinet-1200",
+      "basin-cabinet-800",
+      "washbasin"
+    ]
+  },
+  {
+    "x": 3.77,
+    "z": 10.86,
+    "gap": 0.46,
+    "ids": [
+      "bathtub-1900",
+      "bathtub-1700",
+      "bathtub-1500",
+      "toilet",
+      "wall-wc"
+    ]
+  },
+  {
+    "x": 5.6,
+    "z": -6.18,
+    "gap": 0.46,
+    "ids": [
+      "kitchen-3000",
+      "kitchen-2400",
+      "kitchen-1800"
+    ]
+  },
+  {
+    "x": 5.6,
+    "z": -4.79,
+    "gap": 0.46,
+    "ids": [
+      "sink",
+      "cooktop",
+      "oven"
+    ]
+  },
+  {
+    "x": 10.83,
+    "z": -4.34,
+    "gap": 0.46,
+    "ids": [
+      "fridge",
+      "laundry"
+    ]
+  },
+  {
+    "x": -22.145,
+    "z": -12.52,
+    "gap": 0.42,
+    "ids": [
+      "home-corner",
+      "home-post",
+      "home-track",
+      "home-shoerack",
+      "home-baskets",
+      "home-long",
+      "home-double"
+    ]
+  },
+  {
+    "x": -22.49,
+    "z": -9.25,
+    "gap": 0.42,
+    "ids": [
+      "home-sliding",
+      "home-hinged",
+      "home-trouser",
+      "home-tray",
+      "home-hutch",
+      "home-showcase",
+      "home-bookcase"
+    ]
+  },
+  {
+    "x": -21.89,
+    "z": -6.34,
+    "gap": 0.42,
+    "ids": [
+      "home-growth",
+      "home-file",
+      "home-glass",
+      "home-archive",
+      "home-fold",
+      "home-top",
+      "home-chest"
+    ]
+  },
+  {
+    "x": -23.33,
+    "z": -4.36,
+    "gap": 0.42,
+    "ids": [
+      "home-small",
+      "home-toys",
+      "home-box",
+      "home-media",
+      "home-sideboard",
+      "home-wall",
+      "home-upper"
+    ]
+  },
+  {
+    "x": -19.69,
+    "z": -2.65,
+    "gap": 0.42,
+    "ids": [
+      "home-bench",
+      "home-flip",
+      "home-shoe",
+      "home-thin",
+      "home-grid",
+      "home-rolling"
+    ]
+  },
+  {
+    "x": -21.85,
+    "z": 0.46,
+    "gap": 0.42,
+    "ids": [
+      "kitchen-pantry",
+      "kitchen-appliances",
+      "kitchen-fridge",
+      "utility-tower",
+      "utility-washer",
+      "utility-outdoor",
+      "utility-rack",
+      "utility-store"
+    ]
+  },
+  {
+    "x": -21.54,
+    "z": 2.75,
+    "gap": 0.42,
+    "ids": [
+      "bath-linen",
+      "bath-mirror",
+      "bath-washstand",
+      "bath-doors",
+      "bath-vanity",
+      "utility-bridge",
+      "utility-hamper",
+      "utility-sink"
+    ]
+  },
+  {
+    "x": -23.32,
+    "z": 4.46,
+    "gap": 0.42,
+    "ids": [
+      "utility-drying",
+      "kitchen-wall",
+      "kitchen-lift",
+      "kitchen-corner-wall",
+      "kitchen-vent",
+      "kitchen-frame",
+      "kitchen-shutter",
+      "kitchen-corner",
+      "kitchen-blind"
+    ]
+  },
+  {
+    "x": -22.18,
+    "z": 6.35,
+    "gap": 0.42,
+    "ids": [
+      "kitchen-base",
+      "kitchen-drawers",
+      "kitchen-pullout",
+      "kitchen-sink",
+      "kitchen-recycling",
+      "kitchen-worktop",
+      "kitchen-baskets",
+      "kitchen-hob",
+      "kitchen-oven"
+    ]
+  },
+  {
+    "x": -12.54,
+    "z": 9.41,
+    "gap": 0.63,
+    "ids": [
+      "court-wardrobe",
+      "court-dresser"
+    ]
+  },
+  {
+    "x": 12.4,
+    "z": 2.44,
+    "gap": 0.6,
+    "ids": [
+      "court-banquet"
+    ]
+  }
+]

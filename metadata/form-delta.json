@@ -1,0 +1,42 @@
+{
+  "id": "form-delta",
+  "family": 145,
+  "name": "三角玻璃茶几",
+  "category": "茶几",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-delta.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.41233,
+    "depth": 1.08643,
+    "height": 0.42605
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-delta",
+    "三角玻璃茶几",
+    "茶几"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.213025,
+      0
+    ],
+    "size": [
+      1.41233,
+      0.42605,
+      1.08643
+    ]
+  },
+  "triangles": 9744,
+  "bytes": 177912,
+  "actions": 0,
+  "collection": "classics"
+}

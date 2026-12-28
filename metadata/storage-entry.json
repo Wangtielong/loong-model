@@ -1,0 +1,86 @@
+{
+  "id": "storage-entry",
+  "family": 27,
+  "name": "组合收纳柜",
+  "category": "书房与玄关",
+  "label": "玄关柜",
+  "variant": "entry",
+  "file": "../models/storage-entry.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2,
+    "depth": 0.4,
+    "height": 2.25
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "regenerate",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "storage",
+    "组合收纳柜"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      1.125,
+      0
+    ],
+    "size": [
+      2,
+      2.25,
+      0.4
+    ]
+  },
+  "triangles": 12600,
+  "bytes": 239032,
+  "actions": 10,
+  "config": {
+    "type": "entry",
+    "width": 2000,
+    "height": 2250,
+    "depth": 400,
+    "bays": [
+      "door",
+      "niche",
+      "niche",
+      "door"
+    ]
+  },
+  "modules": [
+    {
+      "id": "bay-entry",
+      "layout": "door",
+      "width": 500,
+      "height": 2250,
+      "depth": 400,
+      "base": 0
+    },
+    {
+      "id": "bay-entry",
+      "layout": "niche",
+      "width": 500,
+      "height": 2250,
+      "depth": 400,
+      "base": 0
+    },
+    {
+      "id": "bay-entry",
+      "layout": "niche",
+      "width": 500,
+      "height": 2250,
+      "depth": 400,
+      "base": 0
+    },
+    {
+      "id": "bay-entry",
+      "layout": "door",
+      "width": 500,
+      "height": 2250,
+      "depth": 400,
+      "base": 0
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "ritual-hifi",
+  "family": 206,
+  "name": "双表萃取机",
+  "category": "小电器",
+  "label": "",
+  "variant": null,
+  "file": "../models/ritual-hifi.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.396,
+    "depth": 0.56881,
+    "height": 0.4165
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "ritual-hifi",
+    "双表萃取机",
+    "小电器"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.20825,
+      0
+    ],
+    "size": [
+      0.396,
+      0.4165,
+      0.56881
+    ]
+  },
+  "triangles": 4008,
+  "bytes": 82432,
+  "actions": 0,
+  "collection": "studio",
+  "placement": "countertop"
+}

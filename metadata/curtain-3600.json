@@ -1,0 +1,41 @@
+{
+  "id": "curtain-3600",
+  "family": 44,
+  "name": "褶皱窗帘",
+  "category": "灯具与软装",
+  "label": "3.6 米",
+  "variant": 3.6,
+  "file": "../models/curtain-3600.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 3.6,
+    "depth": 0.14793,
+    "height": 2.71
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "curtain",
+    "褶皱窗帘"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      1.355,
+      0
+    ],
+    "size": [
+      3.6,
+      2.71,
+      0.14793
+    ]
+  },
+  "triangles": 18860,
+  "bytes": 405320,
+  "actions": 2,
+  "placement": "wall"
+}

@@ -1,0 +1,104 @@
+{
+  "id": "storage-wardrobe",
+  "family": 27,
+  "name": "组合收纳柜",
+  "category": "书房与玄关",
+  "label": "衣柜",
+  "variant": "wardrobe",
+  "file": "../models/storage-wardrobe.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 3,
+    "depth": 0.6,
+    "height": 2.4
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "regenerate",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "storage",
+    "组合收纳柜"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      1.2,
+      0
+    ],
+    "size": [
+      3,
+      2.4,
+      0.6
+    ]
+  },
+  "triangles": 21600,
+  "bytes": 405008,
+  "actions": 13,
+  "config": {
+    "type": "wardrobe",
+    "width": 3000,
+    "height": 2400,
+    "depth": 600,
+    "bays": [
+      "door",
+      "door",
+      "open",
+      "drawers",
+      "door",
+      "door"
+    ]
+  },
+  "modules": [
+    {
+      "id": "bay-wardrobe",
+      "layout": "door",
+      "width": 500,
+      "height": 2400,
+      "depth": 600,
+      "base": 0
+    },
+    {
+      "id": "bay-wardrobe",
+      "layout": "door",
+      "width": 500,
+      "height": 2400,
+      "depth": 600,
+      "base": 0
+    },
+    {
+      "id": "bay-wardrobe",
+      "layout": "open",
+      "width": 500,
+      "height": 2400,
+      "depth": 600,
+      "base": 0
+    },
+    {
+      "id": "bay-wardrobe",
+      "layout": "drawers",
+      "width": 500,
+      "height": 2400,
+      "depth": 600,
+      "base": 0
+    },
+    {
+      "id": "bay-wardrobe",
+      "layout": "door",
+      "width": 500,
+      "height": 2400,
+      "depth": 600,
+      "base": 0
+    },
+    {
+      "id": "bay-wardrobe",
+      "layout": "door",
+      "width": 500,
+      "height": 2400,
+      "depth": 600,
+      "base": 0
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "console-2000",
+  "family": 25,
+  "name": "玄关端景台",
+  "category": "书房与玄关",
+  "label": "2 米",
+  "variant": 2,
+  "file": "../models/console-2000.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2,
+    "depth": 0.38,
+    "height": 0.842
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "console",
+    "玄关端景台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.421,
+      0
+    ],
+    "size": [
+      2,
+      0.842,
+      0.38
+    ]
+  },
+  "triangles": 1800,
+  "bytes": 33864,
+  "actions": 0
+}

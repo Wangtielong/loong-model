@@ -1,0 +1,42 @@
+{
+  "id": "form-sheet",
+  "family": 120,
+  "name": "折壳餐椅",
+  "category": "餐椅",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-sheet.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.5,
+    "depth": 0.51581,
+    "height": 0.86809
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-sheet",
+    "折壳餐椅",
+    "餐椅"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.434045,
+      0
+    ],
+    "size": [
+      0.5,
+      0.86809,
+      0.51581
+    ]
+  },
+  "triangles": 7952,
+  "bytes": 152004,
+  "actions": 0,
+  "collection": "classics"
+}

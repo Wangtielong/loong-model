@@ -1,0 +1,40 @@
+{
+  "id": "bathtub-1900",
+  "family": 28,
+  "name": "独立浴缸",
+  "category": "卫浴",
+  "label": "1.9 米",
+  "variant": 1.9,
+  "file": "../models/bathtub-1900.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.9,
+    "depth": 0.828,
+    "height": 0.573
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "bathtub",
+    "独立浴缸"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.2865,
+      0
+    ],
+    "size": [
+      1.9,
+      0.573,
+      0.828
+    ]
+  },
+  "triangles": 4172,
+  "bytes": 84164,
+  "actions": 1
+}

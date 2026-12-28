@@ -1,0 +1,43 @@
+{
+  "id": "isle-studio",
+  "family": 179,
+  "name": "挂轨备菜岛",
+  "category": "岛台",
+  "label": "",
+  "variant": null,
+  "file": "../models/isle-studio.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.928,
+    "depth": 0.763,
+    "height": 1.39
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "isle-studio",
+    "挂轨备菜岛",
+    "岛台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.695,
+      0
+    ],
+    "size": [
+      1.928,
+      1.39,
+      0.763
+    ]
+  },
+  "triangles": 4912,
+  "bytes": 131524,
+  "actions": 4,
+  "collection": "islands",
+  "tier": "中定"
+}

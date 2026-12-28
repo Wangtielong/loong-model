@@ -1,0 +1,43 @@
+{
+  "id": "isle-kiosk",
+  "family": 191,
+  "name": "侧挂吧台",
+  "category": "岛台",
+  "label": "",
+  "variant": null,
+  "file": "../models/isle-kiosk.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.206,
+    "depth": 1.084,
+    "height": 1.058
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "isle-kiosk",
+    "侧挂吧台",
+    "岛台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.529,
+      0
+    ],
+    "size": [
+      1.206,
+      1.058,
+      1.084
+    ]
+  },
+  "triangles": 5944,
+  "bytes": 151840,
+  "actions": 3,
+  "collection": "islands",
+  "tier": "基础"
+}

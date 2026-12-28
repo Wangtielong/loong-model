@@ -1,0 +1,42 @@
+{
+  "id": "form-stem",
+  "family": 130,
+  "name": "单柱旋转吧凳",
+  "category": "凳",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-stem.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.492,
+    "depth": 0.49289,
+    "height": 0.874
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-stem",
+    "单柱旋转吧凳",
+    "凳"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.437,
+      0
+    ],
+    "size": [
+      0.492,
+      0.874,
+      0.49289
+    ]
+  },
+  "triangles": 8944,
+  "bytes": 165768,
+  "actions": 1,
+  "collection": "classics"
+}

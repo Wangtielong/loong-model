@@ -1,0 +1,40 @@
+{
+  "id": "lounge",
+  "family": 4,
+  "name": "环抱休闲椅",
+  "category": "客厅",
+  "label": "",
+  "variant": null,
+  "file": "../models/lounge.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.88669,
+    "depth": 0.81171,
+    "height": 0.817
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "lounge",
+    "环抱休闲椅"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.4085,
+      0
+    ],
+    "size": [
+      0.88669,
+      0.817,
+      0.81171
+    ]
+  },
+  "triangles": 6640,
+  "bytes": 120988,
+  "actions": 0
+}

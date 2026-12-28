@@ -1,0 +1,20 @@
+{
+  "name": "loong-model",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "assets": "node build.mjs models && node export-units.mjs",
+    "build": "node ensure-assets.mjs && node build.mjs app",
+    "test": "npm run verify && npm run build && node check.mjs && node motion-ui-check.mjs && node motion-light-check.mjs",
+    "verify": "node ensure-assets.mjs && node freeze.mjs && node verify.mjs --strict && node verify-design.mjs && node module-check.mjs && node motion-check.mjs",
+    "test:all": "npm test && node variants-check.mjs && node collection-check.mjs && node screencheck.mjs && node look-check.mjs && node design-check.mjs"
+  },
+  "dependencies": {
+    "three": "0.183.2"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.0",
+    "playwright-core": "1.66.1"
+  },
+  "version": "1.0.0"
+}

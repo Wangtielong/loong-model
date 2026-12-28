@@ -1,0 +1,43 @@
+{
+  "id": "ritual-pair",
+  "family": 219,
+  "name": "双人对坐茶席",
+  "category": "茶室",
+  "label": "",
+  "variant": null,
+  "file": "../models/ritual-pair.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.426,
+    "depth": 1.582,
+    "height": 0.865
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "ritual-pair",
+    "双人对坐茶席",
+    "茶室"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.4325,
+      0
+    ],
+    "size": [
+      1.426,
+      0.865,
+      1.582
+    ]
+  },
+  "triangles": 5644,
+  "bytes": 114208,
+  "actions": 0,
+  "collection": "studio",
+  "placement": "floor"
+}

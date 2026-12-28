@@ -1,0 +1,43 @@
+{
+  "id": "ritual-host",
+  "family": 193,
+  "name": "围炉长茶席",
+  "category": "茶室",
+  "label": "",
+  "variant": null,
+  "file": "../models/ritual-host.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2.37,
+    "depth": 0.798,
+    "height": 1.11141
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "ritual-host",
+    "围炉长茶席",
+    "茶室"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.555705,
+      0
+    ],
+    "size": [
+      2.37,
+      1.11141,
+      0.798
+    ]
+  },
+  "triangles": 5244,
+  "bytes": 106048,
+  "actions": 0,
+  "collection": "studio",
+  "placement": "floor"
+}

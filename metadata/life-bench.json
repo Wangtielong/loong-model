@@ -1,0 +1,43 @@
+{
+  "id": "life-bench",
+  "family": 81,
+  "name": "多档哑铃凳",
+  "category": "健身",
+  "label": "",
+  "variant": null,
+  "file": "../models/life-bench.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.508,
+    "depth": 1.26564,
+    "height": 0.96704
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "life-bench",
+    "多档哑铃凳",
+    "健身"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.48352,
+      0
+    ],
+    "size": [
+      0.508,
+      0.96704,
+      1.26564
+    ]
+  },
+  "triangles": 1584,
+  "bytes": 34036,
+  "actions": 0,
+  "collection": "residence",
+  "placement": "floor"
+}

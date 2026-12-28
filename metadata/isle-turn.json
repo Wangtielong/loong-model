@@ -1,0 +1,43 @@
+{
+  "id": "isle-turn",
+  "family": 180,
+  "name": "旋臂餐台岛",
+  "category": "岛台",
+  "label": "",
+  "variant": null,
+  "file": "../models/isle-turn.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2.61648,
+    "depth": 1.38734,
+    "height": 1.13
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "isle-turn",
+    "旋臂餐台岛",
+    "岛台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.565,
+      0
+    ],
+    "size": [
+      2.61648,
+      1.13,
+      1.38734
+    ]
+  },
+  "triangles": 7164,
+  "bytes": 227588,
+  "actions": 7,
+  "collection": "islands",
+  "tier": "中定"
+}

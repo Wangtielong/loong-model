@@ -1,0 +1,42 @@
+{
+  "id": "form-yoke",
+  "family": 123,
+  "name": "半月扶手椅",
+  "category": "餐椅",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-yoke.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.55786,
+    "depth": 0.51302,
+    "height": 0.822
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-yoke",
+    "半月扶手椅",
+    "餐椅"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.411,
+      0
+    ],
+    "size": [
+      0.55786,
+      0.822,
+      0.51302
+    ]
+  },
+  "triangles": 8104,
+  "bytes": 151696,
+  "actions": 0,
+  "collection": "classics"
+}

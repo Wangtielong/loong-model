@@ -1,0 +1,40 @@
+{
+  "id": "dining-long-2000",
+  "family": 10,
+  "name": "长餐桌",
+  "category": "餐厅",
+  "label": "2 米",
+  "variant": 2,
+  "file": "../models/dining-long-2000.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2,
+    "depth": 0.965,
+    "height": 0.756
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "dining-long",
+    "长餐桌"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.378,
+      0
+    ],
+    "size": [
+      2,
+      0.756,
+      0.965
+    ]
+  },
+  "triangles": 3296,
+  "bytes": 60752,
+  "actions": 0
+}

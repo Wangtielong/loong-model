@@ -1,0 +1,43 @@
+{
+  "id": "isle-rim",
+  "family": 190,
+  "name": "独立窄身洗涤台",
+  "category": "岛台",
+  "label": "",
+  "variant": null,
+  "file": "../models/isle-rim.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.102,
+    "depth": 0.7,
+    "height": 1.259
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "isle-rim",
+    "独立窄身洗涤台",
+    "岛台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.6295,
+      0
+    ],
+    "size": [
+      1.102,
+      1.259,
+      0.7
+    ]
+  },
+  "triangles": 6632,
+  "bytes": 266128,
+  "actions": 3,
+  "collection": "islands",
+  "tier": "基础"
+}

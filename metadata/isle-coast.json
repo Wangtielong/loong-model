@@ -1,0 +1,43 @@
+{
+  "id": "isle-coast",
+  "family": 188,
+  "name": "弧端收纳半岛",
+  "category": "岛台",
+  "label": "",
+  "variant": null,
+  "file": "../models/isle-coast.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.47501,
+    "depth": 0.682,
+    "height": 0.901
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "isle-coast",
+    "弧端收纳半岛",
+    "岛台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.4505,
+      0
+    ],
+    "size": [
+      1.47501,
+      0.901,
+      0.682
+    ]
+  },
+  "triangles": 4068,
+  "bytes": 126444,
+  "actions": 5,
+  "collection": "islands",
+  "tier": "基础"
+}

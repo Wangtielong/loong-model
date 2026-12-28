@@ -1,0 +1,42 @@
+{
+  "id": "form-runner",
+  "family": 113,
+  "name": "雪橇摇椅",
+  "category": "摇椅",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-runner.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.72304,
+    "depth": 1.02756,
+    "height": 0.82969
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-runner",
+    "雪橇摇椅",
+    "摇椅"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.414845,
+      0
+    ],
+    "size": [
+      0.72304,
+      0.82969,
+      1.02756
+    ]
+  },
+  "triangles": 6864,
+  "bytes": 131548,
+  "actions": 0,
+  "collection": "classics"
+}

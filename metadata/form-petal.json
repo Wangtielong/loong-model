@@ -1,0 +1,42 @@
+{
+  "id": "form-petal",
+  "family": 125,
+  "name": "缺口花瓣椅",
+  "category": "餐椅",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-petal.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.53844,
+    "depth": 0.4981,
+    "height": 0.805
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-petal",
+    "缺口花瓣椅",
+    "餐椅"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.4025,
+      0
+    ],
+    "size": [
+      0.53844,
+      0.805,
+      0.4981
+    ]
+  },
+  "triangles": 8224,
+  "bytes": 149484,
+  "actions": 0,
+  "collection": "classics"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "ritual-window",
+  "family": 220,
+  "name": "飘窗阅读茶案",
+  "category": "茶室",
+  "label": "",
+  "variant": null,
+  "file": "../models/ritual-window.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2.275,
+    "depth": 0.815,
+    "height": 0.61501
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "ritual-window",
+    "飘窗阅读茶案",
+    "茶室"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.307505,
+      0
+    ],
+    "size": [
+      2.275,
+      0.61501,
+      0.815
+    ]
+  },
+  "triangles": 4112,
+  "bytes": 77656,
+  "actions": 0,
+  "collection": "studio",
+  "placement": "floor"
+}

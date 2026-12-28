@@ -1,0 +1,43 @@
+{
+  "id": "life-monitor",
+  "family": 72,
+  "name": "落地监听音箱",
+  "category": "影音琴房",
+  "label": "",
+  "variant": null,
+  "file": "../models/life-monitor.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.4,
+    "depth": 0.388,
+    "height": 1.062
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "life-monitor",
+    "落地监听音箱",
+    "影音琴房"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.531,
+      0
+    ],
+    "size": [
+      0.4,
+      1.062,
+      0.388
+    ]
+  },
+  "triangles": 3128,
+  "bytes": 64120,
+  "actions": 0,
+  "collection": "residence",
+  "placement": "floor"
+}

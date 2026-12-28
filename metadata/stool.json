@@ -1,0 +1,40 @@
+{
+  "id": "stool",
+  "family": 21,
+  "name": "梳妆凳",
+  "category": "卧室",
+  "label": "",
+  "variant": null,
+  "file": "../models/stool.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.42,
+    "depth": 0.42,
+    "height": 0.446
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "stool",
+    "梳妆凳"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.223,
+      0
+    ],
+    "size": [
+      0.42,
+      0.446,
+      0.42
+    ]
+  },
+  "triangles": 1904,
+  "bytes": 36948,
+  "actions": 0
+}

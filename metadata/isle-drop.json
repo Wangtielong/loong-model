@@ -1,0 +1,43 @@
+{
+  "id": "isle-drop",
+  "family": 184,
+  "name": "双折页早餐岛",
+  "category": "岛台",
+  "label": "",
+  "variant": null,
+  "file": "../models/isle-drop.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.24,
+    "depth": 0.643,
+    "height": 0.94625
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "isle-drop",
+    "双折页早餐岛",
+    "岛台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.473125,
+      0
+    ],
+    "size": [
+      1.24,
+      0.94625,
+      0.643
+    ]
+  },
+  "triangles": 4152,
+  "bytes": 101956,
+  "actions": 5,
+  "collection": "islands",
+  "tier": "基础"
+}

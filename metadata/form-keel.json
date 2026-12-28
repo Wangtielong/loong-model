@@ -1,0 +1,42 @@
+{
+  "id": "form-keel",
+  "family": 119,
+  "name": "脊骨扶手椅",
+  "category": "餐椅",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-keel.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.57211,
+    "depth": 0.50638,
+    "height": 0.81278
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-keel",
+    "脊骨扶手椅",
+    "餐椅"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.40639,
+      0
+    ],
+    "size": [
+      0.57211,
+      0.81278,
+      0.50638
+    ]
+  },
+  "triangles": 9808,
+  "bytes": 182416,
+  "actions": 0,
+  "collection": "classics"
+}

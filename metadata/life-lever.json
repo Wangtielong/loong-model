@@ -1,0 +1,43 @@
+{
+  "id": "life-lever",
+  "family": 56,
+  "name": "双臂平衡工作灯",
+  "category": "灯具",
+  "label": "",
+  "variant": null,
+  "file": "../models/life-lever.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.733,
+    "depth": 0.27,
+    "height": 0.56
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "life-lever",
+    "双臂平衡工作灯",
+    "灯具"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.28,
+      0
+    ],
+    "size": [
+      0.733,
+      0.56,
+      0.27
+    ]
+  },
+  "triangles": 2480,
+  "bytes": 64316,
+  "actions": 0,
+  "collection": "residence",
+  "placement": "countertop"
+}

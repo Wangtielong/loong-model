@@ -1,0 +1,42 @@
+{
+  "id": "form-trolley",
+  "family": 152,
+  "name": "双层茶车",
+  "category": "边几",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-trolley.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.9829,
+    "depth": 0.586,
+    "height": 0.71363
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-trolley",
+    "双层茶车",
+    "边几"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.356815,
+      0
+    ],
+    "size": [
+      0.9829,
+      0.71363,
+      0.586
+    ]
+  },
+  "triangles": 7592,
+  "bytes": 145580,
+  "actions": 0,
+  "collection": "classics"
+}

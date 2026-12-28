@@ -1,0 +1,42 @@
+{
+  "id": "form-loggia",
+  "family": 136,
+  "name": "弧廊软凳",
+  "category": "长凳",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-loggia.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.51781,
+    "depth": 0.457,
+    "height": 0.59871
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-loggia",
+    "弧廊软凳",
+    "长凳"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.299355,
+      0
+    ],
+    "size": [
+      1.51781,
+      0.59871,
+      0.457
+    ]
+  },
+  "triangles": 7616,
+  "bytes": 142000,
+  "actions": 0,
+  "collection": "classics"
+}

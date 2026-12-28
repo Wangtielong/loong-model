@@ -1,0 +1,42 @@
+{
+  "id": "form-inlet",
+  "family": 143,
+  "name": "内湾书桌",
+  "category": "书桌",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-inlet.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.946,
+    "depth": 1.01118,
+    "height": 0.753
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-inlet",
+    "内湾书桌",
+    "书桌"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.3765,
+      0
+    ],
+    "size": [
+      1.946,
+      0.753,
+      1.01118
+    ]
+  },
+  "triangles": 7308,
+  "bytes": 133724,
+  "actions": 1,
+  "collection": "classics"
+}

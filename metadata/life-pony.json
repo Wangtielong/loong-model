@@ -1,0 +1,43 @@
+{
+  "id": "life-pony",
+  "family": 88,
+  "name": "摇摇木马",
+  "category": "亲子",
+  "label": "",
+  "variant": null,
+  "file": "../models/life-pony.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.052,
+    "depth": 0.392,
+    "height": 0.74951
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "life-pony",
+    "摇摇木马",
+    "亲子"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.374755,
+      0
+    ],
+    "size": [
+      1.052,
+      0.74951,
+      0.392
+    ]
+  },
+  "triangles": 3284,
+  "bytes": 67020,
+  "actions": 0,
+  "collection": "residence",
+  "placement": "floor"
+}

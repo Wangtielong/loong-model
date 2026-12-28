@@ -1,0 +1,43 @@
+{
+  "id": "ritual-pot",
+  "family": 214,
+  "name": "小壶六盏",
+  "category": "餐具",
+  "label": "",
+  "variant": null,
+  "file": "../models/ritual-pot.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.452,
+    "depth": 0.452,
+    "height": 0.151
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "ritual-pot",
+    "小壶六盏",
+    "餐具"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.0755,
+      0
+    ],
+    "size": [
+      0.452,
+      0.151,
+      0.452
+    ]
+  },
+  "triangles": 3456,
+  "bytes": 68012,
+  "actions": 0,
+  "collection": "studio",
+  "placement": "countertop"
+}

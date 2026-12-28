@@ -1,0 +1,694 @@
+[
+  {
+    "id": "life-reach",
+    "name": "偏心长弧落地灯"
+  },
+  {
+    "id": "life-lever",
+    "name": "双臂平衡工作灯"
+  },
+  {
+    "id": "life-petal",
+    "name": "四重反射盘吊灯"
+  },
+  {
+    "id": "life-mobile",
+    "name": "三轴平衡枝灯"
+  },
+  {
+    "id": "life-lantern",
+    "name": "三足纸笼灯"
+  },
+  {
+    "id": "life-bridge",
+    "name": "双向阅读落地灯"
+  },
+  {
+    "id": "life-belt",
+    "name": "折带长餐吊灯"
+  },
+  {
+    "id": "life-moon",
+    "name": "月相双盘台灯"
+  },
+  {
+    "id": "life-pillar",
+    "name": "环翼庭院柱灯"
+  },
+  {
+    "id": "life-mushroom",
+    "name": "蘑菇小夜灯"
+  },
+  {
+    "id": "life-cascade",
+    "name": "楼梯间错层灯簇"
+  },
+  {
+    "id": "life-stack",
+    "name": "叠碗壁灯"
+  },
+  {
+    "id": "life-grand",
+    "name": "小型三角钢琴"
+  },
+  {
+    "id": "life-upright",
+    "name": "立式钢琴"
+  },
+  {
+    "id": "life-keys",
+    "name": "双层电子琴架"
+  },
+  {
+    "id": "life-vinyl",
+    "name": "独立黑胶唱机"
+  },
+  {
+    "id": "life-hi-fi",
+    "name": "双塔唱片音响"
+  },
+  {
+    "id": "life-monitor",
+    "name": "落地监听音箱"
+  },
+  {
+    "id": "life-stand",
+    "name": "三脚谱架"
+  },
+  {
+    "id": "life-cinema",
+    "name": "升降幕投影台"
+  },
+  {
+    "id": "life-trainer",
+    "name": "斜撑跑步机"
+  },
+  {
+    "id": "life-bike",
+    "name": "飞轮健身车"
+  },
+  {
+    "id": "life-rowing",
+    "name": "水阻划船器"
+  },
+  {
+    "id": "life-spring",
+    "name": "滑床普拉提器"
+  },
+  {
+    "id": "life-rack",
+    "name": "双层哑铃架"
+  },
+  {
+    "id": "life-bar",
+    "name": "墙式拉力训练架"
+  },
+  {
+    "id": "life-bench",
+    "name": "多档哑铃凳"
+  },
+  {
+    "id": "life-ladder",
+    "name": "攀爬训练肋木"
+  },
+  {
+    "id": "life-high",
+    "name": "梯足儿童餐椅"
+  },
+  {
+    "id": "life-draw",
+    "name": "双面画架"
+  },
+  {
+    "id": "life-tent",
+    "name": "五角阅读帐篷"
+  },
+  {
+    "id": "life-house",
+    "name": "屋架游戏角"
+  },
+  {
+    "id": "life-activity",
+    "name": "积木游戏桌"
+  },
+  {
+    "id": "life-pony",
+    "name": "摇摇木马"
+  },
+  {
+    "id": "life-stove",
+    "name": "儿童料理台"
+  },
+  {
+    "id": "life-work",
+    "name": "斜板升降课桌"
+  },
+  {
+    "id": "life-cart",
+    "name": "推行绘本车"
+  },
+  {
+    "id": "life-parasol",
+    "name": "偏轴折臂伞"
+  },
+  {
+    "id": "life-pavilion",
+    "name": "双帘遮阳榻"
+  },
+  {
+    "id": "life-sun",
+    "name": "户外可调躺椅"
+  },
+  {
+    "id": "life-swing",
+    "name": "双人悬吊秋千"
+  },
+  {
+    "id": "life-pit",
+    "name": "环边火盆"
+  },
+  {
+    "id": "life-barbecue",
+    "name": "带盖烧烤车"
+  },
+  {
+    "id": "life-orchard",
+    "name": "香草花箱"
+  },
+  {
+    "id": "life-garden",
+    "name": "层架种植台"
+  },
+  {
+    "id": "life-screen",
+    "name": "四折格片屏风"
+  },
+  {
+    "id": "life-olive",
+    "name": "疏枝庭院乔木"
+  },
+  {
+    "id": "life-fern",
+    "name": "扇叶陶盆"
+  },
+  {
+    "id": "form-canopy",
+    "name": "屏翼高背转椅"
+  },
+  {
+    "id": "form-loop",
+    "name": "悬带框架椅"
+  },
+  {
+    "id": "form-harbor",
+    "name": "圆港圈椅"
+  },
+  {
+    "id": "form-sand",
+    "name": "折面低坐椅"
+  },
+  {
+    "id": "form-stave",
+    "name": "弧排木梳椅"
+  },
+  {
+    "id": "form-sling",
+    "name": "斜撑吊带椅"
+  },
+  {
+    "id": "form-ribbon",
+    "name": "折线扶手椅"
+  },
+  {
+    "id": "form-hearth",
+    "name": "宽肩阅读椅"
+  },
+  {
+    "id": "form-basket",
+    "name": "束丝座椅"
+  },
+  {
+    "id": "form-pivot",
+    "name": "双片旋座椅"
+  },
+  {
+    "id": "form-runner",
+    "name": "雪橇摇椅"
+  },
+  {
+    "id": "form-sway",
+    "name": "双环弓背摇椅"
+  },
+  {
+    "id": "form-reed",
+    "name": "双轨软垫躺椅"
+  },
+  {
+    "id": "form-deck",
+    "name": "条板露台躺椅"
+  },
+  {
+    "id": "form-shell",
+    "name": "悬壳贵妃躺椅"
+  },
+  {
+    "id": "form-fan",
+    "name": "扇骨餐椅"
+  },
+  {
+    "id": "form-keel",
+    "name": "脊骨扶手椅"
+  },
+  {
+    "id": "form-sheet",
+    "name": "折壳餐椅"
+  },
+  {
+    "id": "form-float",
+    "name": "悬臂餐椅"
+  },
+  {
+    "id": "form-fork",
+    "name": "双叉腿餐椅"
+  },
+  {
+    "id": "form-yoke",
+    "name": "半月扶手椅"
+  },
+  {
+    "id": "form-arch",
+    "name": "拱背餐椅"
+  },
+  {
+    "id": "form-petal",
+    "name": "缺口花瓣椅"
+  },
+  {
+    "id": "form-slip",
+    "name": "裙座餐椅"
+  },
+  {
+    "id": "form-warp",
+    "name": "弦背餐椅"
+  },
+  {
+    "id": "form-trivet",
+    "name": "三足叠凳"
+  },
+  {
+    "id": "form-saddle",
+    "name": "鞍面吧凳"
+  },
+  {
+    "id": "form-stem",
+    "name": "单柱旋转吧凳"
+  },
+  {
+    "id": "form-spool",
+    "name": "束腰脚凳"
+  },
+  {
+    "id": "form-step",
+    "name": "阶梯踏凳"
+  },
+  {
+    "id": "form-fold",
+    "name": "交叉折凳"
+  },
+  {
+    "id": "form-bridge",
+    "name": "双榀条板凳"
+  },
+  {
+    "id": "form-perch",
+    "name": "托盘换鞋凳"
+  },
+  {
+    "id": "form-loggia",
+    "name": "弧廊软凳"
+  },
+  {
+    "id": "form-gallery",
+    "name": "悬挑画廊凳"
+  },
+  {
+    "id": "form-beam",
+    "name": "贯梁双座凳"
+  },
+  {
+    "id": "form-obelisk",
+    "name": "偏心双柱椭圆桌"
+  },
+  {
+    "id": "form-halo",
+    "name": "束线圆桌"
+  },
+  {
+    "id": "form-trestle",
+    "name": "斜撑长餐桌"
+  },
+  {
+    "id": "form-clover",
+    "name": "三瓣小餐桌"
+  },
+  {
+    "id": "form-inlet",
+    "name": "内湾书桌"
+  },
+  {
+    "id": "form-rail",
+    "name": "悬架工作桌"
+  },
+  {
+    "id": "form-delta",
+    "name": "三角玻璃茶几"
+  },
+  {
+    "id": "form-cage",
+    "name": "线笼圆几"
+  },
+  {
+    "id": "form-terrace",
+    "name": "阶台茶几"
+  },
+  {
+    "id": "form-crescent",
+    "name": "月牙对几"
+  },
+  {
+    "id": "form-vault",
+    "name": "双拱石几"
+  },
+  {
+    "id": "form-cross",
+    "name": "十字桥几"
+  },
+  {
+    "id": "form-orbit",
+    "name": "偏轴托盘几"
+  },
+  {
+    "id": "form-trolley",
+    "name": "双层茶车"
+  },
+  {
+    "id": "form-lens",
+    "name": "透镜边几"
+  },
+  {
+    "id": "form-flute",
+    "name": "喇叭口茶几"
+  },
+  {
+    "id": "form-nest",
+    "name": "弯框套几"
+  },
+  {
+    "id": "form-hook",
+    "name": "提梁边几"
+  },
+  {
+    "id": "isle-span",
+    "name": "双墩悬梁备餐岛"
+  },
+  {
+    "id": "isle-floor",
+    "name": "错层长桌餐岛"
+  },
+  {
+    "id": "isle-halo",
+    "name": "圆桌环抱餐岛"
+  },
+  {
+    "id": "isle-galley",
+    "name": "双轨层架水槽岛"
+  },
+  {
+    "id": "isle-wing",
+    "name": "透光端翼早餐岛"
+  },
+  {
+    "id": "isle-pantry",
+    "name": "滑盖藏格料理岛"
+  },
+  {
+    "id": "isle-reed",
+    "name": "凹廊竖棂长岛"
+  },
+  {
+    "id": "isle-atoll",
+    "name": "双弧侍酒岛"
+  },
+  {
+    "id": "isle-gallery",
+    "name": "玻璃展廊茶岛"
+  },
+  {
+    "id": "isle-bent",
+    "name": "折返茶席半岛"
+  },
+  {
+    "id": "isle-edge",
+    "name": "斜板悬挑中岛"
+  },
+  {
+    "id": "isle-balcony",
+    "name": "架空长腿水吧岛"
+  },
+  {
+    "id": "isle-ribbon",
+    "name": "下沉花槽备餐岛"
+  },
+  {
+    "id": "isle-banks",
+    "name": "双体连桥分享岛"
+  },
+  {
+    "id": "isle-vault",
+    "name": "端架净水岛"
+  },
+  {
+    "id": "isle-mortar",
+    "name": "瀑布边烘焙岛"
+  },
+  {
+    "id": "isle-jetty",
+    "name": "垂直接桌餐岛"
+  },
+  {
+    "id": "isle-twin",
+    "name": "高低双盆洗涤岛"
+  },
+  {
+    "id": "isle-lift",
+    "name": "抬高早餐吧台"
+  },
+  {
+    "id": "isle-wheel",
+    "name": "切角小食吧台"
+  },
+  {
+    "id": "isle-cellar",
+    "name": "交叉酒格品鉴岛"
+  },
+  {
+    "id": "isle-mill",
+    "name": "研磨咖啡吧台"
+  },
+  {
+    "id": "isle-studio",
+    "name": "挂轨备菜岛"
+  },
+  {
+    "id": "isle-turn",
+    "name": "旋臂餐台岛"
+  },
+  {
+    "id": "isle-meal",
+    "name": "卡座对坐餐岛"
+  },
+  {
+    "id": "isle-charcoal",
+    "name": "双灶煎烤岛"
+  },
+  {
+    "id": "isle-trolley",
+    "name": "脚轮双层餐车"
+  },
+  {
+    "id": "isle-drop",
+    "name": "双折页早餐岛"
+  },
+  {
+    "id": "isle-bench",
+    "name": "厚板刀架备餐台"
+  },
+  {
+    "id": "isle-fold",
+    "name": "折腿靠墙半岛"
+  },
+  {
+    "id": "isle-pier",
+    "name": "四足单灶小岛"
+  },
+  {
+    "id": "isle-coast",
+    "name": "弧端收纳半岛"
+  },
+  {
+    "id": "isle-shelf",
+    "name": "开架茶水台"
+  },
+  {
+    "id": "isle-rim",
+    "name": "独立窄身洗涤台"
+  },
+  {
+    "id": "isle-kiosk",
+    "name": "侧挂吧台"
+  },
+  {
+    "id": "isle-basket",
+    "name": "抽筐蔬果台"
+  },
+  {
+    "id": "ritual-host",
+    "name": "围炉长茶席"
+  },
+  {
+    "id": "ritual-dry",
+    "name": "干泡长案"
+  },
+  {
+    "id": "ritual-circle",
+    "name": "环席矮茶桌"
+  },
+  {
+    "id": "ritual-slats",
+    "name": "架空沥水茶台"
+  },
+  {
+    "id": "ritual-screen",
+    "name": "半透竹格茶隔断"
+  },
+  {
+    "id": "ritual-carry",
+    "name": "双层提篮茶车"
+  },
+  {
+    "id": "ritual-bar",
+    "name": "错位备酒车"
+  },
+  {
+    "id": "ritual-glass",
+    "name": "倒挂杯架酒台"
+  },
+  {
+    "id": "ritual-cellar",
+    "name": "斜架窖藏酒墙"
+  },
+  {
+    "id": "ritual-tasting",
+    "name": "单柱试饮桌"
+  },
+  {
+    "id": "ritual-server",
+    "name": "小型红酒冷藏柜"
+  },
+  {
+    "id": "ritual-wine",
+    "name": "醒酒器与杯组"
+  },
+  {
+    "id": "ritual-filter",
+    "name": "手冲台"
+  },
+  {
+    "id": "ritual-hifi",
+    "name": "双表萃取机"
+  },
+  {
+    "id": "ritual-mill",
+    "name": "单剂量磨豆机"
+  },
+  {
+    "id": "ritual-pour",
+    "name": "细口手冲壶"
+  },
+  {
+    "id": "ritual-bowl",
+    "name": "抬头式厨师机"
+  },
+  {
+    "id": "ritual-bread",
+    "name": "双槽烤面包机"
+  },
+  {
+    "id": "ritual-steam",
+    "name": "蒸烤一体机"
+  },
+  {
+    "id": "ritual-squeeze",
+    "name": "立式料理机"
+  },
+  {
+    "id": "ritual-tea",
+    "name": "盖碗公道杯茶盘"
+  },
+  {
+    "id": "ritual-pot",
+    "name": "小壶六盏"
+  },
+  {
+    "id": "ritual-porcelain",
+    "name": "叠盘与碗组"
+  },
+  {
+    "id": "ritual-bottle",
+    "name": "调味瓶架"
+  },
+  {
+    "id": "ritual-rack",
+    "name": "沥水碗架"
+  },
+  {
+    "id": "ritual-brunch",
+    "name": "早餐果盘"
+  },
+  {
+    "id": "ritual-pair",
+    "name": "双人对坐茶席"
+  },
+  {
+    "id": "ritual-window",
+    "name": "飘窗阅读茶案"
+  },
+  {
+    "id": "ritual-column",
+    "name": "圆柱藏酒塔"
+  },
+  {
+    "id": "ritual-tower",
+    "name": "多层点心台"
+  },
+  {
+    "id": "ritual-prep",
+    "name": "分层拉花备餐架"
+  },
+  {
+    "id": "ritual-feast",
+    "name": "四席方形茶桌"
+  },
+  {
+    "id": "ritual-harp",
+    "name": "双面挂杯屏"
+  },
+  {
+    "id": "ritual-rack-bar",
+    "name": "错层吧台推架"
+  },
+  {
+    "id": "ritual-matcha",
+    "name": "抹茶研磨台"
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "id": "ritual-bottle",
+  "family": 216,
+  "name": "调味瓶架",
+  "category": "餐具",
+  "label": "",
+  "variant": null,
+  "file": "../models/ritual-bottle.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.382,
+    "depth": 0.184,
+    "height": 0.27343
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "ritual-bottle",
+    "调味瓶架",
+    "餐具"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.136715,
+      0
+    ],
+    "size": [
+      0.382,
+      0.27343,
+      0.184
+    ]
+  },
+  "triangles": 1692,
+  "bytes": 32084,
+  "actions": 0,
+  "collection": "studio",
+  "placement": "countertop"
+}

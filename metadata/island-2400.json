@@ -1,0 +1,40 @@
+{
+  "id": "island-2400",
+  "family": 14,
+  "name": "中岛操作台",
+  "category": "餐厅",
+  "label": "2.4 米",
+  "variant": 2.4,
+  "file": "../models/island-2400.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2.4,
+    "depth": 0.94,
+    "height": 0.906
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "island",
+    "中岛操作台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.453,
+      0
+    ],
+    "size": [
+      2.4,
+      0.906,
+      0.94
+    ]
+  },
+  "triangles": 10072,
+  "bytes": 192048,
+  "actions": 8
+}

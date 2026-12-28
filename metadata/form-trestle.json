@@ -1,0 +1,42 @@
+{
+  "id": "form-trestle",
+  "family": 141,
+  "name": "斜撑长餐桌",
+  "category": "餐桌",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-trestle.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2.11,
+    "depth": 0.928,
+    "height": 0.76038
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-trestle",
+    "斜撑长餐桌",
+    "餐桌"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.38019,
+      0
+    ],
+    "size": [
+      2.11,
+      0.76038,
+      0.928
+    ]
+  },
+  "triangles": 6564,
+  "bytes": 132308,
+  "actions": 0,
+  "collection": "classics"
+}

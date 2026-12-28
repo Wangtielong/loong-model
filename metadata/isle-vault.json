@@ -1,0 +1,43 @@
+{
+  "id": "isle-vault",
+  "family": 171,
+  "name": "端架净水岛",
+  "category": "岛台",
+  "label": "",
+  "variant": null,
+  "file": "../models/isle-vault.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2.06,
+    "depth": 0.847,
+    "height": 1.266
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "isle-vault",
+    "端架净水岛",
+    "岛台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.633,
+      0
+    ],
+    "size": [
+      2.06,
+      1.266,
+      0.847
+    ]
+  },
+  "triangles": 9668,
+  "bytes": 331972,
+  "actions": 8,
+  "collection": "islands",
+  "tier": "中定"
+}

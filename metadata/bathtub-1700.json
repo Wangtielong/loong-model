@@ -1,0 +1,40 @@
+{
+  "id": "bathtub-1700",
+  "family": 28,
+  "name": "独立浴缸",
+  "category": "卫浴",
+  "label": "1.7 米",
+  "variant": 1.7,
+  "file": "../models/bathtub-1700.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.7,
+    "depth": 0.78,
+    "height": 0.573
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "bathtub",
+    "独立浴缸"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.2865,
+      0
+    ],
+    "size": [
+      1.7,
+      0.573,
+      0.78
+    ]
+  },
+  "triangles": 4172,
+  "bytes": 84168,
+  "actions": 1
+}

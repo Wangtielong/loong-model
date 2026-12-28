@@ -1,0 +1,43 @@
+{
+  "id": "isle-pier",
+  "family": 187,
+  "name": "四足单灶小岛",
+  "category": "岛台",
+  "label": "",
+  "variant": null,
+  "file": "../models/isle-pier.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.036,
+    "depth": 0.63,
+    "height": 0.876
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "isle-pier",
+    "四足单灶小岛",
+    "岛台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.438,
+      0
+    ],
+    "size": [
+      1.036,
+      0.876,
+      0.63
+    ]
+  },
+  "triangles": 5208,
+  "bytes": 131584,
+  "actions": 1,
+  "collection": "islands",
+  "tier": "基础"
+}

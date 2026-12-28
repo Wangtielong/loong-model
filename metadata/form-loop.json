@@ -1,0 +1,42 @@
+{
+  "id": "form-loop",
+  "family": 104,
+  "name": "悬带框架椅",
+  "category": "休闲椅",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-loop.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.732,
+    "depth": 0.76973,
+    "height": 0.86018
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-loop",
+    "悬带框架椅",
+    "休闲椅"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.43009,
+      0
+    ],
+    "size": [
+      0.732,
+      0.86018,
+      0.76973
+    ]
+  },
+  "triangles": 10392,
+  "bytes": 193244,
+  "actions": 0,
+  "collection": "classics"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "dining-round-1500",
+  "family": 9,
+  "name": "圆餐桌",
+  "category": "餐厅",
+  "label": "1.5 米",
+  "variant": 1.5,
+  "file": "../models/dining-round-1500.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.5,
+    "depth": 1.5,
+    "height": 0.756
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "dining-round",
+    "圆餐桌"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.378,
+      0
+    ],
+    "size": [
+      1.5,
+      0.756,
+      1.5
+    ]
+  },
+  "triangles": 5712,
+  "bytes": 104172,
+  "actions": 0
+}

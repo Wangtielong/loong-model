@@ -1,0 +1,43 @@
+{
+  "id": "isle-shelf",
+  "family": 189,
+  "name": "开架茶水台",
+  "category": "岛台",
+  "label": "",
+  "variant": null,
+  "file": "../models/isle-shelf.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.435,
+    "depth": 0.433,
+    "height": 1.009
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "isle-shelf",
+    "开架茶水台",
+    "岛台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.5045,
+      0
+    ],
+    "size": [
+      1.435,
+      1.009,
+      0.433
+    ]
+  },
+  "triangles": 7352,
+  "bytes": 194408,
+  "actions": 1,
+  "collection": "islands",
+  "tier": "基础"
+}

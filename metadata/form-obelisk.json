@@ -1,0 +1,42 @@
+{
+  "id": "form-obelisk",
+  "family": 139,
+  "name": "偏心双柱椭圆桌",
+  "category": "餐桌",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-obelisk.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2.34,
+    "depth": 1.06704,
+    "height": 0.775
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-obelisk",
+    "偏心双柱椭圆桌",
+    "餐桌"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.3875,
+      0
+    ],
+    "size": [
+      2.34,
+      0.775,
+      1.06704
+    ]
+  },
+  "triangles": 6464,
+  "bytes": 117804,
+  "actions": 0,
+  "collection": "classics"
+}

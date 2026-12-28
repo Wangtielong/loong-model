@@ -1,0 +1,42 @@
+{
+  "id": "form-float",
+  "family": 121,
+  "name": "悬臂餐椅",
+  "category": "餐椅",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-float.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.487,
+    "depth": 0.4942,
+    "height": 0.81985
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-float",
+    "悬臂餐椅",
+    "餐椅"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.409925,
+      0
+    ],
+    "size": [
+      0.487,
+      0.81985,
+      0.4942
+    ]
+  },
+  "triangles": 5648,
+  "bytes": 104056,
+  "actions": 0,
+  "collection": "classics"
+}

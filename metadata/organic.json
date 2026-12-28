@@ -1,0 +1,40 @@
+{
+  "id": "organic",
+  "family": 7,
+  "name": "异形茶几",
+  "category": "客厅",
+  "label": "",
+  "variant": null,
+  "file": "../models/organic.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.26813,
+    "depth": 0.86917,
+    "height": 0.365
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "organic",
+    "异形茶几"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.1825,
+      0
+    ],
+    "size": [
+      1.26813,
+      0.365,
+      0.86917
+    ]
+  },
+  "triangles": 3624,
+  "bytes": 66684,
+  "actions": 0
+}

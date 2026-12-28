@@ -1,0 +1,43 @@
+{
+  "id": "ritual-squeeze",
+  "family": 212,
+  "name": "立式料理机",
+  "category": "小电器",
+  "label": "",
+  "variant": null,
+  "file": "../models/ritual-squeeze.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.27249,
+    "depth": 0.2305,
+    "height": 0.4915
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "ritual-squeeze",
+    "立式料理机",
+    "小电器"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.24575,
+      0
+    ],
+    "size": [
+      0.27249,
+      0.4915,
+      0.2305
+    ]
+  },
+  "triangles": 900,
+  "bytes": 23508,
+  "actions": 0,
+  "collection": "studio",
+  "placement": "countertop"
+}

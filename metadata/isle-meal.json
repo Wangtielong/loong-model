@@ -1,0 +1,43 @@
+{
+  "id": "isle-meal",
+  "family": 181,
+  "name": "卡座对坐餐岛",
+  "category": "岛台",
+  "label": "",
+  "variant": null,
+  "file": "../models/isle-meal.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2.394,
+    "depth": 2.1,
+    "height": 0.899
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "isle-meal",
+    "卡座对坐餐岛",
+    "岛台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.4495,
+      0
+    ],
+    "size": [
+      2.394,
+      0.899,
+      2.1
+    ]
+  },
+  "triangles": 7884,
+  "bytes": 228060,
+  "actions": 5,
+  "collection": "islands",
+  "tier": "中定"
+}

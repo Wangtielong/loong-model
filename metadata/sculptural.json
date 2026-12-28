@@ -1,0 +1,45 @@
+{
+  "id": "sculptural",
+  "family": 3,
+  "name": "异形沙发",
+  "category": "客厅",
+  "label": "异形",
+  "variant": "sculptural",
+  "file": "../models/sculptural.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2.8,
+    "depth": 1.21721,
+    "height": 0.90288
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "sculptural",
+    "异形沙发"
+  ],
+  "collision": {
+    "type": "compound-box",
+    "boxes": [
+      {
+        "center": [
+          0,
+          0.45144,
+          0
+        ],
+        "size": [
+          2.8,
+          0.90288,
+          1.21721
+        ]
+      }
+    ]
+  },
+  "triangles": 23808,
+  "bytes": 431512,
+  "seatCount": null,
+  "sideViewedFromFront": null
+}

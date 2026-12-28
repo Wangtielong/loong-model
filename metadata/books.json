@@ -1,0 +1,41 @@
+{
+  "id": "books",
+  "family": 47,
+  "name": "书籍与托盘",
+  "category": "灯具与软装",
+  "label": "",
+  "variant": null,
+  "file": "../models/books.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.60906,
+    "depth": 0.33558,
+    "height": 0.156
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "books",
+    "书籍与托盘"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.078,
+      0
+    ],
+    "size": [
+      0.60906,
+      0.156,
+      0.33558
+    ]
+  },
+  "triangles": 8528,
+  "bytes": 155484,
+  "actions": 0,
+  "placement": "countertop"
+}

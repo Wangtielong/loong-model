@@ -1,0 +1,42 @@
+{
+  "id": "form-clover",
+  "family": 142,
+  "name": "三瓣小餐桌",
+  "category": "餐桌",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-clover.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.27383,
+    "depth": 1.21984,
+    "height": 0.7605
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-clover",
+    "三瓣小餐桌",
+    "餐桌"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.38025,
+      0
+    ],
+    "size": [
+      1.27383,
+      0.7605,
+      1.21984
+    ]
+  },
+  "triangles": 7056,
+  "bytes": 137532,
+  "actions": 0,
+  "collection": "classics"
+}

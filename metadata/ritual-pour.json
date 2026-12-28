@@ -1,0 +1,43 @@
+{
+  "id": "ritual-pour",
+  "family": 208,
+  "name": "细口手冲壶",
+  "category": "小电器",
+  "label": "",
+  "variant": null,
+  "file": "../models/ritual-pour.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.33533,
+    "depth": 0.2125,
+    "height": 0.215
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "ritual-pour",
+    "细口手冲壶",
+    "小电器"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.1075,
+      0
+    ],
+    "size": [
+      0.33533,
+      0.215,
+      0.2125
+    ]
+  },
+  "triangles": 1244,
+  "bytes": 27756,
+  "actions": 0,
+  "collection": "studio",
+  "placement": "countertop"
+}

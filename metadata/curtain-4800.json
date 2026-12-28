@@ -1,0 +1,41 @@
+{
+  "id": "curtain-4800",
+  "family": 44,
+  "name": "褶皱窗帘",
+  "category": "灯具与软装",
+  "label": "4.8 米",
+  "variant": 4.8,
+  "file": "../models/curtain-4800.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 4.8,
+    "depth": 0.14807,
+    "height": 2.71
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "curtain",
+    "褶皱窗帘"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      1.355,
+      0
+    ],
+    "size": [
+      4.8,
+      2.71,
+      0.14807
+    ]
+  },
+  "triangles": 25020,
+  "bytes": 536368,
+  "actions": 2,
+  "placement": "wall"
+}

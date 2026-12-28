@@ -1,0 +1,42 @@
+{
+  "id": "form-sway",
+  "family": 114,
+  "name": "双环弓背摇椅",
+  "category": "摇椅",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-sway.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.748,
+    "depth": 0.97467,
+    "height": 0.92521
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-sway",
+    "双环弓背摇椅",
+    "摇椅"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.462605,
+      0
+    ],
+    "size": [
+      0.748,
+      0.92521,
+      0.97467
+    ]
+  },
+  "triangles": 9844,
+  "bytes": 180164,
+  "actions": 0,
+  "collection": "classics"
+}

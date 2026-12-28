@@ -1,0 +1,95 @@
+{
+  "id": "storage-tv",
+  "family": 27,
+  "name": "组合收纳柜",
+  "category": "书房与玄关",
+  "label": "电视柜",
+  "variant": "tv",
+  "file": "../models/storage-tv.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2.6,
+    "depth": 0.43,
+    "height": 0.45
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "regenerate",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "storage",
+    "组合收纳柜"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.225,
+      0
+    ],
+    "size": [
+      2.6,
+      0.45,
+      0.43
+    ]
+  },
+  "triangles": 15300,
+  "bytes": 282576,
+  "actions": 4,
+  "config": {
+    "type": "tv",
+    "width": 2600,
+    "height": 450,
+    "depth": 430,
+    "bays": [
+      "drawers",
+      "drawers",
+      "open",
+      "drawers",
+      "drawers"
+    ]
+  },
+  "modules": [
+    {
+      "id": "bay-tv",
+      "layout": "drawers",
+      "width": 520,
+      "height": 450,
+      "depth": 430,
+      "base": 0
+    },
+    {
+      "id": "bay-tv",
+      "layout": "drawers",
+      "width": 520,
+      "height": 450,
+      "depth": 430,
+      "base": 0
+    },
+    {
+      "id": "bay-tv",
+      "layout": "open",
+      "width": 520,
+      "height": 450,
+      "depth": 430,
+      "base": 0
+    },
+    {
+      "id": "bay-tv",
+      "layout": "drawers",
+      "width": 520,
+      "height": 450,
+      "depth": 430,
+      "base": 0
+    },
+    {
+      "id": "bay-tv",
+      "layout": "drawers",
+      "width": 520,
+      "height": 450,
+      "depth": 430,
+      "base": 0
+    }
+  ]
+}

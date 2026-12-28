@@ -1,0 +1,42 @@
+{
+  "id": "form-gallery",
+  "family": 137,
+  "name": "悬挑画廊凳",
+  "category": "长凳",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-gallery.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.71,
+    "depth": 0.453,
+    "height": 0.48695
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-gallery",
+    "悬挑画廊凳",
+    "长凳"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.243475,
+      0
+    ],
+    "size": [
+      1.71,
+      0.48695,
+      0.453
+    ]
+  },
+  "triangles": 8096,
+  "bytes": 149752,
+  "actions": 0,
+  "collection": "classics"
+}

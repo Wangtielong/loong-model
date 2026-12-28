@@ -1,0 +1,7174 @@
+[
+  {
+    "id": "home-long",
+    "actions": 0,
+    "name": "长衣挂放柜",
+    "category": "衣帽",
+    "file": "home-long.glb",
+    "width": 750,
+    "height": 2360,
+    "depth": 580,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.75,
+      "height": 2.36,
+      "depth": 0.58
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.75,
+        2.36,
+        0.58
+      ],
+      "center": [
+        0,
+        1.18,
+        0
+      ]
+    },
+    "source": "../home-units.js",
+    "triangles": 1056,
+    "bytes": 22948
+  },
+  {
+    "id": "home-double",
+    "actions": 0,
+    "name": "上下双挂柜",
+    "category": "衣帽",
+    "file": "home-double.glb",
+    "width": 1000,
+    "height": 2360,
+    "depth": 580,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1,
+      "height": 2.36,
+      "depth": 0.58
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1,
+        2.36,
+        0.58
+      ],
+      "center": [
+        0,
+        1.18,
+        0
+      ]
+    },
+    "source": "../home-units.js",
+    "triangles": 1248,
+    "bytes": 28808
+  },
+  {
+    "id": "home-trouser",
+    "actions": 1,
+    "name": "搁板与抽拉裤架",
+    "category": "衣帽",
+    "file": "home-trouser.glb",
+    "width": 1000,
+    "height": 2360,
+    "depth": 580,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1,
+      "height": 2.36,
+      "depth": 0.58
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1,
+        2.36,
+        0.58
+      ],
+      "center": [
+        0,
+        1.18,
+        0
+      ]
+    },
+    "source": "../home-units.js",
+    "triangles": 2064,
+    "bytes": 49540
+  },
+  {
+    "id": "home-tray",
+    "actions": 4,
+    "name": "饰品托盘与玻璃抽屉",
+    "category": "衣帽",
+    "file": "home-tray.glb",
+    "width": 750,
+    "height": 2360,
+    "depth": 580,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.75,
+      "height": 2.36,
+      "depth": 0.58
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.75,
+        2.36,
+        0.58
+      ],
+      "center": [
+        0,
+        1.18,
+        0
+      ]
+    },
+    "source": "../home-units.js",
+    "triangles": 4860,
+    "bytes": 97604
+  },
+  {
+    "id": "home-hinged",
+    "actions": 2,
+    "name": "平开双门衣柜",
+    "category": "衣帽",
+    "file": "home-hinged.glb",
+    "width": 1000,
+    "height": 2360,
+    "depth": 600,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1,
+      "height": 2.36,
+      "depth": 0.6
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1,
+        2.36,
+        0.6
+      ],
+      "center": [
+        0,
+        1.18,
+        0
+      ]
+    },
+    "source": "../home-units.js",
+    "triangles": 1164,
+    "bytes": 26712
+  },
+  {
+    "id": "home-sliding",
+    "actions": 2,
+    "name": "双轨移门衣柜",
+    "category": "衣帽",
+    "file": "home-sliding.glb",
+    "width": 1500,
+    "height": 2360,
+    "depth": 660,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.5,
+      "height": 2.36,
+      "depth": 0.66
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.5,
+        2.36,
+        0.66
+      ],
+      "center": [
+        0,
+        1.18,
+        0
+      ]
+    },
+    "source": "../home-units.js",
+    "triangles": 2244,
+    "bytes": 46652
+  },
+  {
+    "id": "home-corner",
+    "actions": 3,
+    "name": "转角衣橱",
+    "category": "衣帽",
+    "file": "home-corner.glb",
+    "width": 2105,
+    "height": 2360,
+    "depth": 2130,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 2.105,
+      "height": 2.36,
+      "depth": 2.13
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        2.105,
+        2.36,
+        2.13
+      ],
+      "center": [
+        0,
+        1.18,
+        0
+      ]
+    },
+    "source": "../home-units.js",
+    "triangles": 4640,
+    "bytes": 93404
+  },
+  {
+    "id": "home-shoerack",
+    "actions": 0,
+    "name": "搁板与斜鞋架",
+    "category": "衣帽",
+    "file": "home-shoerack.glb",
+    "width": 500,
+    "height": 2360,
+    "depth": 350,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.5,
+      "height": 2.36,
+      "depth": 0.35
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.5,
+        2.36,
+        0.35
+      ],
+      "center": [
+        0,
+        1.18,
+        0
+      ]
+    },
+    "source": "../home-units.js",
+    "triangles": 2004,
+    "bytes": 42856
+  },
+  {
+    "id": "home-baskets",
+    "actions": 4,
+    "name": "多层抽拉网篮柜",
+    "category": "衣帽",
+    "file": "home-baskets.glb",
+    "width": 500,
+    "height": 2360,
+    "depth": 580,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.5,
+      "height": 2.36,
+      "depth": 0.58
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.5,
+        2.36,
+        0.58
+      ],
+      "center": [
+        0,
+        1.18,
+        0
+      ]
+    },
+    "source": "../home-units.js",
+    "triangles": 12636,
+    "bytes": 237920
+  },
+  {
+    "id": "home-post",
+    "actions": 0,
+    "name": "立柱挂衣架",
+    "category": "衣帽",
+    "file": "home-post.glb",
+    "width": 850,
+    "height": 2400,
+    "depth": 510,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.85,
+      "height": 2.4,
+      "depth": 0.51
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.85,
+        2.4,
+        0.51
+      ],
+      "center": [
+        0,
+        1.2,
+        0
+      ]
+    },
+    "source": "../home-units.js",
+    "triangles": 1548,
+    "bytes": 36688
+  },
+  {
+    "id": "home-track",
+    "actions": 2,
+    "name": "壁轨搁板与网篮",
+    "category": "衣帽",
+    "file": "home-track.glb",
+    "width": 800,
+    "height": 2000,
+    "depth": 400,
+    "base": 160,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.8,
+      "height": 2,
+      "depth": 0.4
+    },
+    "baseHeight": 0.16,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.8,
+        2,
+        0.4
+      ],
+      "center": [
+        0,
+        1,
+        0
+      ]
+    },
+    "source": "../home-units.js",
+    "triangles": 10368,
+    "bytes": 194212
+  },
+  {
+    "id": "home-top",
+    "actions": 2,
+    "name": "双门顶柜",
+    "category": "衣帽",
+    "file": "home-top.glb",
+    "width": 800,
+    "height": 400,
+    "depth": 570,
+    "base": 1800,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.8,
+      "height": 0.4,
+      "depth": 0.57
+    },
+    "baseHeight": 1.8,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.8,
+        0.4,
+        0.57
+      ],
+      "center": [
+        0,
+        0.2,
+        0
+      ]
+    },
+    "source": "../home-units.js",
+    "triangles": 756,
+    "bytes": 16928
+  },
+  {
+    "id": "home-chest",
+    "actions": 4,
+    "name": "四斗抽屉柜",
+    "category": "衣帽",
+    "file": "home-chest.glb",
+    "width": 800,
+    "height": 1000,
+    "depth": 480,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.8,
+      "height": 1,
+      "depth": 0.48
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.8,
+        1,
+        0.48
+      ],
+      "center": [
+        0,
+        0.5,
+        0
+      ]
+    },
+    "source": "../home-units.js",
+    "triangles": 2808,
+    "bytes": 56668
+  },
+  {
+    "id": "home-media",
+    "actions": 3,
+    "name": "影音设备柜",
+    "category": "客餐厅",
+    "file": "home-media.glb",
+    "width": 1800,
+    "height": 460,
+    "depth": 420,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.8,
+      "height": 0.46,
+      "depth": 0.42
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.8,
+        0.46,
+        0.42
+      ],
+      "center": [
+        0,
+        0.23,
+        0
+      ]
+    },
+    "source": "../home-units.js",
+    "triangles": 1728,
+    "bytes": 35788
+  },
+  {
+    "id": "home-sideboard",
+    "actions": 5,
+    "name": "双门三抽餐边柜",
+    "category": "客餐厅",
+    "file": "home-sideboard.glb",
+    "width": 1500,
+    "height": 850,
+    "depth": 420,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.5,
+      "height": 0.85,
+      "depth": 0.42
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.5,
+        0.85,
+        0.42
+      ],
+      "center": [
+        0,
+        0.425,
+        0
+      ]
+    },
+    "source": "../home-units.js",
+    "triangles": 2848,
+    "bytes": 61404
+  },
+  {
+    "id": "home-showcase",
+    "actions": 2,
+    "name": "玻璃门展示高柜",
+    "category": "客餐厅",
+    "file": "home-showcase.glb",
+    "width": 600,
+    "height": 1920,
+    "depth": 420,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.6,
+      "height": 1.92,
+      "depth": 0.42
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.6,
+        1.92,
+        0.42
+      ],
+      "center": [
+        0,
+        0.96,
+        0
+      ]
+    },
+    "source": "../home-units.js",
+    "triangles": 1728,
+    "bytes": 36520
+  },
+  {
+    "id": "home-hutch",
+    "actions": 4,
+    "name": "餐具柜与备餐台",
+    "category": "客餐厅",
+    "file": "home-hutch.glb",
+    "width": 1200,
+    "height": 2100,
+    "depth": 420,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.2,
+      "height": 2.1,
+      "depth": 0.42
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.2,
+        2.1,
+        0.42
+      ],
+      "center": [
+        0,
+        1.05,
+        0
+      ]
+    },
+    "source": "../home-units.js",
+    "triangles": 2376,
+    "bytes": 50300
+  },
+  {
+    "id": "home-bookcase",
+    "actions": 0,
+    "name": "开放书柜",
+    "category": "客餐厅",
+    "file": "home-bookcase.glb",
+    "width": 800,
+    "height": 2020,
+    "depth": 280,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.8,
+      "height": 2.02,
+      "depth": 0.28
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.8,
+        2.02,
+        0.28
+      ],
+      "center": [
+        0,
+        1.01,
+        0
+      ]
+    },
+    "source": "../home-units.js",
+    "triangles": 1188,
+    "bytes": 23100
+  },
+  {
+    "id": "home-fold",
+    "actions": 1,
+    "name": "书柜与折叠桌（展开）",
+    "category": "客餐厅",
+    "file": "home-fold.glb",
+    "width": 800,
+    "height": 1060,
+    "depth": 1124,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.8,
+      "height": 1.06,
+      "depth": 1.124
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.8,
+        1.06,
+        1.124
+      ],
+      "center": [
+        0,
+        0.53,
+        0
+      ]
+    },
+    "source": "../home-units.js",
+    "triangles": 1876,
+    "bytes": 41720
+  },
+  {
+    "id": "home-grid",
+    "actions": 2,
+    "name": "四格柜与抽屉插件",
+    "category": "客餐厅",
+    "file": "home-grid.glb",
+    "width": 770,
+    "height": 770,
+    "depth": 390,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.77,
+      "height": 0.77,
+      "depth": 0.39
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.77,
+        0.77,
+        0.39
+      ],
+      "center": [
+        0,
+        0.385,
+        0
+      ]
+    },
+    "source": "../home-units.js",
+    "triangles": 1944,
+    "bytes": 38888
+  },
+  {
+    "id": "home-wall",
+    "actions": 1,
+    "name": "开放与封闭壁格",
+    "category": "客餐厅",
+    "file": "home-wall.glb",
+    "width": 700,
+    "height": 350,
+    "depth": 350,
+    "base": 1320,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.7,
+      "height": 0.35,
+      "depth": 0.35
+    },
+    "baseHeight": 1.32,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.7,
+        0.35,
+        0.35
+      ],
+      "center": [
+        0,
+        0.175,
+        0
+      ]
+    },
+    "source": "../home-units.js",
+    "triangles": 756,
+    "bytes": 16036
+  },
+  {
+    "id": "home-upper",
+    "actions": 2,
+    "name": "横向双门吊柜",
+    "category": "客餐厅",
+    "file": "home-upper.glb",
+    "width": 1200,
+    "height": 380,
+    "depth": 420,
+    "base": 1520,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.2,
+      "height": 0.38,
+      "depth": 0.42
+    },
+    "baseHeight": 1.52,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.2,
+        0.38,
+        0.42
+      ],
+      "center": [
+        0,
+        0.19,
+        0
+      ]
+    },
+    "source": "../home-units.js",
+    "triangles": 864,
+    "bytes": 18928
+  },
+  {
+    "id": "home-bench",
+    "actions": 2,
+    "name": "移门储物换鞋凳",
+    "category": "玄关",
+    "file": "home-bench.glb",
+    "width": 1000,
+    "height": 520,
+    "depth": 370,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1,
+      "height": 0.52,
+      "depth": 0.37
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1,
+        0.52,
+        0.37
+      ],
+      "center": [
+        0,
+        0.26,
+        0
+      ]
+    },
+    "source": "../home-units.js",
+    "triangles": 1620,
+    "bytes": 32860
+  },
+  {
+    "id": "home-flip",
+    "actions": 4,
+    "name": "四格翻门鞋柜",
+    "category": "玄关",
+    "file": "home-flip.glb",
+    "width": 960,
+    "height": 900,
+    "depth": 180,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.96,
+      "height": 0.9,
+      "depth": 0.18
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.96,
+        0.9,
+        0.18
+      ],
+      "center": [
+        0,
+        0.45,
+        0
+      ]
+    },
+    "source": "../home-units.js",
+    "triangles": 4576,
+    "bytes": 92308
+  },
+  {
+    "id": "home-shoe",
+    "actions": 0,
+    "name": "斜层板开放鞋柜",
+    "category": "玄关",
+    "file": "home-shoe.glb",
+    "width": 800,
+    "height": 1020,
+    "depth": 350,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.8,
+      "height": 1.02,
+      "depth": 0.35
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.8,
+        1.02,
+        0.35
+      ],
+      "center": [
+        0,
+        0.51,
+        0
+      ]
+    },
+    "source": "../home-units.js",
+    "triangles": 1336,
+    "bytes": 28976
+  },
+  {
+    "id": "home-thin",
+    "actions": 1,
+    "name": "壁挂薄鞋柜",
+    "category": "玄关",
+    "file": "home-thin.glb",
+    "width": 520,
+    "height": 390,
+    "depth": 180,
+    "base": 240,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.52,
+      "height": 0.39,
+      "depth": 0.18
+    },
+    "baseHeight": 0.24,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.52,
+        0.39,
+        0.18
+      ],
+      "center": [
+        0,
+        0.195,
+        0
+      ]
+    },
+    "source": "../home-units.js",
+    "triangles": 1404,
+    "bytes": 27976
+  },
+  {
+    "id": "home-growth",
+    "actions": 5,
+    "name": "儿童挂衣抽屉柜",
+    "category": "儿童",
+    "file": "home-growth.glb",
+    "width": 600,
+    "height": 1810,
+    "depth": 570,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.6,
+      "height": 1.81,
+      "depth": 0.57
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.6,
+        1.81,
+        0.57
+      ],
+      "center": [
+        0,
+        0.905,
+        0
+      ]
+    },
+    "source": "../home-units.js",
+    "triangles": 2892,
+    "bytes": 61400
+  },
+  {
+    "id": "home-small",
+    "actions": 2,
+    "name": "儿童低位收纳柜",
+    "category": "儿童",
+    "file": "home-small.glb",
+    "width": 600,
+    "height": 640,
+    "depth": 420,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.6,
+      "height": 0.64,
+      "depth": 0.42
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.6,
+        0.64,
+        0.42
+      ],
+      "center": [
+        0,
+        0.32,
+        0
+      ]
+    },
+    "source": "../home-units.js",
+    "triangles": 1836,
+    "bytes": 36884
+  },
+  {
+    "id": "home-toys",
+    "actions": 6,
+    "name": "分层玩具盒架",
+    "category": "儿童",
+    "file": "home-toys.glb",
+    "width": 990,
+    "height": 520,
+    "depth": 440,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.99,
+      "height": 0.52,
+      "depth": 0.44
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.99,
+        0.52,
+        0.44
+      ],
+      "center": [
+        0,
+        0.26,
+        0
+      ]
+    },
+    "source": "../home-units.js",
+    "triangles": 7884,
+    "bytes": 152152
+  },
+  {
+    "id": "home-box",
+    "actions": 1,
+    "name": "移动玩具箱坐凳",
+    "category": "儿童",
+    "file": "home-box.glb",
+    "width": 900,
+    "height": 480,
+    "depth": 520,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.9,
+      "height": 0.48,
+      "depth": 0.52
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.9,
+        0.48,
+        0.52
+      ],
+      "center": [
+        0,
+        0.24,
+        0
+      ]
+    },
+    "source": "../home-units.js",
+    "triangles": 1916,
+    "bytes": 43756
+  },
+  {
+    "id": "home-rolling",
+    "actions": 4,
+    "name": "带轮桌下抽屉柜",
+    "category": "办公",
+    "file": "home-rolling.glb",
+    "width": 420,
+    "height": 610,
+    "depth": 580,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.42,
+      "height": 0.61,
+      "depth": 0.58
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.42,
+        0.61,
+        0.58
+      ],
+      "center": [
+        0,
+        0.305,
+        0
+      ]
+    },
+    "source": "../home-units.js",
+    "triangles": 3212,
+    "bytes": 70400
+  },
+  {
+    "id": "home-file",
+    "actions": 2,
+    "name": "单门带抽文件高柜",
+    "category": "办公",
+    "file": "home-file.glb",
+    "width": 450,
+    "height": 1720,
+    "depth": 470,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.45,
+      "height": 1.72,
+      "depth": 0.47
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.45,
+        1.72,
+        0.47
+      ],
+      "center": [
+        0,
+        0.86,
+        0
+      ]
+    },
+    "source": "../home-units.js",
+    "triangles": 1552,
+    "bytes": 34788
+  },
+  {
+    "id": "home-glass",
+    "actions": 2,
+    "name": "玻璃滑门资料柜",
+    "category": "办公",
+    "file": "home-glass.glb",
+    "width": 1200,
+    "height": 1400,
+    "depth": 470,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.2,
+      "height": 1.4,
+      "depth": 0.47
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.2,
+        1.4,
+        0.47
+      ],
+      "center": [
+        0,
+        0.7,
+        0
+      ]
+    },
+    "source": "../home-units.js",
+    "triangles": 2268,
+    "bytes": 46496
+  },
+  {
+    "id": "home-archive",
+    "actions": 2,
+    "name": "双轨移门档案柜",
+    "category": "办公",
+    "file": "home-archive.glb",
+    "width": 1600,
+    "height": 1200,
+    "depth": 450,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.6,
+      "height": 1.2,
+      "depth": 0.45
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.6,
+        1.2,
+        0.45
+      ],
+      "center": [
+        0,
+        0.6,
+        0
+      ]
+    },
+    "source": "../home-units.js",
+    "triangles": 1728,
+    "bytes": 34884
+  },
+  {
+    "id": "kitchen-base",
+    "actions": 2,
+    "name": "双门地柜",
+    "category": "厨房",
+    "file": "kitchen-base.glb",
+    "width": 800,
+    "height": 800,
+    "depth": 600,
+    "base": 80,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.8,
+      "height": 0.8,
+      "depth": 0.6
+    },
+    "baseHeight": 0.08,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.8,
+        0.8,
+        0.6
+      ],
+      "center": [
+        0,
+        0.4,
+        0
+      ]
+    },
+    "source": "../service-units.js",
+    "triangles": 864,
+    "bytes": 18904
+  },
+  {
+    "id": "kitchen-drawers",
+    "actions": 3,
+    "name": "三抽地柜",
+    "category": "厨房",
+    "file": "kitchen-drawers.glb",
+    "width": 600,
+    "height": 800,
+    "depth": 600,
+    "base": 80,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.6,
+      "height": 0.8,
+      "depth": 0.6
+    },
+    "baseHeight": 0.08,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.6,
+        0.8,
+        0.6
+      ],
+      "center": [
+        0,
+        0.4,
+        0
+      ]
+    },
+    "source": "../service-units.js",
+    "triangles": 2160,
+    "bytes": 43752
+  },
+  {
+    "id": "kitchen-pullout",
+    "actions": 1,
+    "name": "窄拉篮地柜",
+    "category": "厨房",
+    "file": "kitchen-pullout.glb",
+    "width": 300,
+    "height": 800,
+    "depth": 600,
+    "base": 80,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.3,
+      "height": 0.8,
+      "depth": 0.6
+    },
+    "baseHeight": 0.08,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.3,
+        0.8,
+        0.6
+      ],
+      "center": [
+        0,
+        0.4,
+        0
+      ]
+    },
+    "source": "../service-units.js",
+    "triangles": 3576,
+    "bytes": 98404
+  },
+  {
+    "id": "kitchen-sink",
+    "actions": 2,
+    "name": "水槽地柜",
+    "category": "厨房",
+    "file": "kitchen-sink.glb",
+    "width": 800,
+    "height": 800,
+    "depth": 600,
+    "base": 80,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.8,
+      "height": 0.8,
+      "depth": 0.6
+    },
+    "baseHeight": 0.08,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.8,
+        0.8,
+        0.6
+      ],
+      "center": [
+        0,
+        0.4,
+        0
+      ]
+    },
+    "source": "../service-units.js",
+    "triangles": 1960,
+    "bytes": 43928
+  },
+  {
+    "id": "kitchen-recycling",
+    "actions": 1,
+    "name": "水槽下双桶分类柜",
+    "category": "厨房",
+    "file": "kitchen-recycling.glb",
+    "width": 600,
+    "height": 800,
+    "depth": 600,
+    "base": 80,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.6,
+      "height": 0.8,
+      "depth": 0.6
+    },
+    "baseHeight": 0.08,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.6,
+        0.8,
+        0.6
+      ],
+      "center": [
+        0,
+        0.4,
+        0
+      ]
+    },
+    "source": "../service-units.js",
+    "triangles": 4120,
+    "bytes": 83632
+  },
+  {
+    "id": "kitchen-worktop",
+    "actions": 4,
+    "name": "拉出工作台地柜",
+    "category": "厨房",
+    "file": "kitchen-worktop.glb",
+    "width": 600,
+    "height": 800,
+    "depth": 600,
+    "base": 80,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.6,
+      "height": 0.8,
+      "depth": 0.6
+    },
+    "baseHeight": 0.08,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.6,
+        0.8,
+        0.6
+      ],
+      "center": [
+        0,
+        0.4,
+        0
+      ]
+    },
+    "source": "../service-units.js",
+    "triangles": 2592,
+    "bytes": 54416
+  },
+  {
+    "id": "kitchen-baskets",
+    "actions": 4,
+    "name": "内抽与网篮地柜",
+    "category": "厨房",
+    "file": "kitchen-baskets.glb",
+    "width": 600,
+    "height": 800,
+    "depth": 600,
+    "base": 80,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.6,
+      "height": 0.8,
+      "depth": 0.6
+    },
+    "baseHeight": 0.08,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.6,
+        0.8,
+        0.6
+      ],
+      "center": [
+        0,
+        0.4,
+        0
+      ]
+    },
+    "source": "../service-units.js",
+    "triangles": 9516,
+    "bytes": 271596
+  },
+  {
+    "id": "kitchen-hob",
+    "actions": 3,
+    "name": "灶台开孔柜",
+    "category": "厨房",
+    "file": "kitchen-hob.glb",
+    "width": 800,
+    "height": 800,
+    "depth": 600,
+    "base": 80,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.8,
+      "height": 0.8,
+      "depth": 0.6
+    },
+    "baseHeight": 0.08,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.8,
+        0.8,
+        0.6
+      ],
+      "center": [
+        0,
+        0.4,
+        0
+      ]
+    },
+    "source": "../service-units.js",
+    "triangles": 2484,
+    "bytes": 49664
+  },
+  {
+    "id": "kitchen-oven",
+    "actions": 1,
+    "name": "烤箱地柜",
+    "category": "厨房",
+    "file": "kitchen-oven.glb",
+    "width": 600,
+    "height": 800,
+    "depth": 600,
+    "base": 80,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.6,
+      "height": 0.8,
+      "depth": 0.6
+    },
+    "baseHeight": 0.08,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.6,
+        0.8,
+        0.6
+      ],
+      "center": [
+        0,
+        0.4,
+        0
+      ]
+    },
+    "source": "../service-units.js",
+    "triangles": 1188,
+    "bytes": 23996
+  },
+  {
+    "id": "kitchen-corner",
+    "actions": 2,
+    "name": "转角转篮地柜",
+    "category": "厨房",
+    "file": "kitchen-corner.glb",
+    "width": 880,
+    "height": 800,
+    "depth": 880,
+    "base": 80,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.88,
+      "height": 0.8,
+      "depth": 0.88
+    },
+    "baseHeight": 0.08,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.88,
+        0.8,
+        0.88
+      ],
+      "center": [
+        0,
+        0.4,
+        0
+      ]
+    },
+    "source": "../service-units.js",
+    "triangles": 1688,
+    "bytes": 53712
+  },
+  {
+    "id": "kitchen-blind",
+    "actions": 3,
+    "name": "盲角抽拉地柜",
+    "category": "厨房",
+    "file": "kitchen-blind.glb",
+    "width": 1280,
+    "height": 800,
+    "depth": 600,
+    "base": 80,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.28,
+      "height": 0.8,
+      "depth": 0.6
+    },
+    "baseHeight": 0.08,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.28,
+        0.8,
+        0.6
+      ],
+      "center": [
+        0,
+        0.4,
+        0
+      ]
+    },
+    "source": "../service-units.js",
+    "triangles": 1728,
+    "bytes": 35932
+  },
+  {
+    "id": "kitchen-wall",
+    "actions": 2,
+    "name": "双门吊柜",
+    "category": "厨房",
+    "file": "kitchen-wall.glb",
+    "width": 800,
+    "height": 800,
+    "depth": 370,
+    "base": 1450,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.8,
+      "height": 0.8,
+      "depth": 0.37
+    },
+    "baseHeight": 1.45,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.8,
+        0.8,
+        0.37
+      ],
+      "center": [
+        0,
+        0.4,
+        0
+      ]
+    },
+    "source": "../service-units.js",
+    "triangles": 972,
+    "bytes": 20896
+  },
+  {
+    "id": "kitchen-lift",
+    "actions": 2,
+    "name": "双层上翻玻璃吊柜",
+    "category": "厨房",
+    "file": "kitchen-lift.glb",
+    "width": 600,
+    "height": 800,
+    "depth": 370,
+    "base": 1450,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.6,
+      "height": 0.8,
+      "depth": 0.37
+    },
+    "baseHeight": 1.45,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.6,
+        0.8,
+        0.37
+      ],
+      "center": [
+        0,
+        0.4,
+        0
+      ]
+    },
+    "source": "../service-units.js",
+    "triangles": 1728,
+    "bytes": 36484
+  },
+  {
+    "id": "kitchen-corner-wall",
+    "actions": 0,
+    "name": "斜角吊柜",
+    "category": "厨房",
+    "file": "kitchen-corner-wall.glb",
+    "width": 680,
+    "height": 800,
+    "depth": 680,
+    "base": 1450,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.68,
+      "height": 0.8,
+      "depth": 0.68
+    },
+    "baseHeight": 1.45,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.68,
+        0.8,
+        0.68
+      ],
+      "center": [
+        0,
+        0.4,
+        0
+      ]
+    },
+    "source": "../service-units.js",
+    "triangles": 480,
+    "bytes": 11588
+  },
+  {
+    "id": "kitchen-vent",
+    "actions": 1,
+    "name": "通风顶柜",
+    "category": "厨房",
+    "file": "kitchen-vent.glb",
+    "width": 600,
+    "height": 400,
+    "depth": 600,
+    "base": 1850,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.6,
+      "height": 0.4,
+      "depth": 0.6
+    },
+    "baseHeight": 1.85,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.6,
+        0.4,
+        0.6
+      ],
+      "center": [
+        0,
+        0.2,
+        0
+      ]
+    },
+    "source": "../service-units.js",
+    "triangles": 3672,
+    "bytes": 70684
+  },
+  {
+    "id": "kitchen-pantry",
+    "actions": 5,
+    "name": "食品储藏高柜",
+    "category": "厨房",
+    "file": "kitchen-pantry.glb",
+    "width": 600,
+    "height": 2200,
+    "depth": 600,
+    "base": 80,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.6,
+      "height": 2.2,
+      "depth": 0.6
+    },
+    "baseHeight": 0.08,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.6,
+        2.2,
+        0.6
+      ],
+      "center": [
+        0,
+        1.1,
+        0
+      ]
+    },
+    "source": "../service-units.js",
+    "triangles": 2808,
+    "bytes": 57508
+  },
+  {
+    "id": "kitchen-appliances",
+    "actions": 3,
+    "name": "蒸烤双机高柜",
+    "category": "厨房",
+    "file": "kitchen-appliances.glb",
+    "width": 600,
+    "height": 2200,
+    "depth": 600,
+    "base": 80,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.6,
+      "height": 2.2,
+      "depth": 0.6
+    },
+    "baseHeight": 0.08,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.6,
+        2.2,
+        0.6
+      ],
+      "center": [
+        0,
+        1.1,
+        0
+      ]
+    },
+    "source": "../service-units.js",
+    "triangles": 4536,
+    "bytes": 87580
+  },
+  {
+    "id": "kitchen-fridge",
+    "actions": 1,
+    "name": "冰箱预留高柜",
+    "category": "厨房",
+    "file": "kitchen-fridge.glb",
+    "width": 700,
+    "height": 2200,
+    "depth": 650,
+    "base": 80,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.7,
+      "height": 2.2,
+      "depth": 0.65
+    },
+    "baseHeight": 0.08,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.7,
+        2.2,
+        0.65
+      ],
+      "center": [
+        0,
+        1.1,
+        0
+      ]
+    },
+    "source": "../service-units.js",
+    "triangles": 2376,
+    "bytes": 46772
+  },
+  {
+    "id": "kitchen-frame",
+    "actions": 0,
+    "name": "开放吊架",
+    "category": "厨房",
+    "file": "kitchen-frame.glb",
+    "width": 600,
+    "height": 750,
+    "depth": 300,
+    "base": 1450,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.6,
+      "height": 0.75,
+      "depth": 0.3
+    },
+    "baseHeight": 1.45,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.6,
+        0.75,
+        0.3
+      ],
+      "center": [
+        0,
+        0.375,
+        0
+      ]
+    },
+    "source": "../service-units.js",
+    "triangles": 1404,
+    "bytes": 27924
+  },
+  {
+    "id": "kitchen-shutter",
+    "actions": 1,
+    "name": "卷帘小家电柜",
+    "category": "厨房",
+    "file": "kitchen-shutter.glb",
+    "width": 600,
+    "height": 600,
+    "depth": 420,
+    "base": 880,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.6,
+      "height": 0.6,
+      "depth": 0.42
+    },
+    "baseHeight": 0.88,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.6,
+        0.6,
+        0.42
+      ],
+      "center": [
+        0,
+        0.3,
+        0
+      ]
+    },
+    "source": "../service-units.js",
+    "triangles": 3672,
+    "bytes": 118708
+  },
+  {
+    "id": "bath-vanity",
+    "actions": 2,
+    "name": "一体盆双抽柜",
+    "category": "卫浴",
+    "file": "bath-vanity.glb",
+    "width": 800,
+    "height": 690,
+    "depth": 490,
+    "base": 160,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.8,
+      "height": 0.69,
+      "depth": 0.49
+    },
+    "baseHeight": 0.16,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.8,
+        0.69,
+        0.49
+      ],
+      "center": [
+        0,
+        0.345,
+        0
+      ]
+    },
+    "source": "../service-units.js",
+    "triangles": 2716,
+    "bytes": 57884
+  },
+  {
+    "id": "bath-doors",
+    "actions": 2,
+    "name": "一体盆双门柜",
+    "category": "卫浴",
+    "file": "bath-doors.glb",
+    "width": 600,
+    "height": 690,
+    "depth": 490,
+    "base": 160,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.6,
+      "height": 0.69,
+      "depth": 0.49
+    },
+    "baseHeight": 0.16,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.6,
+        0.69,
+        0.49
+      ],
+      "center": [
+        0,
+        0.345,
+        0
+      ]
+    },
+    "source": "../service-units.js",
+    "triangles": 1852,
+    "bytes": 41948
+  },
+  {
+    "id": "bath-washstand",
+    "actions": 0,
+    "name": "开放式洗脸池架",
+    "category": "卫浴",
+    "file": "bath-washstand.glb",
+    "width": 800,
+    "height": 650,
+    "depth": 430,
+    "base": 200,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.8,
+      "height": 0.65,
+      "depth": 0.43
+    },
+    "baseHeight": 0.2,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.8,
+        0.65,
+        0.43
+      ],
+      "center": [
+        0,
+        0.325,
+        0
+      ]
+    },
+    "source": "../service-units.js",
+    "triangles": 2392,
+    "bytes": 50112
+  },
+  {
+    "id": "bath-mirror",
+    "actions": 2,
+    "name": "双门镜柜",
+    "category": "卫浴",
+    "file": "bath-mirror.glb",
+    "width": 800,
+    "height": 950,
+    "depth": 150,
+    "base": 1080,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.8,
+      "height": 0.95,
+      "depth": 0.15
+    },
+    "baseHeight": 1.08,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.8,
+        0.95,
+        0.15
+      ],
+      "center": [
+        0,
+        0.475,
+        0
+      ]
+    },
+    "source": "../service-units.js",
+    "triangles": 1188,
+    "bytes": 25920
+  },
+  {
+    "id": "bath-linen",
+    "actions": 2,
+    "name": "毛巾收纳高柜",
+    "category": "卫浴",
+    "file": "bath-linen.glb",
+    "width": 400,
+    "height": 1950,
+    "depth": 350,
+    "base": 150,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.4,
+      "height": 1.95,
+      "depth": 0.35
+    },
+    "baseHeight": 0.15,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.4,
+        1.95,
+        0.35
+      ],
+      "center": [
+        0,
+        0.975,
+        0
+      ]
+    },
+    "source": "../service-units.js",
+    "triangles": 972,
+    "bytes": 20896
+  },
+  {
+    "id": "utility-bridge",
+    "actions": 0,
+    "name": "洗衣机台下空位",
+    "category": "家政",
+    "file": "utility-bridge.glb",
+    "width": 680,
+    "height": 910,
+    "depth": 635,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.68,
+      "height": 0.91,
+      "depth": 0.635
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.68,
+        0.91,
+        0.635
+      ],
+      "center": [
+        0,
+        0.455,
+        0
+      ]
+    },
+    "source": "../service-units.js",
+    "triangles": 432,
+    "bytes": 9136
+  },
+  {
+    "id": "utility-tower",
+    "actions": 2,
+    "name": "洗烘叠放高柜",
+    "category": "家政",
+    "file": "utility-tower.glb",
+    "width": 700,
+    "height": 2200,
+    "depth": 680,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.7,
+      "height": 2.2,
+      "depth": 0.68
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.7,
+        2.2,
+        0.68
+      ],
+      "center": [
+        0,
+        1.1,
+        0
+      ]
+    },
+    "source": "../service-units.js",
+    "triangles": 2160,
+    "bytes": 42816
+  },
+  {
+    "id": "utility-washer",
+    "actions": 2,
+    "name": "洗衣机上方柜",
+    "category": "家政",
+    "file": "utility-washer.glb",
+    "width": 650,
+    "height": 1900,
+    "depth": 300,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.65,
+      "height": 1.9,
+      "depth": 0.3
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.65,
+        1.9,
+        0.3
+      ],
+      "center": [
+        0,
+        0.95,
+        0
+      ]
+    },
+    "source": "../service-units.js",
+    "triangles": 1188,
+    "bytes": 24888
+  },
+  {
+    "id": "utility-hamper",
+    "actions": 2,
+    "name": "双篮分拣柜",
+    "category": "家政",
+    "file": "utility-hamper.glb",
+    "width": 800,
+    "height": 900,
+    "depth": 600,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.8,
+      "height": 0.9,
+      "depth": 0.6
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.8,
+        0.9,
+        0.6
+      ],
+      "center": [
+        0,
+        0.45,
+        0
+      ]
+    },
+    "source": "../service-units.js",
+    "triangles": 3240,
+    "bytes": 65080
+  },
+  {
+    "id": "utility-sink",
+    "actions": 2,
+    "name": "洗衣池底柜",
+    "category": "家政",
+    "file": "utility-sink.glb",
+    "width": 600,
+    "height": 900,
+    "depth": 635,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.6,
+      "height": 0.9,
+      "depth": 0.635
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.6,
+        0.9,
+        0.635
+      ],
+      "center": [
+        0,
+        0.45,
+        0
+      ]
+    },
+    "source": "../service-units.js",
+    "triangles": 2236,
+    "bytes": 53676
+  },
+  {
+    "id": "utility-drying",
+    "actions": 0,
+    "name": "晾衣杆吊架",
+    "category": "家政",
+    "file": "utility-drying.glb",
+    "width": 800,
+    "height": 750,
+    "depth": 300,
+    "base": 1450,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.8,
+      "height": 0.75,
+      "depth": 0.3
+    },
+    "baseHeight": 1.45,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.8,
+        0.75,
+        0.3
+      ],
+      "center": [
+        0,
+        0.375,
+        0
+      ]
+    },
+    "source": "../service-units.js",
+    "triangles": 1368,
+    "bytes": 30728
+  },
+  {
+    "id": "utility-outdoor",
+    "actions": 2,
+    "name": "阳台通风工具柜",
+    "category": "家政",
+    "file": "utility-outdoor.glb",
+    "width": 800,
+    "height": 1610,
+    "depth": 350,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.8,
+      "height": 1.61,
+      "depth": 0.35
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.8,
+        1.61,
+        0.35
+      ],
+      "center": [
+        0,
+        0.805,
+        0
+      ]
+    },
+    "source": "../service-units.js",
+    "triangles": 2760,
+    "bytes": 59400
+  },
+  {
+    "id": "utility-rack",
+    "actions": 0,
+    "name": "车库重型置物架",
+    "category": "家政",
+    "file": "utility-rack.glb",
+    "width": 850,
+    "height": 1900,
+    "depth": 550,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.85,
+      "height": 1.9,
+      "depth": 0.55
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.85,
+        1.9,
+        0.55
+      ],
+      "center": [
+        0,
+        0.95,
+        0
+      ]
+    },
+    "source": "../service-units.js",
+    "triangles": 2052,
+    "bytes": 39896
+  },
+  {
+    "id": "utility-store",
+    "actions": 3,
+    "name": "搁架抽屉组合",
+    "category": "家政",
+    "file": "utility-store.glb",
+    "width": 890,
+    "height": 1790,
+    "depth": 500,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.89,
+      "height": 1.79,
+      "depth": 0.5
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.89,
+        1.79,
+        0.5
+      ],
+      "center": [
+        0,
+        0.895,
+        0
+      ]
+    },
+    "source": "../service-units.js",
+    "triangles": 3672,
+    "bytes": 72376
+  },
+  {
+    "id": "design-pier",
+    "actions": 20,
+    "name": "通高衣墙",
+    "category": "衣帽间",
+    "file": "design-pier.glb",
+    "width": 3060,
+    "height": 2620,
+    "depth": 610,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 3.06,
+      "height": 2.62,
+      "depth": 0.61
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        3.06,
+        2.62,
+        0.61
+      ],
+      "center": [
+        0,
+        1.31,
+        0
+      ]
+    },
+    "defaultFront": "groove",
+    "bespoke": true,
+    "source": "../atelier.js",
+    "triangles": 10368,
+    "bytes": 238440
+  },
+  {
+    "id": "design-gallery",
+    "actions": 18,
+    "name": "玻璃陈列衣柜",
+    "category": "衣帽间",
+    "file": "design-gallery.glb",
+    "width": 2880,
+    "height": 2460,
+    "depth": 615,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 2.88,
+      "height": 2.46,
+      "depth": 0.615
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        2.88,
+        2.46,
+        0.615
+      ],
+      "center": [
+        0,
+        1.23,
+        0
+      ]
+    },
+    "defaultFront": "vitrine",
+    "bespoke": true,
+    "source": "../atelier.js",
+    "triangles": 7092,
+    "bytes": 178600
+  },
+  {
+    "id": "design-portal",
+    "actions": 12,
+    "name": "留空梳妆衣墙",
+    "category": "衣帽间",
+    "file": "design-portal.glb",
+    "width": 3580,
+    "height": 2540,
+    "depth": 610,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 3.58,
+      "height": 2.54,
+      "depth": 0.61
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        3.58,
+        2.54,
+        0.61
+      ],
+      "center": [
+        0,
+        1.27,
+        0
+      ]
+    },
+    "defaultFront": "pull",
+    "bespoke": true,
+    "source": "../atelier.js",
+    "triangles": 9896,
+    "bytes": 219124
+  },
+  {
+    "id": "design-center",
+    "actions": 18,
+    "name": "双面岛式抽屉柜",
+    "category": "衣帽间",
+    "file": "design-center.glb",
+    "width": 1820,
+    "height": 895,
+    "depth": 940,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.82,
+      "height": 0.895,
+      "depth": 0.94
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.82,
+        0.895,
+        0.94
+      ],
+      "center": [
+        0,
+        0.4475,
+        0
+      ]
+    },
+    "defaultFront": "line",
+    "bespoke": true,
+    "source": "../atelier.js",
+    "triangles": 12528,
+    "bytes": 278108
+  },
+  {
+    "id": "design-book",
+    "actions": 13,
+    "name": "错层悬架书墙",
+    "category": "客厅",
+    "file": "design-book.glb",
+    "width": 3600,
+    "height": 2250,
+    "depth": 410,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 3.6,
+      "height": 2.25,
+      "depth": 0.41
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        3.6,
+        2.25,
+        0.41
+      ],
+      "center": [
+        0,
+        1.125,
+        0
+      ]
+    },
+    "defaultFront": "flush",
+    "bespoke": true,
+    "source": "../atelier.js",
+    "triangles": 12608,
+    "bytes": 256024
+  },
+  {
+    "id": "design-low",
+    "actions": 5,
+    "name": "悬挑长边柜",
+    "category": "客厅",
+    "file": "design-low.glb",
+    "width": 2840,
+    "height": 620,
+    "depth": 467,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 2.84,
+      "height": 0.62,
+      "depth": 0.467
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        2.84,
+        0.62,
+        0.467
+      ],
+      "center": [
+        0,
+        0.31,
+        0
+      ]
+    },
+    "defaultFront": "reed",
+    "bespoke": true,
+    "source": "../atelier.js",
+    "triangles": 3540,
+    "bytes": 101912
+  },
+  {
+    "id": "design-media",
+    "actions": 7,
+    "name": "悬浮影音墙",
+    "category": "客厅",
+    "file": "design-media.glb",
+    "width": 3820,
+    "height": 2320,
+    "depth": 450,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 3.82,
+      "height": 2.32,
+      "depth": 0.45
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        3.82,
+        2.32,
+        0.45
+      ],
+      "center": [
+        0,
+        1.16,
+        0
+      ]
+    },
+    "defaultFront": "split",
+    "bespoke": true,
+    "source": "../atelier.js",
+    "triangles": 7944,
+    "bytes": 166492
+  },
+  {
+    "id": "design-case",
+    "actions": 3,
+    "name": "透景玻璃展柜",
+    "category": "客厅",
+    "file": "design-case.glb",
+    "width": 1720,
+    "height": 2010,
+    "depth": 435,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.72,
+      "height": 2.01,
+      "depth": 0.435
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.72,
+        2.01,
+        0.435
+      ],
+      "center": [
+        0,
+        1.005,
+        0
+      ]
+    },
+    "defaultFront": "screen",
+    "bespoke": true,
+    "source": "../atelier.js",
+    "triangles": 11308,
+    "bytes": 218124
+  },
+  {
+    "id": "design-bar",
+    "actions": 16,
+    "name": "藏门水吧",
+    "category": "餐厨",
+    "file": "design-bar.glb",
+    "width": 2880,
+    "height": 2450,
+    "depth": 642,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 2.88,
+      "height": 2.45,
+      "depth": 0.642
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        2.88,
+        2.45,
+        0.642
+      ],
+      "center": [
+        0,
+        1.225,
+        0
+      ]
+    },
+    "defaultFront": "flush",
+    "bespoke": true,
+    "source": "../atelier.js",
+    "triangles": 8228,
+    "bytes": 187376
+  },
+  {
+    "id": "design-tea",
+    "actions": 15,
+    "name": "通长茶台餐柜",
+    "category": "餐厨",
+    "file": "design-tea.glb",
+    "width": 3220,
+    "height": 2130,
+    "depth": 525,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 3.22,
+      "height": 2.13,
+      "depth": 0.525
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        3.22,
+        2.13,
+        0.525
+      ],
+      "center": [
+        0,
+        1.065,
+        0
+      ]
+    },
+    "defaultFront": "frame",
+    "bespoke": true,
+    "source": "../atelier.js",
+    "triangles": 9824,
+    "bytes": 210860
+  },
+  {
+    "id": "design-buffet",
+    "actions": 4,
+    "name": "几何拼板餐边柜",
+    "category": "餐厨",
+    "file": "design-buffet.glb",
+    "width": 2170,
+    "height": 834,
+    "depth": 478,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 2.17,
+      "height": 0.834,
+      "depth": 0.478
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        2.17,
+        0.834,
+        0.478
+      ],
+      "center": [
+        0,
+        0.417,
+        0
+      ]
+    },
+    "defaultFront": "fold",
+    "bespoke": true,
+    "source": "../atelier.js",
+    "triangles": 1656,
+    "bytes": 40436
+  },
+  {
+    "id": "design-pantry",
+    "actions": 8,
+    "name": "内嵌电器高柜",
+    "category": "餐厨",
+    "file": "design-pantry.glb",
+    "width": 3040,
+    "height": 2380,
+    "depth": 660,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 3.04,
+      "height": 2.38,
+      "depth": 0.66
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        3.04,
+        2.38,
+        0.66
+      ],
+      "center": [
+        0,
+        1.19,
+        0
+      ]
+    },
+    "defaultFront": "line",
+    "bespoke": true,
+    "source": "../atelier.js",
+    "triangles": 6444,
+    "bytes": 139900
+  },
+  {
+    "id": "design-entry",
+    "actions": 14,
+    "name": "悬挑换鞋座",
+    "category": "玄关与书房",
+    "file": "design-entry.glb",
+    "width": 2720,
+    "height": 2390,
+    "depth": 535,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 2.72,
+      "height": 2.39,
+      "depth": 0.535
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        2.72,
+        2.39,
+        0.535
+      ],
+      "center": [
+        0,
+        1.195,
+        0
+      ]
+    },
+    "defaultFront": "louvre",
+    "bespoke": true,
+    "source": "../atelier.js",
+    "triangles": 7320,
+    "bytes": 228080
+  },
+  {
+    "id": "design-floating",
+    "actions": 3,
+    "name": "悬浮玄关台",
+    "category": "玄关与书房",
+    "file": "design-floating.glb",
+    "width": 1880,
+    "height": 1130,
+    "depth": 390,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.88,
+      "height": 1.13,
+      "depth": 0.39
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.88,
+        1.13,
+        0.39
+      ],
+      "center": [
+        0,
+        0.565,
+        0
+      ]
+    },
+    "defaultFront": "relief",
+    "bespoke": true,
+    "source": "../atelier.js",
+    "triangles": 4264,
+    "bytes": 89112
+  },
+  {
+    "id": "design-bureau",
+    "actions": 8,
+    "name": "嵌入式工作台",
+    "category": "玄关与书房",
+    "file": "design-bureau.glb",
+    "width": 2780,
+    "height": 2280,
+    "depth": 610,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 2.78,
+      "height": 2.28,
+      "depth": 0.61
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        2.78,
+        2.28,
+        0.61
+      ],
+      "center": [
+        0,
+        1.14,
+        0
+      ]
+    },
+    "defaultFront": "split",
+    "bespoke": true,
+    "source": "../atelier.js",
+    "triangles": 8008,
+    "bytes": 170432
+  },
+  {
+    "id": "design-grid",
+    "actions": 7,
+    "name": "通透格架与封闭盒",
+    "category": "玄关与书房",
+    "file": "design-grid.glb",
+    "width": 3000,
+    "height": 2100,
+    "depth": 405,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 3,
+      "height": 2.1,
+      "depth": 0.405
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        3,
+        2.1,
+        0.405
+      ],
+      "center": [
+        0,
+        1.05,
+        0
+      ]
+    },
+    "defaultFront": "frame",
+    "bespoke": true,
+    "source": "../atelier.js",
+    "triangles": 13992,
+    "bytes": 266560
+  },
+  {
+    "id": "door-flush",
+    "actions": 2,
+    "name": "无拉手柜",
+    "category": "门型",
+    "file": "door-flush.glb",
+    "width": 960,
+    "height": 2100,
+    "depth": 540,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.96,
+      "height": 2.1,
+      "depth": 0.54
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.96,
+        2.1,
+        0.54
+      ],
+      "center": [
+        0,
+        1.05,
+        0
+      ]
+    },
+    "defaultFront": "flush",
+    "doorSample": true,
+    "source": "../atelier.js",
+    "triangles": 1068,
+    "bytes": 26080
+  },
+  {
+    "id": "door-groove",
+    "actions": 2,
+    "name": "通高拉槽柜",
+    "category": "门型",
+    "file": "door-groove.glb",
+    "width": 960,
+    "height": 2100,
+    "depth": 540,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.96,
+      "height": 2.1,
+      "depth": 0.54
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.96,
+        2.1,
+        0.54
+      ],
+      "center": [
+        0,
+        1.05,
+        0
+      ]
+    },
+    "defaultFront": "groove",
+    "doorSample": true,
+    "source": "../atelier.js",
+    "triangles": 1500,
+    "bytes": 34064
+  },
+  {
+    "id": "door-pull",
+    "actions": 2,
+    "name": "细长拉手柜",
+    "category": "门型",
+    "file": "door-pull.glb",
+    "width": 960,
+    "height": 2100,
+    "depth": 540,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.96,
+      "height": 2.1,
+      "depth": 0.54
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.96,
+        2.1,
+        0.54
+      ],
+      "center": [
+        0,
+        1.05,
+        0
+      ]
+    },
+    "defaultFront": "pull",
+    "doorSample": true,
+    "source": "../atelier.js",
+    "triangles": 1716,
+    "bytes": 39656
+  },
+  {
+    "id": "door-frame",
+    "actions": 2,
+    "name": "窄边内框柜",
+    "category": "门型",
+    "file": "door-frame.glb",
+    "width": 960,
+    "height": 2100,
+    "depth": 540,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.96,
+      "height": 2.1,
+      "depth": 0.54
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.96,
+        2.1,
+        0.54
+      ],
+      "center": [
+        0,
+        1.05,
+        0
+      ]
+    },
+    "defaultFront": "frame",
+    "doorSample": true,
+    "source": "../atelier.js",
+    "triangles": 1932,
+    "bytes": 42036
+  },
+  {
+    "id": "door-vitrine",
+    "actions": 2,
+    "name": "玻璃细框柜",
+    "category": "门型",
+    "file": "door-vitrine.glb",
+    "width": 960,
+    "height": 2100,
+    "depth": 540,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.96,
+      "height": 2.1,
+      "depth": 0.54
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.96,
+        2.1,
+        0.54
+      ],
+      "center": [
+        0,
+        1.05,
+        0
+      ]
+    },
+    "defaultFront": "vitrine",
+    "doorSample": true,
+    "source": "../atelier.js",
+    "triangles": 6332,
+    "bytes": 123476
+  },
+  {
+    "id": "door-reed",
+    "actions": 2,
+    "name": "竖向格栅柜",
+    "category": "门型",
+    "file": "door-reed.glb",
+    "width": 960,
+    "height": 2100,
+    "depth": 540,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.96,
+      "height": 2.1,
+      "depth": 0.54
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.96,
+        2.1,
+        0.54
+      ],
+      "center": [
+        0,
+        1.05,
+        0
+      ]
+    },
+    "defaultFront": "reed",
+    "doorSample": true,
+    "source": "../atelier.js",
+    "triangles": 1332,
+    "bytes": 40352
+  },
+  {
+    "id": "door-louvre",
+    "actions": 2,
+    "name": "横百叶柜",
+    "category": "门型",
+    "file": "door-louvre.glb",
+    "width": 960,
+    "height": 2100,
+    "depth": 540,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.96,
+      "height": 2.1,
+      "depth": 0.54
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.96,
+        2.1,
+        0.54
+      ],
+      "center": [
+        0,
+        1.05,
+        0
+      ]
+    },
+    "defaultFront": "louvre",
+    "doorSample": true,
+    "source": "../atelier.js",
+    "triangles": 1812,
+    "bytes": 66276
+  },
+  {
+    "id": "door-line",
+    "actions": 2,
+    "name": "横向暗拉柜",
+    "category": "门型",
+    "file": "door-line.glb",
+    "width": 960,
+    "height": 2100,
+    "depth": 540,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.96,
+      "height": 2.1,
+      "depth": 0.54
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.96,
+        2.1,
+        0.54
+      ],
+      "center": [
+        0,
+        1.05,
+        0
+      ]
+    },
+    "defaultFront": "line",
+    "doorSample": true,
+    "source": "../atelier.js",
+    "triangles": 1500,
+    "bytes": 34064
+  },
+  {
+    "id": "door-split",
+    "actions": 2,
+    "name": "偏心分割柜",
+    "category": "门型",
+    "file": "door-split.glb",
+    "width": 960,
+    "height": 2100,
+    "depth": 540,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.96,
+      "height": 2.1,
+      "depth": 0.54
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.96,
+        2.1,
+        0.54
+      ],
+      "center": [
+        0,
+        1.05,
+        0
+      ]
+    },
+    "defaultFront": "split",
+    "doorSample": true,
+    "source": "../atelier.js",
+    "triangles": 1500,
+    "bytes": 34060
+  },
+  {
+    "id": "door-relief",
+    "actions": 2,
+    "name": "双层浮框柜",
+    "category": "门型",
+    "file": "door-relief.glb",
+    "width": 960,
+    "height": 2100,
+    "depth": 540,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.96,
+      "height": 2.1,
+      "depth": 0.54
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.96,
+        2.1,
+        0.54
+      ],
+      "center": [
+        0,
+        1.05,
+        0
+      ]
+    },
+    "defaultFront": "relief",
+    "doorSample": true,
+    "source": "../atelier.js",
+    "triangles": 2148,
+    "bytes": 46016
+  },
+  {
+    "id": "door-fold",
+    "actions": 2,
+    "name": "斜切拼板柜",
+    "category": "门型",
+    "file": "door-fold.glb",
+    "width": 960,
+    "height": 2100,
+    "depth": 540,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.96,
+      "height": 2.1,
+      "depth": 0.54
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.96,
+        2.1,
+        0.54
+      ],
+      "center": [
+        0,
+        1.05,
+        0
+      ]
+    },
+    "defaultFront": "fold",
+    "doorSample": true,
+    "source": "../atelier.js",
+    "triangles": 900,
+    "bytes": 24684
+  },
+  {
+    "id": "door-screen",
+    "actions": 2,
+    "name": "半透竖棂柜",
+    "category": "门型",
+    "file": "door-screen.glb",
+    "width": 960,
+    "height": 2100,
+    "depth": 540,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.96,
+      "height": 2.1,
+      "depth": 0.54
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.96,
+        2.1,
+        0.54
+      ],
+      "center": [
+        0,
+        1.05,
+        0
+      ]
+    },
+    "defaultFront": "screen",
+    "doorSample": true,
+    "source": "../atelier.js",
+    "triangles": 7412,
+    "bytes": 143400
+  },
+  {
+    "id": "line-arcade",
+    "actions": 8,
+    "name": "玻璃廊桥衣墙",
+    "category": "衣帽间",
+    "file": "line-arcade.glb",
+    "width": 3220,
+    "height": 2590,
+    "depth": 636,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 3.22,
+      "height": 2.59,
+      "depth": 0.636
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        3.22,
+        2.59,
+        0.636
+      ],
+      "center": [
+        0,
+        1.295,
+        0
+      ]
+    },
+    "tier": "高定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 15444,
+    "bytes": 373260
+  },
+  {
+    "id": "line-bridal",
+    "actions": 4,
+    "name": "长礼服挑空柜",
+    "category": "衣帽间",
+    "file": "line-bridal.glb",
+    "width": 2060,
+    "height": 2450,
+    "depth": 650,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 2.06,
+      "height": 2.45,
+      "depth": 0.65
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        2.06,
+        2.45,
+        0.65
+      ],
+      "center": [
+        0,
+        1.225,
+        0
+      ]
+    },
+    "tier": "高定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 6036,
+    "bytes": 159172
+  },
+  {
+    "id": "line-attire",
+    "actions": 2,
+    "name": "坐凳通镜衣帽台",
+    "category": "衣帽间",
+    "file": "line-attire.glb",
+    "width": 2680,
+    "height": 2360,
+    "depth": 760,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 2.68,
+      "height": 2.36,
+      "depth": 0.76
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        2.68,
+        2.36,
+        0.76
+      ],
+      "center": [
+        0,
+        1.18,
+        0
+      ]
+    },
+    "tier": "高定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 9848,
+    "bytes": 188548
+  },
+  {
+    "id": "line-shoebox",
+    "actions": 10,
+    "name": "斜层展鞋墙",
+    "category": "衣帽间",
+    "file": "line-shoebox.glb",
+    "width": 2250,
+    "height": 2290,
+    "depth": 420,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 2.25,
+      "height": 2.29,
+      "depth": 0.42
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        2.25,
+        2.29,
+        0.42
+      ],
+      "center": [
+        0,
+        1.145,
+        0
+      ]
+    },
+    "tier": "高定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 13608,
+    "bytes": 263732
+  },
+  {
+    "id": "line-port",
+    "actions": 4,
+    "name": "门洞双塔书柜",
+    "category": "书房",
+    "file": "line-port.glb",
+    "width": 3120,
+    "height": 2670,
+    "depth": 390,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 3.12,
+      "height": 2.67,
+      "depth": 0.39
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        3.12,
+        2.67,
+        0.39
+      ],
+      "center": [
+        0,
+        1.335,
+        0
+      ]
+    },
+    "tier": "高定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 11596,
+    "bytes": 220164
+  },
+  {
+    "id": "line-loft",
+    "actions": 1,
+    "name": "带梯错层藏书阁",
+    "category": "书房",
+    "file": "line-loft.glb",
+    "width": 3560,
+    "height": 2820,
+    "depth": 840,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 3.56,
+      "height": 2.82,
+      "depth": 0.84
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        3.56,
+        2.82,
+        0.84
+      ],
+      "center": [
+        0,
+        1.41,
+        0
+      ]
+    },
+    "tier": "高定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 21256,
+    "bytes": 409136
+  },
+  {
+    "id": "line-window",
+    "actions": 7,
+    "name": "长窗读书龛",
+    "category": "客厅",
+    "file": "line-window.glb",
+    "width": 3260,
+    "height": 2320,
+    "depth": 710,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 3.26,
+      "height": 2.32,
+      "depth": 0.71
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        3.26,
+        2.32,
+        0.71
+      ],
+      "center": [
+        0,
+        1.16,
+        0
+      ]
+    },
+    "tier": "高定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 14080,
+    "bytes": 268748
+  },
+  {
+    "id": "line-slat",
+    "actions": 2,
+    "name": "隔扇双面展墙",
+    "category": "客厅",
+    "file": "line-slat.glb",
+    "width": 2630,
+    "height": 2180,
+    "depth": 450,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 2.63,
+      "height": 2.18,
+      "depth": 0.45
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        2.63,
+        2.18,
+        0.45
+      ],
+      "center": [
+        0,
+        1.09,
+        0
+      ]
+    },
+    "tier": "高定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 6948,
+    "bytes": 152120
+  },
+  {
+    "id": "line-jewel",
+    "actions": 9,
+    "name": "曲端珠宝陈列柜",
+    "category": "衣帽间",
+    "file": "line-jewel.glb",
+    "width": 1910,
+    "height": 937,
+    "depth": 805,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.91,
+      "height": 0.937,
+      "depth": 0.805
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.91,
+        0.937,
+        0.805
+      ],
+      "center": [
+        0,
+        0.4685,
+        0
+      ]
+    },
+    "tier": "高定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 10532,
+    "bytes": 223128
+  },
+  {
+    "id": "line-capsule",
+    "actions": 4,
+    "name": "圆舷唱片长柜",
+    "category": "客厅",
+    "file": "line-capsule.glb",
+    "width": 2340,
+    "height": 730,
+    "depth": 493,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 2.34,
+      "height": 0.73,
+      "depth": 0.493
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        2.34,
+        0.73,
+        0.493
+      ],
+      "center": [
+        0,
+        0.365,
+        0
+      ]
+    },
+    "tier": "高定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 8068,
+    "bytes": 170880
+  },
+  {
+    "id": "line-vault",
+    "actions": 2,
+    "name": "卷门藏酒边柜",
+    "category": "餐厅",
+    "file": "line-vault.glb",
+    "width": 1980,
+    "height": 1080,
+    "depth": 570,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.98,
+      "height": 1.08,
+      "depth": 0.57
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.98,
+        1.08,
+        0.57
+      ],
+      "center": [
+        0,
+        0.54,
+        0
+      ]
+    },
+    "tier": "高定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 7824,
+    "bytes": 213136
+  },
+  {
+    "id": "line-wing",
+    "actions": 2,
+    "name": "双翼端景高柜",
+    "category": "玄关",
+    "file": "line-wing.glb",
+    "width": 1410,
+    "height": 1720,
+    "depth": 468,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.41,
+      "height": 1.72,
+      "depth": 0.468
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.41,
+        1.72,
+        0.468
+      ],
+      "center": [
+        0,
+        0.86,
+        0
+      ]
+    },
+    "tier": "高定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 9068,
+    "bytes": 265572
+  },
+  {
+    "id": "line-float",
+    "actions": 3,
+    "name": "偏轴悬托餐边柜",
+    "category": "餐厅",
+    "file": "line-float.glb",
+    "width": 2620,
+    "height": 865,
+    "depth": 530,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 2.62,
+      "height": 0.865,
+      "depth": 0.53
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        2.62,
+        0.865,
+        0.53
+      ],
+      "center": [
+        0,
+        0.4325,
+        0
+      ]
+    },
+    "tier": "高定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 3592,
+    "bytes": 86324
+  },
+  {
+    "id": "line-plinth",
+    "actions": 3,
+    "name": "双层弧边茶器柜",
+    "category": "餐厅",
+    "file": "line-plinth.glb",
+    "width": 1860,
+    "height": 1360,
+    "depth": 468,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.86,
+      "height": 1.36,
+      "depth": 0.468
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.86,
+        1.36,
+        0.468
+      ],
+      "center": [
+        0,
+        0.68,
+        0
+      ]
+    },
+    "tier": "高定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 6884,
+    "bytes": 148460
+  },
+  {
+    "id": "line-hearth",
+    "actions": 12,
+    "name": "上揭锅具壁厨",
+    "category": "厨房",
+    "file": "line-hearth.glb",
+    "width": 3120,
+    "height": 2330,
+    "depth": 805,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 3.12,
+      "height": 2.33,
+      "depth": 0.805
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        3.12,
+        2.33,
+        0.805
+      ],
+      "center": [
+        0,
+        1.165,
+        0
+      ]
+    },
+    "tier": "高定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 10244,
+    "bytes": 212496
+  },
+  {
+    "id": "line-brewer",
+    "actions": 14,
+    "name": "烘焙咖啡壁台",
+    "category": "厨房",
+    "file": "line-brewer.glb",
+    "width": 2640,
+    "height": 2260,
+    "depth": 742,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 2.64,
+      "height": 2.26,
+      "depth": 0.742
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        2.64,
+        2.26,
+        0.742
+      ],
+      "center": [
+        0,
+        1.13,
+        0
+      ]
+    },
+    "tier": "高定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 14776,
+    "bytes": 297688
+  },
+  {
+    "id": "line-scullery",
+    "actions": 10,
+    "name": "净洗暗架工作墙",
+    "category": "厨房",
+    "file": "line-scullery.glb",
+    "width": 2860,
+    "height": 2210,
+    "depth": 775,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 2.86,
+      "height": 2.21,
+      "depth": 0.775
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        2.86,
+        2.21,
+        0.775
+      ],
+      "center": [
+        0,
+        1.105,
+        0
+      ]
+    },
+    "tier": "高定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 14136,
+    "bytes": 276068
+  },
+  {
+    "id": "line-wine",
+    "actions": 8,
+    "name": "多温区立式酒窖",
+    "category": "餐厅",
+    "file": "line-wine.glb",
+    "width": 2380,
+    "height": 2480,
+    "depth": 650,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 2.38,
+      "height": 2.48,
+      "depth": 0.65
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        2.38,
+        2.48,
+        0.65
+      ],
+      "center": [
+        0,
+        1.24,
+        0
+      ]
+    },
+    "tier": "高定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 23184,
+    "bytes": 438536
+  },
+  {
+    "id": "line-twins",
+    "actions": 4,
+    "name": "双圆盆镜塔柜",
+    "category": "卫浴",
+    "file": "line-twins.glb",
+    "width": 2490,
+    "height": 2020,
+    "depth": 565,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 2.49,
+      "height": 2.02,
+      "depth": 0.565
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        2.49,
+        2.02,
+        0.565
+      ],
+      "center": [
+        0,
+        1.01,
+        0
+      ]
+    },
+    "tier": "高定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 6316,
+    "bytes": 138424
+  },
+  {
+    "id": "line-basin",
+    "actions": 2,
+    "name": "端头错台盥洗柜",
+    "category": "卫浴",
+    "file": "line-basin.glb",
+    "width": 1760,
+    "height": 1980,
+    "depth": 550,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.76,
+      "height": 1.98,
+      "depth": 0.55
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.76,
+        1.98,
+        0.55
+      ],
+      "center": [
+        0,
+        0.99,
+        0
+      ]
+    },
+    "tier": "高定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 8720,
+    "bytes": 177132
+  },
+  {
+    "id": "line-spa",
+    "actions": 3,
+    "name": "浴椅浴巾一体墙",
+    "category": "卫浴",
+    "file": "line-spa.glb",
+    "width": 2270,
+    "height": 2180,
+    "depth": 577,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 2.27,
+      "height": 2.18,
+      "depth": 0.577
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        2.27,
+        2.18,
+        0.577
+      ],
+      "center": [
+        0,
+        1.09,
+        0
+      ]
+    },
+    "tier": "高定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 10764,
+    "bytes": 210792
+  },
+  {
+    "id": "line-vanish",
+    "actions": 5,
+    "name": "悬台双层壁镜柜",
+    "category": "卫浴",
+    "file": "line-vanish.glb",
+    "width": 1580,
+    "height": 1520,
+    "depth": 525,
+    "base": 415,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.58,
+      "height": 1.52,
+      "depth": 0.525
+    },
+    "baseHeight": 0.415,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.58,
+        1.52,
+        0.525
+      ],
+      "center": [
+        0,
+        0.76,
+        0
+      ]
+    },
+    "tier": "高定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 4320,
+    "bytes": 90348
+  },
+  {
+    "id": "line-arrival",
+    "actions": 6,
+    "name": "穿衣镜与玄关挂柜",
+    "category": "玄关",
+    "file": "line-arrival.glb",
+    "width": 1630,
+    "height": 2300,
+    "depth": 425,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.63,
+      "height": 2.3,
+      "depth": 0.425
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.63,
+        2.3,
+        0.425
+      ],
+      "center": [
+        0,
+        1.15,
+        0
+      ]
+    },
+    "tier": "中定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 6000,
+    "bytes": 125392
+  },
+  {
+    "id": "line-hatch",
+    "actions": 10,
+    "name": "通透端景鞋柜",
+    "category": "玄关",
+    "file": "line-hatch.glb",
+    "width": 1370,
+    "height": 2140,
+    "depth": 380,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.37,
+      "height": 2.14,
+      "depth": 0.38
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.37,
+        2.14,
+        0.38
+      ],
+      "center": [
+        0,
+        1.07,
+        0
+      ]
+    },
+    "tier": "中定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 11108,
+    "bytes": 216008
+  },
+  {
+    "id": "line-foyer",
+    "actions": 6,
+    "name": "回家换鞋寄物墙",
+    "category": "玄关",
+    "file": "line-foyer.glb",
+    "width": 2200,
+    "height": 2310,
+    "depth": 482,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 2.2,
+      "height": 2.31,
+      "depth": 0.482
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        2.2,
+        2.31,
+        0.482
+      ],
+      "center": [
+        0,
+        1.155,
+        0
+      ]
+    },
+    "tier": "中定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 11088,
+    "bytes": 240564
+  },
+  {
+    "id": "line-wrap",
+    "actions": 5,
+    "name": "侧挂长短双衣柜",
+    "category": "衣帽间",
+    "file": "line-wrap.glb",
+    "width": 1250,
+    "height": 2180,
+    "depth": 609,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.25,
+      "height": 2.18,
+      "depth": 0.609
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.25,
+        2.18,
+        0.609
+      ],
+      "center": [
+        0,
+        1.09,
+        0
+      ]
+    },
+    "tier": "中定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 7392,
+    "bytes": 200128
+  },
+  {
+    "id": "line-linen",
+    "actions": 7,
+    "name": "被服与窄抽塔柜",
+    "category": "衣帽间",
+    "file": "line-linen.glb",
+    "width": 1190,
+    "height": 2290,
+    "depth": 583,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.19,
+      "height": 2.29,
+      "depth": 0.583
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.19,
+        2.29,
+        0.583
+      ],
+      "center": [
+        0,
+        1.145,
+        0
+      ]
+    },
+    "tier": "中定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 7884,
+    "bytes": 152920
+  },
+  {
+    "id": "line-pairs",
+    "actions": 3,
+    "name": "旋转鞋架高柜",
+    "category": "衣帽间",
+    "file": "line-pairs.glb",
+    "width": 970,
+    "height": 2220,
+    "depth": 544,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.97,
+      "height": 2.22,
+      "depth": 0.544
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.97,
+        2.22,
+        0.544
+      ],
+      "center": [
+        0,
+        1.11,
+        0
+      ]
+    },
+    "tier": "中定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 4420,
+    "bytes": 88284
+  },
+  {
+    "id": "line-track",
+    "actions": 2,
+    "name": "多轨移门书柜",
+    "category": "书房",
+    "file": "line-track.glb",
+    "width": 2090,
+    "height": 1910,
+    "depth": 395,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 2.09,
+      "height": 1.91,
+      "depth": 0.395
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        2.09,
+        1.91,
+        0.395
+      ],
+      "center": [
+        0,
+        0.955,
+        0
+      ]
+    },
+    "tier": "中定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 13132,
+    "bytes": 248760
+  },
+  {
+    "id": "line-double",
+    "actions": 6,
+    "name": "双人分区学习柜",
+    "category": "书房",
+    "file": "line-double.glb",
+    "width": 2750,
+    "height": 1950,
+    "depth": 610,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 2.75,
+      "height": 1.95,
+      "depth": 0.61
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        2.75,
+        1.95,
+        0.61
+      ],
+      "center": [
+        0,
+        0.975,
+        0
+      ]
+    },
+    "tier": "中定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 8604,
+    "bytes": 176280
+  },
+  {
+    "id": "line-mail",
+    "actions": 6,
+    "name": "卷宗与信件分拣柜",
+    "category": "书房",
+    "file": "line-mail.glb",
+    "width": 1430,
+    "height": 1410,
+    "depth": 379,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.43,
+      "height": 1.41,
+      "depth": 0.379
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.43,
+        1.41,
+        0.379
+      ],
+      "center": [
+        0,
+        0.705,
+        0
+      ]
+    },
+    "tier": "中定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 9888,
+    "bytes": 198240
+  },
+  {
+    "id": "line-piano",
+    "actions": 1,
+    "name": "琴谱与键盘收纳台",
+    "category": "书房",
+    "file": "line-piano.glb",
+    "width": 1730,
+    "height": 1580,
+    "depth": 514,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.73,
+      "height": 1.58,
+      "depth": 0.514
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.73,
+        1.58,
+        0.514
+      ],
+      "center": [
+        0,
+        0.79,
+        0
+      ]
+    },
+    "tier": "中定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 8424,
+    "bytes": 158372
+  },
+  {
+    "id": "line-cinema",
+    "actions": 7,
+    "name": "幕布投影收纳墙",
+    "category": "客厅",
+    "file": "line-cinema.glb",
+    "width": 3180,
+    "height": 2220,
+    "depth": 438,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 3.18,
+      "height": 2.22,
+      "depth": 0.438
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        3.18,
+        2.22,
+        0.438
+      ],
+      "center": [
+        0,
+        1.11,
+        0
+      ]
+    },
+    "tier": "中定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 11804,
+    "bytes": 230500
+  },
+  {
+    "id": "line-radio",
+    "actions": 3,
+    "name": "黑胶试听边柜",
+    "category": "客厅",
+    "file": "line-radio.glb",
+    "width": 1480,
+    "height": 1060,
+    "depth": 485,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.48,
+      "height": 1.06,
+      "depth": 0.485
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.48,
+        1.06,
+        0.485
+      ],
+      "center": [
+        0,
+        0.53,
+        0
+      ]
+    },
+    "tier": "中定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 6992,
+    "bytes": 142384
+  },
+  {
+    "id": "line-porcelain",
+    "actions": 9,
+    "name": "瓷碟挂杯柜",
+    "category": "餐厅",
+    "file": "line-porcelain.glb",
+    "width": 1590,
+    "height": 1890,
+    "depth": 443,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.59,
+      "height": 1.89,
+      "depth": 0.443
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.59,
+        1.89,
+        0.443
+      ],
+      "center": [
+        0,
+        0.945,
+        0
+      ]
+    },
+    "tier": "中定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 9320,
+    "bytes": 198864
+  },
+  {
+    "id": "line-caddy",
+    "actions": 8,
+    "name": "早餐与杯具餐柜",
+    "category": "餐厅",
+    "file": "line-caddy.glb",
+    "width": 1660,
+    "height": 1720,
+    "depth": 485,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.66,
+      "height": 1.72,
+      "depth": 0.485
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.66,
+        1.72,
+        0.485
+      ],
+      "center": [
+        0,
+        0.86,
+        0
+      ]
+    },
+    "tier": "中定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 10924,
+    "bytes": 214836
+  },
+  {
+    "id": "line-silo",
+    "actions": 3,
+    "name": "拉出干货仓柜",
+    "category": "厨房",
+    "file": "line-silo.glb",
+    "width": 915,
+    "height": 2190,
+    "depth": 857,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.915,
+      "height": 2.19,
+      "depth": 0.857
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.915,
+        2.19,
+        0.857
+      ],
+      "center": [
+        0,
+        1.095,
+        0
+      ]
+    },
+    "tier": "中定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 8616,
+    "bytes": 177260
+  },
+  {
+    "id": "line-column",
+    "actions": 10,
+    "name": "嵌入双机饮水柜",
+    "category": "厨房",
+    "file": "line-column.glb",
+    "width": 1380,
+    "height": 2310,
+    "depth": 628,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.38,
+      "height": 2.31,
+      "depth": 0.628
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.38,
+        2.31,
+        0.628
+      ],
+      "center": [
+        0,
+        1.155,
+        0
+      ]
+    },
+    "tier": "中定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 11560,
+    "bytes": 235316
+  },
+  {
+    "id": "line-prep",
+    "actions": 5,
+    "name": "备菜切配柜",
+    "category": "厨房",
+    "file": "line-prep.glb",
+    "width": 1540,
+    "height": 1620,
+    "depth": 635,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.54,
+      "height": 1.62,
+      "depth": 0.635
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.54,
+        1.62,
+        0.635
+      ],
+      "center": [
+        0,
+        0.81,
+        0
+      ]
+    },
+    "tier": "中定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 7560,
+    "bytes": 147060
+  },
+  {
+    "id": "line-wash",
+    "actions": 8,
+    "name": "洗衣池叠机组合",
+    "category": "家政",
+    "file": "line-wash.glb",
+    "width": 1870,
+    "height": 2320,
+    "depth": 694,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.87,
+      "height": 2.32,
+      "depth": 0.694
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.87,
+        2.32,
+        0.694
+      ],
+      "center": [
+        0,
+        1.16,
+        0
+      ]
+    },
+    "tier": "中定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 10044,
+    "bytes": 215216
+  },
+  {
+    "id": "line-press",
+    "actions": 5,
+    "name": "熨衣抽板收纳柜",
+    "category": "家政",
+    "file": "line-press.glb",
+    "width": 1390,
+    "height": 2020,
+    "depth": 845,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.39,
+      "height": 2.02,
+      "depth": 0.845
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.39,
+        2.02,
+        0.845
+      ],
+      "center": [
+        0,
+        1.01,
+        0
+      ]
+    },
+    "tier": "中定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 5992,
+    "bytes": 140824
+  },
+  {
+    "id": "line-robot",
+    "actions": 2,
+    "name": "清洁基站工具柜",
+    "category": "家政",
+    "file": "line-robot.glb",
+    "width": 1240,
+    "height": 2140,
+    "depth": 583,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.24,
+      "height": 2.14,
+      "depth": 0.583
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.24,
+        2.14,
+        0.583
+      ],
+      "center": [
+        0,
+        1.07,
+        0
+      ]
+    },
+    "tier": "中定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 4748,
+    "bytes": 94708
+  },
+  {
+    "id": "line-chalk",
+    "actions": 4,
+    "name": "黑板玩具储藏墙",
+    "category": "儿童房",
+    "file": "line-chalk.glb",
+    "width": 1970,
+    "height": 1650,
+    "depth": 415,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.97,
+      "height": 1.65,
+      "depth": 0.415
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.97,
+        1.65,
+        0.415
+      ],
+      "center": [
+        0,
+        0.825,
+        0
+      ]
+    },
+    "tier": "中定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 8100,
+    "bytes": 154320
+  },
+  {
+    "id": "line-nest",
+    "actions": 2,
+    "name": "绘本阶梯与坐榻",
+    "category": "儿童房",
+    "file": "line-nest.glb",
+    "width": 1830,
+    "height": 1340,
+    "depth": 541,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.83,
+      "height": 1.34,
+      "depth": 0.541
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.83,
+        1.34,
+        0.541
+      ],
+      "center": [
+        0,
+        0.67,
+        0
+      ]
+    },
+    "tier": "中定",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 6176,
+    "bytes": 120124
+  },
+  {
+    "id": "line-pegs",
+    "actions": 0,
+    "name": "钥匙挂钩搁架",
+    "category": "玄关",
+    "file": "line-pegs.glb",
+    "width": 950,
+    "height": 905,
+    "depth": 300,
+    "base": 1040,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.95,
+      "height": 0.905,
+      "depth": 0.3
+    },
+    "baseHeight": 1.04,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.95,
+        0.905,
+        0.3
+      ],
+      "center": [
+        0,
+        0.4525,
+        0
+      ]
+    },
+    "tier": "基础",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 3348,
+    "bytes": 85412
+  },
+  {
+    "id": "line-boots",
+    "actions": 0,
+    "name": "雨伞与长靴架",
+    "category": "玄关",
+    "file": "line-boots.glb",
+    "width": 779,
+    "height": 885,
+    "depth": 344,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.779,
+      "height": 0.885,
+      "depth": 0.344
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.779,
+        0.885,
+        0.344
+      ],
+      "center": [
+        0,
+        0.4425,
+        0
+      ]
+    },
+    "tier": "基础",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 3072,
+    "bytes": 74152
+  },
+  {
+    "id": "line-deck",
+    "actions": 2,
+    "name": "悬层书写台",
+    "category": "书房",
+    "file": "line-deck.glb",
+    "width": 960,
+    "height": 987,
+    "depth": 493,
+    "base": 650,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.96,
+      "height": 0.987,
+      "depth": 0.493
+    },
+    "baseHeight": 0.65,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.96,
+        0.987,
+        0.493
+      ],
+      "center": [
+        0,
+        0.4935,
+        0
+      ]
+    },
+    "tier": "基础",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 4116,
+    "bytes": 80684
+  },
+  {
+    "id": "line-paper",
+    "actions": 7,
+    "name": "制图纸张平抽柜",
+    "category": "书房",
+    "file": "line-paper.glb",
+    "width": 950,
+    "height": 692,
+    "depth": 560,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.95,
+      "height": 0.692,
+      "depth": 0.56
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.95,
+        0.692,
+        0.56
+      ],
+      "center": [
+        0,
+        0.346,
+        0
+      ]
+    },
+    "tier": "基础",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 10044,
+    "bytes": 193904
+  },
+  {
+    "id": "line-tape",
+    "actions": 0,
+    "name": "磁带与光碟架",
+    "category": "客厅",
+    "file": "line-tape.glb",
+    "width": 858,
+    "height": 1020,
+    "depth": 175,
+    "base": 480,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.858,
+      "height": 1.02,
+      "depth": 0.175
+    },
+    "baseHeight": 0.48,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.858,
+        1.02,
+        0.175
+      ],
+      "center": [
+        0,
+        0.51,
+        0
+      ]
+    },
+    "tier": "基础",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 4920,
+    "bytes": 97628
+  },
+  {
+    "id": "line-spin",
+    "actions": 4,
+    "name": "唱片推车",
+    "category": "客厅",
+    "file": "line-spin.glb",
+    "width": 786,
+    "height": 726,
+    "depth": 446,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.786,
+      "height": 0.726,
+      "depth": 0.446
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.786,
+        0.726,
+        0.446
+      ],
+      "center": [
+        0,
+        0.363,
+        0
+      ]
+    },
+    "tier": "基础",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 6512,
+    "bytes": 141856
+  },
+  {
+    "id": "line-screen",
+    "actions": 5,
+    "name": "层架透景花箱柜",
+    "category": "客厅",
+    "file": "line-screen.glb",
+    "width": 1260,
+    "height": 1420,
+    "depth": 394,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.26,
+      "height": 1.42,
+      "depth": 0.394
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.26,
+        1.42,
+        0.394
+      ],
+      "center": [
+        0,
+        0.71,
+        0
+      ]
+    },
+    "tier": "基础",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 8192,
+    "bytes": 176812
+  },
+  {
+    "id": "line-bottles",
+    "actions": 0,
+    "name": "斜格酒瓶陈列架",
+    "category": "餐厅",
+    "file": "line-bottles.glb",
+    "width": 755,
+    "height": 961,
+    "depth": 397,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.755,
+      "height": 0.961,
+      "depth": 0.397
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.755,
+        0.961,
+        0.397
+      ],
+      "center": [
+        0,
+        0.4805,
+        0
+      ]
+    },
+    "tier": "基础",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 5596,
+    "bytes": 105016
+  },
+  {
+    "id": "line-cart",
+    "actions": 1,
+    "name": "双层茶水车",
+    "category": "餐厅",
+    "file": "line-cart.glb",
+    "width": 835,
+    "height": 810,
+    "depth": 455,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.835,
+      "height": 0.81,
+      "depth": 0.455
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.835,
+        0.81,
+        0.455
+      ],
+      "center": [
+        0,
+        0.405,
+        0
+      ]
+    },
+    "tier": "基础",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 2936,
+    "bytes": 78040
+  },
+  {
+    "id": "line-jars",
+    "actions": 1,
+    "name": "侧开调料拉篮柜",
+    "category": "厨房",
+    "file": "line-jars.glb",
+    "width": 355,
+    "height": 800,
+    "depth": 802,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.355,
+      "height": 0.8,
+      "depth": 0.802
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.355,
+        0.8,
+        0.802
+      ],
+      "center": [
+        0,
+        0.4,
+        0
+      ]
+    },
+    "tier": "基础",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 3396,
+    "bytes": 71176
+  },
+  {
+    "id": "line-pots",
+    "actions": 2,
+    "name": "锅盖分槽地柜",
+    "category": "厨房",
+    "file": "line-pots.glb",
+    "width": 800,
+    "height": 806,
+    "depth": 580,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.8,
+      "height": 0.806,
+      "depth": 0.58
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.8,
+        0.806,
+        0.58
+      ],
+      "center": [
+        0,
+        0.403,
+        0
+      ]
+    },
+    "tier": "基础",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 2752,
+    "bytes": 72584
+  },
+  {
+    "id": "line-grain",
+    "actions": 3,
+    "name": "米面双桶抽柜",
+    "category": "厨房",
+    "file": "line-grain.glb",
+    "width": 680,
+    "height": 809,
+    "depth": 683,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.68,
+      "height": 0.809,
+      "depth": 0.683
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.68,
+        0.809,
+        0.683
+      ],
+      "center": [
+        0,
+        0.4045,
+        0
+      ]
+    },
+    "tier": "基础",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 3728,
+    "bytes": 77332
+  },
+  {
+    "id": "line-rack",
+    "actions": 0,
+    "name": "吊挂沥水架柜",
+    "category": "厨房",
+    "file": "line-rack.glb",
+    "width": 900,
+    "height": 713,
+    "depth": 308,
+    "base": 1390,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.9,
+      "height": 0.713,
+      "depth": 0.308
+    },
+    "baseHeight": 1.39,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.9,
+        0.713,
+        0.308
+      ],
+      "center": [
+        0,
+        0.3565,
+        0
+      ]
+    },
+    "tier": "基础",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 3872,
+    "bytes": 105412
+  },
+  {
+    "id": "line-panels",
+    "actions": 1,
+    "name": "裤装夹杆柜",
+    "category": "衣帽间",
+    "file": "line-panels.glb",
+    "width": 745,
+    "height": 945,
+    "depth": 547,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.745,
+      "height": 0.945,
+      "depth": 0.547
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.745,
+        0.945,
+        0.547
+      ],
+      "center": [
+        0,
+        0.4725,
+        0
+      ]
+    },
+    "tier": "基础",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 2112,
+    "bytes": 46748
+  },
+  {
+    "id": "line-ties",
+    "actions": 5,
+    "name": "配饰分格敞口柜",
+    "category": "衣帽间",
+    "file": "line-ties.glb",
+    "width": 875,
+    "height": 950,
+    "depth": 538,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.875,
+      "height": 0.95,
+      "depth": 0.538
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.875,
+        0.95,
+        0.538
+      ],
+      "center": [
+        0,
+        0.475,
+        0
+      ]
+    },
+    "tier": "基础",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 6768,
+    "bytes": 132352
+  },
+  {
+    "id": "line-folds",
+    "actions": 2,
+    "name": "亚麻叠衣框架",
+    "category": "衣帽间",
+    "file": "line-folds.glb",
+    "width": 808,
+    "height": 1675,
+    "depth": 405,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.808,
+      "height": 1.675,
+      "depth": 0.405
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.808,
+        1.675,
+        0.405
+      ],
+      "center": [
+        0,
+        0.8375,
+        0
+      ]
+    },
+    "tier": "基础",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 5064,
+    "bytes": 98472
+  },
+  {
+    "id": "line-cubes",
+    "actions": 4,
+    "name": "活动收纳筐架",
+    "category": "儿童房",
+    "file": "line-cubes.glb",
+    "width": 887,
+    "height": 765,
+    "depth": 390,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.887,
+      "height": 0.765,
+      "depth": 0.39
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.887,
+        0.765,
+        0.39
+      ],
+      "center": [
+        0,
+        0.3825,
+        0
+      ]
+    },
+    "tier": "基础",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 4308,
+    "bytes": 86336
+  },
+  {
+    "id": "line-stories",
+    "actions": 0,
+    "name": "正面绘本展架",
+    "category": "儿童房",
+    "file": "line-stories.glb",
+    "width": 813,
+    "height": 895,
+    "depth": 315,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.813,
+      "height": 0.895,
+      "depth": 0.315
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.813,
+        0.895,
+        0.315
+      ],
+      "center": [
+        0,
+        0.4475,
+        0
+      ]
+    },
+    "tier": "基础",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 2736,
+    "bytes": 54328
+  },
+  {
+    "id": "line-soap",
+    "actions": 0,
+    "name": "洗护用品窄架",
+    "category": "卫浴",
+    "file": "line-soap.glb",
+    "width": 580,
+    "height": 1280,
+    "depth": 268,
+    "base": 325,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.58,
+      "height": 1.28,
+      "depth": 0.268
+    },
+    "baseHeight": 0.325,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.58,
+        1.28,
+        0.268
+      ],
+      "center": [
+        0,
+        0.64,
+        0
+      ]
+    },
+    "tier": "基础",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 5088,
+    "bytes": 111748
+  },
+  {
+    "id": "line-rail",
+    "actions": 2,
+    "name": "毛巾扶手卷纸柜",
+    "category": "卫浴",
+    "file": "line-rail.glb",
+    "width": 747,
+    "height": 855,
+    "depth": 346,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.747,
+      "height": 0.855,
+      "depth": 0.346
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.747,
+        0.855,
+        0.346
+      ],
+      "center": [
+        0,
+        0.4275,
+        0
+      ]
+    },
+    "tier": "基础",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 3756,
+    "bytes": 80700
+  },
+  {
+    "id": "line-sort",
+    "actions": 3,
+    "name": "晾晒分色篮架",
+    "category": "家政",
+    "file": "line-sort.glb",
+    "width": 1020,
+    "height": 1630,
+    "depth": 474,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.02,
+      "height": 1.63,
+      "depth": 0.474
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.02,
+        1.63,
+        0.474
+      ],
+      "center": [
+        0,
+        0.815,
+        0
+      ]
+    },
+    "tier": "基础",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 5856,
+    "bytes": 158372
+  },
+  {
+    "id": "line-tools",
+    "actions": 6,
+    "name": "家用工具挂板柜",
+    "category": "家政",
+    "file": "line-tools.glb",
+    "width": 923,
+    "height": 1460,
+    "depth": 440,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.923,
+      "height": 1.46,
+      "depth": 0.44
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.923,
+        1.46,
+        0.44
+      ],
+      "center": [
+        0,
+        0.73,
+        0
+      ]
+    },
+    "tier": "基础",
+    "collection": "cabinets",
+    "source": "../collection-cabinets.js",
+    "triangles": 7836,
+    "bytes": 169732
+  },
+  {
+    "id": "hobby-cha",
+    "actions": 4,
+    "name": "茶饼藏品墙",
+    "category": "茶室",
+    "file": "hobby-cha.glb",
+    "width": 2520,
+    "height": 2260,
+    "depth": 443,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 2.52,
+      "height": 2.26,
+      "depth": 0.443
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        2.52,
+        2.26,
+        0.443
+      ],
+      "center": [
+        0,
+        1.13,
+        0
+      ]
+    },
+    "tier": "高定",
+    "collection": "cabinets",
+    "source": "../collection-special.js",
+    "triangles": 13632,
+    "bytes": 316156
+  },
+  {
+    "id": "hobby-gallery",
+    "actions": 0,
+    "name": "连廊博古格",
+    "category": "书房",
+    "file": "hobby-gallery.glb",
+    "width": 2990,
+    "height": 2380,
+    "depth": 433,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 2.99,
+      "height": 2.38,
+      "depth": 0.433
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        2.99,
+        2.38,
+        0.433
+      ],
+      "center": [
+        0,
+        1.19,
+        0
+      ]
+    },
+    "tier": "高定",
+    "collection": "cabinets",
+    "source": "../collection-special.js",
+    "triangles": 6560,
+    "bytes": 171184
+  },
+  {
+    "id": "hobby-ink",
+    "actions": 7,
+    "name": "书画卷轴案柜",
+    "category": "书房",
+    "file": "hobby-ink.glb",
+    "width": 2530,
+    "height": 1030,
+    "depth": 812,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 2.53,
+      "height": 1.03,
+      "depth": 0.812
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        2.53,
+        1.03,
+        0.812
+      ],
+      "center": [
+        0,
+        0.515,
+        0
+      ]
+    },
+    "tier": "高定",
+    "collection": "cabinets",
+    "source": "../collection-special.js",
+    "triangles": 6840,
+    "bytes": 176984
+  },
+  {
+    "id": "hobby-plants",
+    "actions": 3,
+    "name": "双层玻璃花房",
+    "category": "阳台",
+    "file": "hobby-plants.glb",
+    "width": 1920,
+    "height": 2140,
+    "depth": 630,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.92,
+      "height": 2.14,
+      "depth": 0.63
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.92,
+        2.14,
+        0.63
+      ],
+      "center": [
+        0,
+        1.07,
+        0
+      ]
+    },
+    "tier": "高定",
+    "collection": "cabinets",
+    "source": "../collection-special.js",
+    "triangles": 17432,
+    "bytes": 334272
+  },
+  {
+    "id": "hobby-pet",
+    "actions": 4,
+    "name": "猫道与猫窝柜",
+    "category": "客厅",
+    "file": "hobby-pet.glb",
+    "width": 2060,
+    "height": 2030,
+    "depth": 514,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 2.06,
+      "height": 2.03,
+      "depth": 0.514
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        2.06,
+        2.03,
+        0.514
+      ],
+      "center": [
+        0,
+        1.015,
+        0
+      ]
+    },
+    "tier": "中定",
+    "collection": "cabinets",
+    "source": "../collection-special.js",
+    "triangles": 5980,
+    "bytes": 118384
+  },
+  {
+    "id": "hobby-scroll",
+    "actions": 3,
+    "name": "画框插槽柜",
+    "category": "书房",
+    "file": "hobby-scroll.glb",
+    "width": 1340,
+    "height": 1330,
+    "depth": 791,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.34,
+      "height": 1.33,
+      "depth": 0.791
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.34,
+        1.33,
+        0.791
+      ],
+      "center": [
+        0,
+        0.665,
+        0
+      ]
+    },
+    "tier": "中定",
+    "collection": "cabinets",
+    "source": "../collection-special.js",
+    "triangles": 5940,
+    "bytes": 113404
+  },
+  {
+    "id": "hobby-coffee",
+    "actions": 3,
+    "name": "咖啡豆罐分装柜",
+    "category": "餐厨",
+    "file": "hobby-coffee.glb",
+    "width": 1240,
+    "height": 1900,
+    "depth": 430,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.24,
+      "height": 1.9,
+      "depth": 0.43
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.24,
+        1.9,
+        0.43
+      ],
+      "center": [
+        0,
+        0.95,
+        0
+      ]
+    },
+    "tier": "中定",
+    "collection": "cabinets",
+    "source": "../collection-special.js",
+    "triangles": 7932,
+    "bytes": 208492
+  },
+  {
+    "id": "hobby-weights",
+    "actions": 0,
+    "name": "瑜伽垫与球收纳架",
+    "category": "健身",
+    "file": "hobby-weights.glb",
+    "width": 1240,
+    "height": 1570,
+    "depth": 582,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.24,
+      "height": 1.57,
+      "depth": 0.582
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.24,
+        1.57,
+        0.582
+      ],
+      "center": [
+        0,
+        0.785,
+        0
+      ]
+    },
+    "tier": "中定",
+    "collection": "cabinets",
+    "source": "../collection-special.js",
+    "triangles": 1952,
+    "bytes": 46776
+  },
+  {
+    "id": "hobby-parcel",
+    "actions": 3,
+    "name": "快递暂存换鞋柜",
+    "category": "玄关",
+    "file": "hobby-parcel.glb",
+    "width": 1040,
+    "height": 880,
+    "depth": 455,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 1.04,
+      "height": 0.88,
+      "depth": 0.455
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        1.04,
+        0.88,
+        0.455
+      ],
+      "center": [
+        0,
+        0.44,
+        0
+      ]
+    },
+    "tier": "基础",
+    "collection": "cabinets",
+    "source": "../collection-special.js",
+    "triangles": 3996,
+    "bytes": 77476
+  },
+  {
+    "id": "hobby-wrap",
+    "actions": 2,
+    "name": "手作线轴柜",
+    "category": "书房",
+    "file": "hobby-wrap.glb",
+    "width": 865,
+    "height": 1110,
+    "depth": 350,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.865,
+      "height": 1.11,
+      "depth": 0.35
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.865,
+        1.11,
+        0.35
+      ],
+      "center": [
+        0,
+        0.555,
+        0
+      ]
+    },
+    "tier": "基础",
+    "collection": "cabinets",
+    "source": "../collection-special.js",
+    "triangles": 8136,
+    "bytes": 221856
+  },
+  {
+    "id": "hobby-seed",
+    "actions": 4,
+    "name": "育苗抽盘架",
+    "category": "阳台",
+    "file": "hobby-seed.glb",
+    "width": 835,
+    "height": 1210,
+    "depth": 465,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.835,
+      "height": 1.21,
+      "depth": 0.465
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.835,
+        1.21,
+        0.465
+      ],
+      "center": [
+        0,
+        0.605,
+        0
+      ]
+    },
+    "tier": "基础",
+    "collection": "cabinets",
+    "source": "../collection-special.js",
+    "triangles": 6116,
+    "bytes": 156444
+  },
+  {
+    "id": "hobby-leash",
+    "actions": 2,
+    "name": "宠物用品备餐柜",
+    "category": "家政",
+    "file": "hobby-leash.glb",
+    "width": 920,
+    "height": 970,
+    "depth": 501,
+    "base": 0,
+    "parameterUnit": "mm",
+    "unit": "m",
+    "dimensions": {
+      "width": 0.92,
+      "height": 0.97,
+      "depth": 0.501
+    },
+    "baseHeight": 0,
+    "front": "+Z",
+    "up": "+Y",
+    "anchor": "floor-center",
+    "scalePolicy": "regenerate",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "box",
+      "size": [
+        0.92,
+        0.97,
+        0.501
+      ],
+      "center": [
+        0,
+        0.485,
+        0
+      ]
+    },
+    "tier": "基础",
+    "collection": "cabinets",
+    "source": "../collection-special.js",
+    "triangles": 4636,
+    "bytes": 96280
+  }
+]

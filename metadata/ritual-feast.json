@@ -1,0 +1,43 @@
+{
+  "id": "ritual-feast",
+  "family": 224,
+  "name": "四席方形茶桌",
+  "category": "茶室",
+  "label": "",
+  "variant": null,
+  "file": "../models/ritual-feast.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.93,
+    "depth": 1.93,
+    "height": 0.865
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "ritual-feast",
+    "四席方形茶桌",
+    "茶室"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.4325,
+      0
+    ],
+    "size": [
+      1.93,
+      0.865,
+      1.93
+    ]
+  },
+  "triangles": 7500,
+  "bytes": 156740,
+  "actions": 0,
+  "collection": "studio",
+  "placement": "floor"
+}

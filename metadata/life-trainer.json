@@ -1,0 +1,43 @@
+{
+  "id": "life-trainer",
+  "family": 75,
+  "name": "斜撑跑步机",
+  "category": "健身",
+  "label": "",
+  "variant": null,
+  "file": "../models/life-trainer.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.935,
+    "depth": 2.04,
+    "height": 1.43082
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "life-trainer",
+    "斜撑跑步机",
+    "健身"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.71541,
+      0
+    ],
+    "size": [
+      0.935,
+      1.43082,
+      2.04
+    ]
+  },
+  "triangles": 5580,
+  "bytes": 116708,
+  "actions": 0,
+  "collection": "residence",
+  "placement": "floor"
+}

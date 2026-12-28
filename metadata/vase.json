@@ -1,0 +1,41 @@
+{
+  "id": "vase",
+  "family": 46,
+  "name": "枝条花瓶",
+  "category": "灯具与软装",
+  "label": "",
+  "variant": null,
+  "file": "../models/vase.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.71344,
+    "depth": 0.39021,
+    "height": 0.90579
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "vase",
+    "枝条花瓶"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.452895,
+      0
+    ],
+    "size": [
+      0.71344,
+      0.90579,
+      0.39021
+    ]
+  },
+  "triangles": 15392,
+  "bytes": 311196,
+  "actions": 0,
+  "placement": "countertop"
+}

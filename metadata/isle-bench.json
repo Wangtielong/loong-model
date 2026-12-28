@@ -1,0 +1,43 @@
+{
+  "id": "isle-bench",
+  "family": 185,
+  "name": "厚板刀架备餐台",
+  "category": "岛台",
+  "label": "",
+  "variant": null,
+  "file": "../models/isle-bench.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.328,
+    "depth": 0.71,
+    "height": 1.219
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "isle-bench",
+    "厚板刀架备餐台",
+    "岛台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.6095,
+      0
+    ],
+    "size": [
+      1.328,
+      1.219,
+      0.71
+    ]
+  },
+  "triangles": 3900,
+  "bytes": 83308,
+  "actions": 2,
+  "collection": "islands",
+  "tier": "基础"
+}

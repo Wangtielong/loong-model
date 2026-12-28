@@ -1,0 +1,43 @@
+{
+  "id": "isle-banks",
+  "family": 170,
+  "name": "双体连桥分享岛",
+  "category": "岛台",
+  "label": "",
+  "variant": null,
+  "file": "../models/isle-banks.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 3.22,
+    "depth": 1.012,
+    "height": 1.109
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "isle-banks",
+    "双体连桥分享岛",
+    "岛台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.5545,
+      0
+    ],
+    "size": [
+      3.22,
+      1.109,
+      1.012
+    ]
+  },
+  "triangles": 7064,
+  "bytes": 179932,
+  "actions": 6,
+  "collection": "islands",
+  "tier": "高定"
+}

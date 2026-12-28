@@ -1,0 +1,40 @@
+{
+  "id": "dining-round-1800",
+  "family": 9,
+  "name": "圆餐桌",
+  "category": "餐厅",
+  "label": "1.8 米",
+  "variant": 1.8,
+  "file": "../models/dining-round-1800.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.8,
+    "depth": 1.8,
+    "height": 0.756
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "dining-round",
+    "圆餐桌"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.378,
+      0
+    ],
+    "size": [
+      1.8,
+      0.756,
+      1.8
+    ]
+  },
+  "triangles": 5712,
+  "bytes": 104228,
+  "actions": 0
+}

@@ -1,0 +1,42 @@
+{
+  "id": "form-halo",
+  "family": 140,
+  "name": "束线圆桌",
+  "category": "餐桌",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-halo.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.568,
+    "depth": 1.568,
+    "height": 0.77602
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-halo",
+    "束线圆桌",
+    "餐桌"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.38801,
+      0
+    ],
+    "size": [
+      1.568,
+      0.77602,
+      1.568
+    ]
+  },
+  "triangles": 14304,
+  "bytes": 260892,
+  "actions": 0,
+  "collection": "classics"
+}

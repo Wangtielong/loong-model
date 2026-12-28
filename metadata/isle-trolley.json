@@ -1,0 +1,43 @@
+{
+  "id": "isle-trolley",
+  "family": 183,
+  "name": "脚轮双层餐车",
+  "category": "岛台",
+  "label": "",
+  "variant": null,
+  "file": "../models/isle-trolley.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.08,
+    "depth": 0.491,
+    "height": 0.92
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "isle-trolley",
+    "脚轮双层餐车",
+    "岛台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.46,
+      0
+    ],
+    "size": [
+      1.08,
+      0.92,
+      0.491
+    ]
+  },
+  "triangles": 8020,
+  "bytes": 209468,
+  "actions": 4,
+  "collection": "islands",
+  "tier": "基础"
+}

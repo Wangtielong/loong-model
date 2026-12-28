@@ -1,0 +1,94 @@
+{
+  "id": "kitchen-2400",
+  "family": 35,
+  "name": "橱柜组合",
+  "category": "厨房与家政",
+  "label": "2.4 米",
+  "variant": 2.4,
+  "file": "../models/kitchen-2400.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2.4,
+    "depth": 0.6,
+    "height": 2.325
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "regenerate",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "kitchen",
+    "橱柜组合"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      1.1625,
+      0
+    ],
+    "size": [
+      2.4,
+      2.325,
+      0.6
+    ]
+  },
+  "triangles": 10368,
+  "bytes": 210304,
+  "actions": 18,
+  "modules": [
+    {
+      "id": "kitchen-pantry",
+      "width": 600,
+      "height": 2325,
+      "depth": 600,
+      "base": 0
+    },
+    {
+      "id": "kitchen-base",
+      "width": 600,
+      "height": 890,
+      "depth": 600,
+      "base": 0
+    },
+    {
+      "id": "kitchen-lift",
+      "width": 600,
+      "height": 865,
+      "depth": 360,
+      "base": 1460,
+      "stack": true
+    },
+    {
+      "id": "kitchen-base",
+      "width": 600,
+      "height": 890,
+      "depth": 600,
+      "base": 0
+    },
+    {
+      "id": "kitchen-wall",
+      "width": 600,
+      "height": 865,
+      "depth": 360,
+      "base": 1460,
+      "stack": true
+    },
+    {
+      "id": "kitchen-drawers",
+      "width": 600,
+      "height": 890,
+      "depth": 600,
+      "base": 0
+    },
+    {
+      "id": "kitchen-wall",
+      "width": 600,
+      "height": 865,
+      "depth": 360,
+      "base": 1460,
+      "stack": true
+    }
+  ]
+}

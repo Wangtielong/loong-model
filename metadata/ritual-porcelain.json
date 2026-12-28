@@ -1,0 +1,43 @@
+{
+  "id": "ritual-porcelain",
+  "family": 215,
+  "name": "叠盘与碗组",
+  "category": "餐具",
+  "label": "",
+  "variant": null,
+  "file": "../models/ritual-porcelain.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.443,
+    "depth": 0.25,
+    "height": 0.154
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "ritual-porcelain",
+    "叠盘与碗组",
+    "餐具"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.077,
+      0
+    ],
+    "size": [
+      0.443,
+      0.154,
+      0.25
+    ]
+  },
+  "triangles": 3264,
+  "bytes": 60568,
+  "actions": 0,
+  "collection": "studio",
+  "placement": "countertop"
+}

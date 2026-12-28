@@ -1,0 +1,43 @@
+{
+  "id": "ritual-screen",
+  "family": 197,
+  "name": "半透竹格茶隔断",
+  "category": "茶室",
+  "label": "",
+  "variant": null,
+  "file": "../models/ritual-screen.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.979,
+    "depth": 0.6575,
+    "height": 1.808
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "ritual-screen",
+    "半透竹格茶隔断",
+    "茶室"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.904,
+      0
+    ],
+    "size": [
+      1.979,
+      1.808,
+      0.6575
+    ]
+  },
+  "triangles": 8432,
+  "bytes": 157344,
+  "actions": 0,
+  "collection": "studio",
+  "placement": "floor"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "curtain-1800",
+  "family": 44,
+  "name": "褶皱窗帘",
+  "category": "灯具与软装",
+  "label": "1.8 米",
+  "variant": 1.8,
+  "file": "../models/curtain-1800.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.8,
+    "depth": 0.14804,
+    "height": 2.71
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "curtain",
+    "褶皱窗帘"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      1.355,
+      0
+    ],
+    "size": [
+      1.8,
+      2.71,
+      0.14804
+    ]
+  },
+  "triangles": 10236,
+  "bytes": 221884,
+  "actions": 2,
+  "placement": "wall"
+}

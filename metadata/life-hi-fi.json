@@ -1,0 +1,43 @@
+{
+  "id": "life-hi-fi",
+  "family": 71,
+  "name": "双塔唱片音响",
+  "category": "影音琴房",
+  "label": "",
+  "variant": null,
+  "file": "../models/life-hi-fi.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.891,
+    "depth": 0.388,
+    "height": 1.342
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "life-hi-fi",
+    "双塔唱片音响",
+    "影音琴房"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.671,
+      0
+    ],
+    "size": [
+      1.891,
+      1.342,
+      0.388
+    ]
+  },
+  "triangles": 7860,
+  "bytes": 172820,
+  "actions": 0,
+  "collection": "residence",
+  "placement": "floor"
+}

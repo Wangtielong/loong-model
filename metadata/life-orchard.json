@@ -1,0 +1,43 @@
+{
+  "id": "life-orchard",
+  "family": 98,
+  "name": "香草花箱",
+  "category": "露台",
+  "label": "",
+  "variant": null,
+  "file": "../models/life-orchard.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.278,
+    "depth": 0.408,
+    "height": 0.56929
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "life-orchard",
+    "香草花箱",
+    "露台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.284645,
+      0
+    ],
+    "size": [
+      1.278,
+      0.56929,
+      0.408
+    ]
+  },
+  "triangles": 6040,
+  "bytes": 112796,
+  "actions": 0,
+  "collection": "residence",
+  "placement": "floor"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "tree",
+  "family": 45,
+  "name": "落地绿植",
+  "category": "灯具与软装",
+  "label": "",
+  "variant": null,
+  "file": "../models/tree.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.06108,
+    "depth": 0.77629,
+    "height": 1.87723
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "tree",
+    "落地绿植"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.938615,
+      0
+    ],
+    "size": [
+      1.06108,
+      1.87723,
+      0.77629
+    ]
+  },
+  "triangles": 20700,
+  "bytes": 428196,
+  "actions": 0
+}

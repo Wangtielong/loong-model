@@ -1,0 +1,40 @@
+{
+  "id": "entry-bench-1000",
+  "family": 26,
+  "name": "换鞋凳",
+  "category": "书房与玄关",
+  "label": "1 米",
+  "variant": 1,
+  "file": "../models/entry-bench-1000.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1,
+    "depth": 0.373,
+    "height": 0.444
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "entry-bench",
+    "换鞋凳"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.222,
+      0
+    ],
+    "size": [
+      1,
+      0.444,
+      0.373
+    ]
+  },
+  "triangles": 1500,
+  "bytes": 28400,
+  "actions": 0
+}

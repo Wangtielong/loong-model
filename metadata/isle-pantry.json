@@ -1,0 +1,43 @@
+{
+  "id": "isle-pantry",
+  "family": 162,
+  "name": "滑盖藏格料理岛",
+  "category": "岛台",
+  "label": "",
+  "variant": null,
+  "file": "../models/isle-pantry.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 3.402,
+    "depth": 0.972,
+    "height": 1.131
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "isle-pantry",
+    "滑盖藏格料理岛",
+    "岛台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.5655,
+      0
+    ],
+    "size": [
+      3.402,
+      1.131,
+      0.972
+    ]
+  },
+  "triangles": 8276,
+  "bytes": 203164,
+  "actions": 8,
+  "collection": "islands",
+  "tier": "高定"
+}

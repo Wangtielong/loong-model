@@ -1,0 +1,43 @@
+{
+  "id": "isle-span",
+  "family": 157,
+  "name": "双墩悬梁备餐岛",
+  "category": "岛台",
+  "label": "",
+  "variant": null,
+  "file": "../models/isle-span.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 3.05,
+    "depth": 0.97,
+    "height": 0.93
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "isle-span",
+    "双墩悬梁备餐岛",
+    "岛台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.465,
+      0
+    ],
+    "size": [
+      3.05,
+      0.93,
+      0.97
+    ]
+  },
+  "triangles": 6464,
+  "bytes": 161020,
+  "actions": 3,
+  "collection": "islands",
+  "tier": "高定"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "nesting",
+  "family": 6,
+  "name": "高低茶几",
+  "category": "客厅",
+  "label": "",
+  "variant": null,
+  "file": "../models/nesting.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.443,
+    "depth": 0.965,
+    "height": 0.426
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "nesting",
+    "高低茶几"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.213,
+      0
+    ],
+    "size": [
+      1.443,
+      0.426,
+      0.965
+    ]
+  },
+  "triangles": 4584,
+  "bytes": 83964,
+  "actions": 0
+}

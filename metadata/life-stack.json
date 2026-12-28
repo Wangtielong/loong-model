@@ -1,0 +1,43 @@
+{
+  "id": "life-stack",
+  "family": 66,
+  "name": "叠碗壁灯",
+  "category": "灯具",
+  "label": "",
+  "variant": null,
+  "file": "../models/life-stack.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.234,
+    "depth": 0.254,
+    "height": 0.244
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "life-stack",
+    "叠碗壁灯",
+    "灯具"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.122,
+      0
+    ],
+    "size": [
+      0.234,
+      0.244,
+      0.254
+    ]
+  },
+  "triangles": 3116,
+  "bytes": 63044,
+  "actions": 0,
+  "collection": "residence",
+  "placement": "wall"
+}

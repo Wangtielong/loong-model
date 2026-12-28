@@ -1,0 +1,42 @@
+{
+  "id": "form-step",
+  "family": 132,
+  "name": "阶梯踏凳",
+  "category": "凳",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-step.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.463,
+    "depth": 0.54135,
+    "height": 0.48277
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-step",
+    "阶梯踏凳",
+    "凳"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.241385,
+      0
+    ],
+    "size": [
+      0.463,
+      0.48277,
+      0.54135
+    ]
+  },
+  "triangles": 6144,
+  "bytes": 112892,
+  "actions": 0,
+  "collection": "classics"
+}

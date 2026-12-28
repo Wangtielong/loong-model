@@ -1,0 +1,43 @@
+{
+  "id": "isle-cellar",
+  "family": 177,
+  "name": "交叉酒格品鉴岛",
+  "category": "岛台",
+  "label": "",
+  "variant": null,
+  "file": "../models/isle-cellar.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2.132,
+    "depth": 0.865,
+    "height": 1.219
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "isle-cellar",
+    "交叉酒格品鉴岛",
+    "岛台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.6095,
+      0
+    ],
+    "size": [
+      2.132,
+      1.219,
+      0.865
+    ]
+  },
+  "triangles": 7812,
+  "bytes": 159964,
+  "actions": 5,
+  "collection": "islands",
+  "tier": "中定"
+}

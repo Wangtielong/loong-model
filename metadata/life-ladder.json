@@ -1,0 +1,43 @@
+{
+  "id": "life-ladder",
+  "family": 82,
+  "name": "攀爬训练肋木",
+  "category": "健身",
+  "label": "",
+  "variant": null,
+  "file": "../models/life-ladder.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.889,
+    "depth": 0.5495,
+    "height": 2.236
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "life-ladder",
+    "攀爬训练肋木",
+    "健身"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      1.118,
+      0
+    ],
+    "size": [
+      0.889,
+      2.236,
+      0.5495
+    ]
+  },
+  "triangles": 936,
+  "bytes": 27492,
+  "actions": 0,
+  "collection": "residence",
+  "placement": "wall"
+}

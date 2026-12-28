@@ -1,0 +1,43 @@
+{
+  "id": "bed-1800",
+  "family": 15,
+  "name": "分体靠背床",
+  "category": "卧室",
+  "label": "1.8 米",
+  "variant": 1.8,
+  "file": "../models/bed-1800.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.921,
+    "depth": 2.293,
+    "height": 1.06784
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "bed",
+    "分体靠背床"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.53392,
+      0
+    ],
+    "size": [
+      1.921,
+      1.06784,
+      2.293
+    ]
+  },
+  "triangles": 21360,
+  "bytes": 387836,
+  "mattress": [
+    1.8,
+    2
+  ]
+}

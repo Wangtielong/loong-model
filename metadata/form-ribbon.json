@@ -1,0 +1,42 @@
+{
+  "id": "form-ribbon",
+  "family": 109,
+  "name": "折线扶手椅",
+  "category": "休闲椅",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-ribbon.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.749,
+    "depth": 0.67217,
+    "height": 0.86763
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-ribbon",
+    "折线扶手椅",
+    "休闲椅"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.433815,
+      0
+    ],
+    "size": [
+      0.749,
+      0.86763,
+      0.67217
+    ]
+  },
+  "triangles": 7184,
+  "bytes": 133244,
+  "actions": 0,
+  "collection": "classics"
+}

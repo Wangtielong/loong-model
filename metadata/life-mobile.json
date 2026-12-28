@@ -1,0 +1,43 @@
+{
+  "id": "life-mobile",
+  "family": 58,
+  "name": "三轴平衡枝灯",
+  "category": "灯具",
+  "label": "",
+  "variant": null,
+  "file": "../models/life-mobile.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.629,
+    "depth": 1.30033,
+    "height": 0.907
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "life-mobile",
+    "三轴平衡枝灯",
+    "灯具"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.4535,
+      0
+    ],
+    "size": [
+      1.629,
+      0.907,
+      1.30033
+    ]
+  },
+  "triangles": 3872,
+  "bytes": 80028,
+  "actions": 0,
+  "collection": "residence",
+  "placement": "ceiling"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "sink",
+  "family": 36,
+  "name": "厨房水槽",
+  "category": "厨房与家政",
+  "label": "",
+  "variant": null,
+  "file": "../models/sink.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.796,
+    "depth": 0.474,
+    "height": 0.6499
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "sink",
+    "厨房水槽"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.32495,
+      0
+    ],
+    "size": [
+      0.796,
+      0.6499,
+      0.474
+    ]
+  },
+  "triangles": 3776,
+  "bytes": 93492,
+  "actions": 4,
+  "placement": "countertop",
+  "countertopOffset": -0.203
+}

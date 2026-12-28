@@ -1,0 +1,58 @@
+{
+  "id": "basin-cabinet-1600",
+  "family": 31,
+  "name": "浴室柜",
+  "category": "卫浴",
+  "label": "1.6 米",
+  "variant": 1.6,
+  "file": "../models/basin-cabinet-1600.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.6,
+    "depth": 0.505,
+    "height": 0.695
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "regenerate",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "basin-cabinet",
+    "浴室柜"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.3475,
+      0
+    ],
+    "size": [
+      1.6,
+      0.695,
+      0.505
+    ]
+  },
+  "triangles": 8224,
+  "bytes": 181396,
+  "actions": 8,
+  "modules": [
+    {
+      "id": "bay-basin",
+      "width": 800,
+      "height": 695,
+      "depth": 505,
+      "base": 0
+    },
+    {
+      "id": "bay-basin",
+      "width": 800,
+      "height": 695,
+      "depth": 505,
+      "base": 0
+    }
+  ],
+  "placement": "wall",
+  "baseHeight": 0.3
+}

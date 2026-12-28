@@ -1,0 +1,40 @@
+{
+  "id": "dining-long-1600",
+  "family": 10,
+  "name": "长餐桌",
+  "category": "餐厅",
+  "label": "1.6 米",
+  "variant": 1.6,
+  "file": "../models/dining-long-1600.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.6,
+    "depth": 0.895,
+    "height": 0.756
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "dining-long",
+    "长餐桌"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.378,
+      0
+    ],
+    "size": [
+      1.6,
+      0.756,
+      0.895
+    ]
+  },
+  "triangles": 3296,
+  "bytes": 60784,
+  "actions": 0
+}

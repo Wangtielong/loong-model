@@ -1,0 +1,43 @@
+{
+  "id": "ritual-column",
+  "family": 221,
+  "name": "圆柱藏酒塔",
+  "category": "酒吧",
+  "label": "",
+  "variant": null,
+  "file": "../models/ritual-column.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.728,
+    "depth": 0.728,
+    "height": 1.7385
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "ritual-column",
+    "圆柱藏酒塔",
+    "酒吧"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.86925,
+      0
+    ],
+    "size": [
+      0.728,
+      1.7385,
+      0.728
+    ]
+  },
+  "triangles": 16976,
+  "bytes": 344924,
+  "actions": 4,
+  "collection": "studio",
+  "placement": "floor"
+}

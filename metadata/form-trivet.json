@@ -1,0 +1,42 @@
+{
+  "id": "form-trivet",
+  "family": 128,
+  "name": "三足叠凳",
+  "category": "凳",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-trivet.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.42295,
+    "depth": 0.42241,
+    "height": 0.48621
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-trivet",
+    "三足叠凳",
+    "凳"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.243105,
+      0
+    ],
+    "size": [
+      0.42295,
+      0.48621,
+      0.42241
+    ]
+  },
+  "triangles": 6016,
+  "bytes": 109744,
+  "actions": 0,
+  "collection": "classics"
+}

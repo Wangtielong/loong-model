@@ -1,0 +1,42 @@
+{
+  "id": "form-perch",
+  "family": 135,
+  "name": "托盘换鞋凳",
+  "category": "长凳",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-perch.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.42,
+    "depth": 0.461,
+    "height": 0.49202
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-perch",
+    "托盘换鞋凳",
+    "长凳"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.24601,
+      0
+    ],
+    "size": [
+      1.42,
+      0.49202,
+      0.461
+    ]
+  },
+  "triangles": 9184,
+  "bytes": 166844,
+  "actions": 0,
+  "collection": "classics"
+}

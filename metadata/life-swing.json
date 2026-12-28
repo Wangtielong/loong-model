@@ -1,0 +1,43 @@
+{
+  "id": "life-swing",
+  "family": 95,
+  "name": "双人悬吊秋千",
+  "category": "露台",
+  "label": "",
+  "variant": null,
+  "file": "../models/life-swing.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2.11,
+    "depth": 1.32639,
+    "height": 2.00142
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "life-swing",
+    "双人悬吊秋千",
+    "露台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      1.00071,
+      0
+    ],
+    "size": [
+      2.11,
+      2.00142,
+      1.32639
+    ]
+  },
+  "triangles": 1188,
+  "bytes": 28448,
+  "actions": 0,
+  "collection": "residence",
+  "placement": "floor"
+}

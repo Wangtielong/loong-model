@@ -1,0 +1,43 @@
+{
+  "id": "life-moon",
+  "family": 62,
+  "name": "月相双盘台灯",
+  "category": "灯具",
+  "label": "",
+  "variant": null,
+  "file": "../models/life-moon.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.35,
+    "depth": 0.27,
+    "height": 0.451
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "life-moon",
+    "月相双盘台灯",
+    "灯具"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.2255,
+      0
+    ],
+    "size": [
+      0.35,
+      0.451,
+      0.27
+    ]
+  },
+  "triangles": 2208,
+  "bytes": 50636,
+  "actions": 0,
+  "collection": "residence",
+  "placement": "countertop"
+}

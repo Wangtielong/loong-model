@@ -1,0 +1,42 @@
+{
+  "id": "form-sling",
+  "family": 108,
+  "name": "斜撑吊带椅",
+  "category": "休闲椅",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-sling.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.694,
+    "depth": 0.79794,
+    "height": 0.88172
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-sling",
+    "斜撑吊带椅",
+    "休闲椅"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.44086,
+      0
+    ],
+    "size": [
+      0.694,
+      0.88172,
+      0.79794
+    ]
+  },
+  "triangles": 8928,
+  "bytes": 166364,
+  "actions": 0,
+  "collection": "classics"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "life-tent",
+  "family": 85,
+  "name": "五角阅读帐篷",
+  "category": "亲子",
+  "label": "",
+  "variant": null,
+  "file": "../models/life-tent.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.55283,
+    "depth": 1.4787,
+    "height": 1.891
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "life-tent",
+    "五角阅读帐篷",
+    "亲子"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.9455,
+      0
+    ],
+    "size": [
+      1.55283,
+      1.891,
+      1.4787
+    ]
+  },
+  "triangles": 936,
+  "bytes": 23476,
+  "actions": 0,
+  "collection": "residence",
+  "placement": "floor"
+}

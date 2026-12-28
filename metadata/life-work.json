@@ -1,0 +1,43 @@
+{
+  "id": "life-work",
+  "family": 90,
+  "name": "斜板升降课桌",
+  "category": "亲子",
+  "label": "",
+  "variant": null,
+  "file": "../models/life-work.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.101,
+    "depth": 0.71213,
+    "height": 1.124
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "life-work",
+    "斜板升降课桌",
+    "亲子"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.562,
+      0
+    ],
+    "size": [
+      1.101,
+      1.124,
+      0.71213
+    ]
+  },
+  "triangles": 1608,
+  "bytes": 32048,
+  "actions": 0,
+  "collection": "residence",
+  "placement": "floor"
+}

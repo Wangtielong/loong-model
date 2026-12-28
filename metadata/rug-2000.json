@@ -1,0 +1,40 @@
+{
+  "id": "rug-2000",
+  "family": 48,
+  "name": "圆角地毯",
+  "category": "灯具与软装",
+  "label": "2 米",
+  "variant": 2,
+  "file": "../models/rug-2000.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2,
+    "depth": 3,
+    "height": 0.013
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "rug",
+    "圆角地毯"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.0065,
+      0
+    ],
+    "size": [
+      2,
+      0.013,
+      3
+    ]
+  },
+  "triangles": 1248,
+  "bytes": 23748,
+  "actions": 0
+}

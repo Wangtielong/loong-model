@@ -1,0 +1,40 @@
+{
+  "id": "island-3000",
+  "family": 14,
+  "name": "中岛操作台",
+  "category": "餐厅",
+  "label": "3 米",
+  "variant": 3,
+  "file": "../models/island-3000.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 3,
+    "depth": 0.94,
+    "height": 0.906
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "island",
+    "中岛操作台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.453,
+      0
+    ],
+    "size": [
+      3,
+      0.906,
+      0.94
+    ]
+  },
+  "triangles": 12868,
+  "bytes": 245860,
+  "actions": 11
+}

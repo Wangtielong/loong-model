@@ -1,0 +1,42 @@
+{
+  "id": "form-nest",
+  "family": 155,
+  "name": "弯框套几",
+  "category": "边几",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-nest.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.59,
+    "depth": 0.71,
+    "height": 0.568
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-nest",
+    "弯框套几",
+    "边几"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.284,
+      0
+    ],
+    "size": [
+      0.59,
+      0.568,
+      0.71
+    ]
+  },
+  "triangles": 8608,
+  "bytes": 158444,
+  "actions": 0,
+  "collection": "classics"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "ritual-dry",
+  "family": 194,
+  "name": "干泡长案",
+  "category": "茶室",
+  "label": "",
+  "variant": null,
+  "file": "../models/ritual-dry.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.85,
+    "depth": 0.798,
+    "height": 0.89273
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "ritual-dry",
+    "干泡长案",
+    "茶室"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.446365,
+      0
+    ],
+    "size": [
+      1.85,
+      0.89273,
+      0.798
+    ]
+  },
+  "triangles": 4292,
+  "bytes": 84468,
+  "actions": 0,
+  "collection": "studio",
+  "placement": "floor"
+}

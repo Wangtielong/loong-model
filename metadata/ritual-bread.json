@@ -1,0 +1,43 @@
+{
+  "id": "ritual-bread",
+  "family": 210,
+  "name": "双槽烤面包机",
+  "category": "小电器",
+  "label": "",
+  "variant": null,
+  "file": "../models/ritual-bread.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.333,
+    "depth": 0.2055,
+    "height": 0.2035
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "ritual-bread",
+    "双槽烤面包机",
+    "小电器"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.10175,
+      0
+    ],
+    "size": [
+      0.333,
+      0.2035,
+      0.2055
+    ]
+  },
+  "triangles": 936,
+  "bytes": 22812,
+  "actions": 1,
+  "collection": "studio",
+  "placement": "countertop"
+}

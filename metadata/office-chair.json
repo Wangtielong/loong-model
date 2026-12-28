@@ -1,0 +1,40 @@
+{
+  "id": "office-chair",
+  "family": 23,
+  "name": "办公椅",
+  "category": "书房与玄关",
+  "label": "",
+  "variant": null,
+  "file": "../models/office-chair.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.65984,
+    "depth": 0.71359,
+    "height": 1.02808
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "office-chair",
+    "办公椅"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.51404,
+      0
+    ],
+    "size": [
+      0.65984,
+      1.02808,
+      0.71359
+    ]
+  },
+  "triangles": 9600,
+  "bytes": 192260,
+  "actions": 1
+}

@@ -1,0 +1,43 @@
+{
+  "id": "life-bar",
+  "family": 80,
+  "name": "墙式拉力训练架",
+  "category": "健身",
+  "label": "",
+  "variant": null,
+  "file": "../models/life-bar.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.482,
+    "depth": 0.6925,
+    "height": 2.236
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "life-bar",
+    "墙式拉力训练架",
+    "健身"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      1.118,
+      0
+    ],
+    "size": [
+      1.482,
+      2.236,
+      0.6925
+    ]
+  },
+  "triangles": 1920,
+  "bytes": 54804,
+  "actions": 0,
+  "collection": "residence",
+  "placement": "wall"
+}

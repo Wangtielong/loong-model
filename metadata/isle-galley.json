@@ -1,0 +1,43 @@
+{
+  "id": "isle-galley",
+  "family": 160,
+  "name": "双轨层架水槽岛",
+  "category": "岛台",
+  "label": "",
+  "variant": null,
+  "file": "../models/isle-galley.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2.74,
+    "depth": 0.98,
+    "height": 1.694
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "isle-galley",
+    "双轨层架水槽岛",
+    "岛台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.847,
+      0
+    ],
+    "size": [
+      2.74,
+      1.694,
+      0.98
+    ]
+  },
+  "triangles": 10796,
+  "bytes": 357596,
+  "actions": 11,
+  "collection": "islands",
+  "tier": "高定"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "isle-fold",
+  "family": 186,
+  "name": "折腿靠墙半岛",
+  "category": "岛台",
+  "label": "",
+  "variant": null,
+  "file": "../models/isle-fold.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.996,
+    "depth": 1.206,
+    "height": 0.92761
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "isle-fold",
+    "折腿靠墙半岛",
+    "岛台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.463805,
+      0
+    ],
+    "size": [
+      0.996,
+      0.92761,
+      1.206
+    ]
+  },
+  "triangles": 4632,
+  "bytes": 134564,
+  "actions": 3,
+  "collection": "islands",
+  "tier": "基础"
+}

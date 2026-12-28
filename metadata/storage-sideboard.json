@@ -1,0 +1,86 @@
+{
+  "id": "storage-sideboard",
+  "family": 27,
+  "name": "组合收纳柜",
+  "category": "书房与玄关",
+  "label": "餐边柜",
+  "variant": "sideboard",
+  "file": "../models/storage-sideboard.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2.1,
+    "depth": 0.45,
+    "height": 0.88
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "regenerate",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "storage",
+    "组合收纳柜"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.44,
+      0
+    ],
+    "size": [
+      2.1,
+      0.88,
+      0.45
+    ]
+  },
+  "triangles": 14400,
+  "bytes": 268124,
+  "actions": 6,
+  "config": {
+    "type": "sideboard",
+    "width": 2100,
+    "height": 880,
+    "depth": 450,
+    "bays": [
+      "door",
+      "open",
+      "drawers",
+      "door"
+    ]
+  },
+  "modules": [
+    {
+      "id": "bay-sideboard",
+      "layout": "door",
+      "width": 525,
+      "height": 880,
+      "depth": 450,
+      "base": 0
+    },
+    {
+      "id": "bay-sideboard",
+      "layout": "open",
+      "width": 525,
+      "height": 880,
+      "depth": 450,
+      "base": 0
+    },
+    {
+      "id": "bay-sideboard",
+      "layout": "drawers",
+      "width": 525,
+      "height": 880,
+      "depth": 450,
+      "base": 0
+    },
+    {
+      "id": "bay-sideboard",
+      "layout": "door",
+      "width": 525,
+      "height": 880,
+      "depth": 450,
+      "base": 0
+    }
+  ]
+}

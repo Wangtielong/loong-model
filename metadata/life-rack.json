@@ -1,0 +1,43 @@
+{
+  "id": "life-rack",
+  "family": 79,
+  "name": "双层哑铃架",
+  "category": "健身",
+  "label": "",
+  "variant": null,
+  "file": "../models/life-rack.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.27,
+    "depth": 0.609,
+    "height": 0.798
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "life-rack",
+    "双层哑铃架",
+    "健身"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.399,
+      0
+    ],
+    "size": [
+      1.27,
+      0.798,
+      0.609
+    ]
+  },
+  "triangles": 1928,
+  "bytes": 52980,
+  "actions": 0,
+  "collection": "residence",
+  "placement": "floor"
+}

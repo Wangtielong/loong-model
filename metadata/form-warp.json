@@ -1,0 +1,42 @@
+{
+  "id": "form-warp",
+  "family": 127,
+  "name": "弦背餐椅",
+  "category": "餐椅",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-warp.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.50842,
+    "depth": 0.49246,
+    "height": 0.81796
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-warp",
+    "弦背餐椅",
+    "餐椅"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.40898,
+      0
+    ],
+    "size": [
+      0.50842,
+      0.81796,
+      0.49246
+    ]
+  },
+  "triangles": 8282,
+  "bytes": 155364,
+  "actions": 0,
+  "collection": "classics"
+}

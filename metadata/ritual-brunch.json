@@ -1,0 +1,43 @@
+{
+  "id": "ritual-brunch",
+  "family": 218,
+  "name": "早餐果盘",
+  "category": "餐具",
+  "label": "",
+  "variant": null,
+  "file": "../models/ritual-brunch.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.364,
+    "depth": 0.364,
+    "height": 0.168
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "ritual-brunch",
+    "早餐果盘",
+    "餐具"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.084,
+      0
+    ],
+    "size": [
+      0.364,
+      0.168,
+      0.364
+    ]
+  },
+  "triangles": 2992,
+  "bytes": 56468,
+  "actions": 0,
+  "collection": "studio",
+  "placement": "countertop"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "dining-round-1200",
+  "family": 9,
+  "name": "圆餐桌",
+  "category": "餐厅",
+  "label": "1.2 米",
+  "variant": 1.2,
+  "file": "../models/dining-round-1200.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.2,
+    "depth": 1.2,
+    "height": 0.756
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "dining-round",
+    "圆餐桌"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.378,
+      0
+    ],
+    "size": [
+      1.2,
+      0.756,
+      1.2
+    ]
+  },
+  "triangles": 5712,
+  "bytes": 104228,
+  "actions": 0
+}

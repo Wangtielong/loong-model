@@ -1,0 +1,43 @@
+{
+  "id": "life-belt",
+  "family": 61,
+  "name": "折带长餐吊灯",
+  "category": "灯具",
+  "label": "",
+  "variant": null,
+  "file": "../models/life-belt.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.658,
+    "depth": 0.122,
+    "height": 0.7815
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "life-belt",
+    "折带长餐吊灯",
+    "灯具"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.39075,
+      0
+    ],
+    "size": [
+      1.658,
+      0.7815,
+      0.122
+    ]
+  },
+  "triangles": 7068,
+  "bytes": 133432,
+  "actions": 0,
+  "collection": "residence",
+  "placement": "ceiling"
+}

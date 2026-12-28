@@ -1,0 +1,40 @@
+{
+  "id": "court-wardrobe",
+  "family": 52,
+  "name": "弧端通顶衣柜",
+  "category": "卧室",
+  "label": "",
+  "variant": null,
+  "file": "../models/court-wardrobe.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2.529,
+    "depth": 0.58,
+    "height": 2.8
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "court-wardrobe",
+    "弧端通顶衣柜"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      1.4,
+      0
+    ],
+    "size": [
+      2.529,
+      2.8,
+      0.58
+    ]
+  },
+  "triangles": 7916,
+  "bytes": 172084,
+  "actions": 10
+}

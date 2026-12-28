@@ -1,0 +1,43 @@
+{
+  "id": "isle-balcony",
+  "family": 168,
+  "name": "架空长腿水吧岛",
+  "category": "岛台",
+  "label": "",
+  "variant": null,
+  "file": "../models/isle-balcony.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 3.094,
+    "depth": 0.931,
+    "height": 1.267
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "isle-balcony",
+    "架空长腿水吧岛",
+    "岛台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.6335,
+      0
+    ],
+    "size": [
+      3.094,
+      1.267,
+      0.931
+    ]
+  },
+  "triangles": 11052,
+  "bytes": 364328,
+  "actions": 9,
+  "collection": "islands",
+  "tier": "高定"
+}

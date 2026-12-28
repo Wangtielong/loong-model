@@ -1,0 +1,43 @@
+{
+  "id": "ritual-bowl",
+  "family": 209,
+  "name": "抬头式厨师机",
+  "category": "小电器",
+  "label": "",
+  "variant": null,
+  "file": "../models/ritual-bowl.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.254,
+    "depth": 0.41,
+    "height": 0.403
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "ritual-bowl",
+    "抬头式厨师机",
+    "小电器"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.2015,
+      0
+    ],
+    "size": [
+      0.254,
+      0.403,
+      0.41
+    ]
+  },
+  "triangles": 2532,
+  "bytes": 46836,
+  "actions": 1,
+  "collection": "studio",
+  "placement": "countertop"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "isle-mill",
+  "family": 178,
+  "name": "研磨咖啡吧台",
+  "category": "岛台",
+  "label": "",
+  "variant": null,
+  "file": "../models/isle-mill.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.67,
+    "depth": 0.755,
+    "height": 1.286
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "isle-mill",
+    "研磨咖啡吧台",
+    "岛台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.643,
+      0
+    ],
+    "size": [
+      1.67,
+      1.286,
+      0.755
+    ]
+  },
+  "triangles": 6332,
+  "bytes": 145028,
+  "actions": 6,
+  "collection": "islands",
+  "tier": "中定"
+}

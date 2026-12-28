@@ -1,0 +1,43 @@
+{
+  "id": "ritual-prep",
+  "family": 223,
+  "name": "分层拉花备餐架",
+  "category": "茶室",
+  "label": "",
+  "variant": null,
+  "file": "../models/ritual-prep.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.652,
+    "depth": 0.272,
+    "height": 0.594
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "ritual-prep",
+    "分层拉花备餐架",
+    "茶室"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.297,
+      0
+    ],
+    "size": [
+      0.652,
+      0.594,
+      0.272
+    ]
+  },
+  "triangles": 7668,
+  "bytes": 157124,
+  "actions": 0,
+  "collection": "studio",
+  "placement": "countertop"
+}

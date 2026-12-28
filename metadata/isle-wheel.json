@@ -1,0 +1,43 @@
+{
+  "id": "isle-wheel",
+  "family": 176,
+  "name": "切角小食吧台",
+  "category": "岛台",
+  "label": "",
+  "variant": null,
+  "file": "../models/isle-wheel.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2.196,
+    "depth": 0.938,
+    "height": 0.99295
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "isle-wheel",
+    "切角小食吧台",
+    "岛台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.496475,
+      0
+    ],
+    "size": [
+      2.196,
+      0.99295,
+      0.938
+    ]
+  },
+  "triangles": 4132,
+  "bytes": 89804,
+  "actions": 3,
+  "collection": "islands",
+  "tier": "中定"
+}

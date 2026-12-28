@@ -1,0 +1,42 @@
+{
+  "id": "form-cross",
+  "family": 150,
+  "name": "十字桥几",
+  "category": "茶几",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-cross.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.09,
+    "depth": 0.901,
+    "height": 0.37927
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-cross",
+    "十字桥几",
+    "茶几"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.189635,
+      0
+    ],
+    "size": [
+      1.09,
+      0.37927,
+      0.901
+    ]
+  },
+  "triangles": 6208,
+  "bytes": 114276,
+  "actions": 0,
+  "collection": "classics"
+}

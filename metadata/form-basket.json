@@ -1,0 +1,42 @@
+{
+  "id": "form-basket",
+  "family": 111,
+  "name": "束丝座椅",
+  "category": "休闲椅",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-basket.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.74958,
+    "depth": 0.69197,
+    "height": 0.73768
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-basket",
+    "束丝座椅",
+    "休闲椅"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.36884,
+      0
+    ],
+    "size": [
+      0.74958,
+      0.73768,
+      0.69197
+    ]
+  },
+  "triangles": 15488,
+  "bytes": 281084,
+  "actions": 0,
+  "collection": "classics"
+}

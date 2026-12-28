@@ -1,0 +1,43 @@
+{
+  "id": "isle-jetty",
+  "family": 173,
+  "name": "垂直接桌餐岛",
+  "category": "岛台",
+  "label": "",
+  "variant": null,
+  "file": "../models/isle-jetty.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2.22,
+    "depth": 2.09,
+    "height": 0.902
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "isle-jetty",
+    "垂直接桌餐岛",
+    "岛台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.451,
+      0
+    ],
+    "size": [
+      2.22,
+      0.902,
+      2.09
+    ]
+  },
+  "triangles": 7112,
+  "bytes": 175592,
+  "actions": 4,
+  "collection": "islands",
+  "tier": "中定"
+}

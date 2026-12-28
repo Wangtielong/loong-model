@@ -1,0 +1,40 @@
+{
+  "id": "island-1800",
+  "family": 14,
+  "name": "中岛操作台",
+  "category": "餐厅",
+  "label": "1.8 米",
+  "variant": 1.8,
+  "file": "../models/island-1800.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.8,
+    "depth": 0.94,
+    "height": 0.906
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "island",
+    "中岛操作台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.453,
+      0
+    ],
+    "size": [
+      1.8,
+      0.906,
+      0.94
+    ]
+  },
+  "triangles": 7276,
+  "bytes": 138232,
+  "actions": 5
+}

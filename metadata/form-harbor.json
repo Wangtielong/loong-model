@@ -1,0 +1,42 @@
+{
+  "id": "form-harbor",
+  "family": 105,
+  "name": "圆港圈椅",
+  "category": "休闲椅",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-harbor.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.80189,
+    "depth": 0.7169,
+    "height": 0.763
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-harbor",
+    "圆港圈椅",
+    "休闲椅"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.3815,
+      0
+    ],
+    "size": [
+      0.80189,
+      0.763,
+      0.7169
+    ]
+  },
+  "triangles": 7248,
+  "bytes": 136096,
+  "actions": 0,
+  "collection": "classics"
+}

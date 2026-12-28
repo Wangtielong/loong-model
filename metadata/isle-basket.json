@@ -1,0 +1,43 @@
+{
+  "id": "isle-basket",
+  "family": 192,
+  "name": "抽筐蔬果台",
+  "category": "岛台",
+  "label": "",
+  "variant": null,
+  "file": "../models/isle-basket.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.264,
+    "depth": 0.839,
+    "height": 1.223
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "isle-basket",
+    "抽筐蔬果台",
+    "岛台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.6115,
+      0
+    ],
+    "size": [
+      1.264,
+      1.223,
+      0.839
+    ]
+  },
+  "triangles": 6732,
+  "bytes": 128708,
+  "actions": 4,
+  "collection": "islands",
+  "tier": "基础"
+}

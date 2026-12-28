@@ -1,0 +1,42 @@
+{
+  "id": "form-bridge",
+  "family": 134,
+  "name": "双榀条板凳",
+  "category": "长凳",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-bridge.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.75,
+    "depth": 0.48,
+    "height": 0.4464
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-bridge",
+    "双榀条板凳",
+    "长凳"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.2232,
+      0
+    ],
+    "size": [
+      1.75,
+      0.4464,
+      0.48
+    ]
+  },
+  "triangles": 6304,
+  "bytes": 118576,
+  "actions": 0,
+  "collection": "classics"
+}

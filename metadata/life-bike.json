@@ -1,0 +1,43 @@
+{
+  "id": "life-bike",
+  "family": 76,
+  "name": "飞轮健身车",
+  "category": "健身",
+  "label": "",
+  "variant": null,
+  "file": "../models/life-bike.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.59251,
+    "depth": 1.161,
+    "height": 1.1738
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "life-bike",
+    "飞轮健身车",
+    "健身"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.5869,
+      0
+    ],
+    "size": [
+      0.59251,
+      1.1738,
+      1.161
+    ]
+  },
+  "triangles": 4248,
+  "bytes": 87324,
+  "actions": 0,
+  "collection": "residence",
+  "placement": "floor"
+}

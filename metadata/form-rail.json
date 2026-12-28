@@ -1,0 +1,42 @@
+{
+  "id": "form-rail",
+  "family": 144,
+  "name": "悬架工作桌",
+  "category": "书桌",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-rail.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.65,
+    "depth": 0.78797,
+    "height": 1.00449
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-rail",
+    "悬架工作桌",
+    "书桌"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.502245,
+      0
+    ],
+    "size": [
+      1.65,
+      1.00449,
+      0.78797
+    ]
+  },
+  "triangles": 6128,
+  "bytes": 114164,
+  "actions": 1,
+  "collection": "classics"
+}

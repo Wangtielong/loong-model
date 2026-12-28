@@ -1,0 +1,43 @@
+{
+  "id": "ritual-server",
+  "family": 203,
+  "name": "小型红酒冷藏柜",
+  "category": "酒吧",
+  "label": "",
+  "variant": null,
+  "file": "../models/ritual-server.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.623,
+    "depth": 0.637,
+    "height": 0.878
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "ritual-server",
+    "小型红酒冷藏柜",
+    "酒吧"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.439,
+      0
+    ],
+    "size": [
+      0.623,
+      0.878,
+      0.637
+    ]
+  },
+  "triangles": 5052,
+  "bytes": 105668,
+  "actions": 9,
+  "collection": "studio",
+  "placement": "floor"
+}

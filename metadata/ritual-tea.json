@@ -1,0 +1,43 @@
+{
+  "id": "ritual-tea",
+  "family": 213,
+  "name": "盖碗公道杯茶盘",
+  "category": "餐具",
+  "label": "",
+  "variant": null,
+  "file": "../models/ritual-tea.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.468,
+    "depth": 0.335,
+    "height": 0.118
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "ritual-tea",
+    "盖碗公道杯茶盘",
+    "餐具"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.059,
+      0
+    ],
+    "size": [
+      0.468,
+      0.118,
+      0.335
+    ]
+  },
+  "triangles": 3996,
+  "bytes": 77348,
+  "actions": 0,
+  "collection": "studio",
+  "placement": "countertop"
+}

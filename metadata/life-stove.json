@@ -1,0 +1,43 @@
+{
+  "id": "life-stove",
+  "family": 89,
+  "name": "儿童料理台",
+  "category": "亲子",
+  "label": "",
+  "variant": null,
+  "file": "../models/life-stove.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.956,
+    "depth": 0.492,
+    "height": 1.0755
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "life-stove",
+    "儿童料理台",
+    "亲子"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.53775,
+      0
+    ],
+    "size": [
+      0.956,
+      1.0755,
+      0.492
+    ]
+  },
+  "triangles": 2976,
+  "bytes": 73792,
+  "actions": 0,
+  "collection": "residence",
+  "placement": "floor"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "vanity-1500",
+  "family": 20,
+  "name": "梳妆台",
+  "category": "卧室",
+  "label": "1.5 米",
+  "variant": 1.5,
+  "file": "../models/vanity-1500.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.5,
+    "depth": 0.506,
+    "height": 1.4045
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "vanity",
+    "梳妆台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.70225,
+      0
+    ],
+    "size": [
+      1.5,
+      1.4045,
+      0.506
+    ]
+  },
+  "triangles": 7040,
+  "bytes": 140300,
+  "actions": 4
+}

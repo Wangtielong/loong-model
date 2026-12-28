@@ -1,0 +1,41 @@
+{
+  "id": "blind-sheer",
+  "family": 51,
+  "name": "香格里拉帘",
+  "category": "灯具与软装",
+  "label": "",
+  "variant": null,
+  "file": "../models/blind-sheer.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.8,
+    "depth": 0.128,
+    "height": 2.2
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "blind-sheer",
+    "香格里拉帘"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      1.1,
+      0
+    ],
+    "size": [
+      1.8,
+      2.2,
+      0.128
+    ]
+  },
+  "triangles": 2136,
+  "bytes": 63496,
+  "actions": 1,
+  "placement": "wall"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "life-high",
+  "family": 83,
+  "name": "梯足儿童餐椅",
+  "category": "亲子",
+  "label": "",
+  "variant": null,
+  "file": "../models/life-high.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.53527,
+    "depth": 0.59489,
+    "height": 0.85212
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "life-high",
+    "梯足儿童餐椅",
+    "亲子"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.42606,
+      0
+    ],
+    "size": [
+      0.53527,
+      0.85212,
+      0.59489
+    ]
+  },
+  "triangles": 840,
+  "bytes": 19112,
+  "actions": 0,
+  "collection": "residence",
+  "placement": "floor"
+}

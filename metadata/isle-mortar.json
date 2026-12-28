@@ -1,0 +1,43 @@
+{
+  "id": "isle-mortar",
+  "family": 172,
+  "name": "瀑布边烘焙岛",
+  "category": "岛台",
+  "label": "",
+  "variant": null,
+  "file": "../models/isle-mortar.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2.22,
+    "depth": 0.901,
+    "height": 1.00782
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "isle-mortar",
+    "瀑布边烘焙岛",
+    "岛台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.50391,
+      0
+    ],
+    "size": [
+      2.22,
+      1.00782,
+      0.901
+    ]
+  },
+  "triangles": 4796,
+  "bytes": 139976,
+  "actions": 7,
+  "collection": "islands",
+  "tier": "中定"
+}

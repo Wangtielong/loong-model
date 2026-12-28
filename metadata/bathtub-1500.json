@@ -1,0 +1,40 @@
+{
+  "id": "bathtub-1500",
+  "family": 28,
+  "name": "独立浴缸",
+  "category": "卫浴",
+  "label": "1.5 米",
+  "variant": 1.5,
+  "file": "../models/bathtub-1500.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.5,
+    "depth": 0.732,
+    "height": 0.573
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "bathtub",
+    "独立浴缸"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.2865,
+      0
+    ],
+    "size": [
+      1.5,
+      0.573,
+      0.732
+    ]
+  },
+  "triangles": 4172,
+  "bytes": 84140,
+  "actions": 1
+}

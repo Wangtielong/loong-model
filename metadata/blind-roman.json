@@ -1,0 +1,41 @@
+{
+  "id": "blind-roman",
+  "family": 50,
+  "name": "罗马帘",
+  "category": "灯具与软装",
+  "label": "",
+  "variant": null,
+  "file": "../models/blind-roman.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.8,
+    "depth": 0.18,
+    "height": 2.04
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "blind-roman",
+    "罗马帘"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      1.02,
+      0
+    ],
+    "size": [
+      1.8,
+      2.04,
+      0.18
+    ]
+  },
+  "triangles": 3480,
+  "bytes": 70564,
+  "actions": 1,
+  "placement": "wall"
+}

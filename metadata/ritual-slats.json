@@ -1,0 +1,43 @@
+{
+  "id": "ritual-slats",
+  "family": 196,
+  "name": "架空沥水茶台",
+  "category": "茶室",
+  "label": "",
+  "variant": null,
+  "file": "../models/ritual-slats.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.787,
+    "depth": 0.744,
+    "height": 0.889
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "ritual-slats",
+    "架空沥水茶台",
+    "茶室"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.4445,
+      0
+    ],
+    "size": [
+      1.787,
+      0.889,
+      0.744
+    ]
+  },
+  "triangles": 8612,
+  "bytes": 164132,
+  "actions": 0,
+  "collection": "studio",
+  "placement": "floor"
+}

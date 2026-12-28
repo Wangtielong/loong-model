@@ -1,0 +1,42 @@
+{
+  "id": "form-shell",
+  "family": 117,
+  "name": "悬壳贵妃躺椅",
+  "category": "躺椅",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-shell.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.742,
+    "depth": 1.74763,
+    "height": 0.8619
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-shell",
+    "悬壳贵妃躺椅",
+    "躺椅"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.43095,
+      0
+    ],
+    "size": [
+      0.742,
+      0.8619,
+      1.74763
+    ]
+  },
+  "triangles": 11200,
+  "bytes": 204568,
+  "actions": 0,
+  "collection": "classics"
+}

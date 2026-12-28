@@ -1,0 +1,43 @@
+{
+  "id": "life-draw",
+  "family": 84,
+  "name": "双面画架",
+  "category": "亲子",
+  "label": "",
+  "variant": null,
+  "file": "../models/life-draw.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.668,
+    "depth": 0.614,
+    "height": 1.18281
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "life-draw",
+    "双面画架",
+    "亲子"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.591405,
+      0
+    ],
+    "size": [
+      0.668,
+      1.18281,
+      0.614
+    ]
+  },
+  "triangles": 1744,
+  "bytes": 44028,
+  "actions": 0,
+  "collection": "residence",
+  "placement": "floor"
+}

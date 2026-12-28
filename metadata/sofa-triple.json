@@ -1,0 +1,45 @@
+{
+  "id": "sofa-triple",
+  "family": 1,
+  "name": "直排沙发",
+  "category": "客厅",
+  "label": "三人",
+  "variant": "triple",
+  "file": "../models/sofa-triple.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 3.18547,
+    "depth": 1.01082,
+    "height": 0.85677
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "sofa",
+    "直排沙发"
+  ],
+  "collision": {
+    "type": "compound-box",
+    "boxes": [
+      {
+        "center": [
+          0,
+          0.428385,
+          0
+        ],
+        "size": [
+          3.18547,
+          0.85677,
+          1.01082
+        ]
+      }
+    ]
+  },
+  "triangles": 9104,
+  "bytes": 166440,
+  "seatCount": 3,
+  "sideViewedFromFront": null
+}

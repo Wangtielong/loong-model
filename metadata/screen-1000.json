@@ -1,0 +1,40 @@
+{
+  "id": "screen-1000",
+  "family": 34,
+  "name": "淋浴隔断",
+  "category": "卫浴",
+  "label": "1 米",
+  "variant": 1,
+  "file": "../models/screen-1000.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1,
+    "depth": 0.144,
+    "height": 2.06
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "screen",
+    "淋浴隔断"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      1.03,
+      0
+    ],
+    "size": [
+      1,
+      2.06,
+      0.144
+    ]
+  },
+  "triangles": 2064,
+  "bytes": 51008,
+  "actions": 1
+}

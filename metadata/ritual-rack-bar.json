@@ -1,0 +1,43 @@
+{
+  "id": "ritual-rack-bar",
+  "family": 226,
+  "name": "错层吧台推架",
+  "category": "酒吧",
+  "label": "",
+  "variant": null,
+  "file": "../models/ritual-rack-bar.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.232,
+    "depth": 0.562,
+    "height": 1.095
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "ritual-rack-bar",
+    "错层吧台推架",
+    "酒吧"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.5475,
+      0
+    ],
+    "size": [
+      1.232,
+      1.095,
+      0.562
+    ]
+  },
+  "triangles": 11228,
+  "bytes": 219408,
+  "actions": 0,
+  "collection": "studio",
+  "placement": "floor"
+}

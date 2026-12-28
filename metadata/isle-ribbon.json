@@ -1,0 +1,43 @@
+{
+  "id": "isle-ribbon",
+  "family": 169,
+  "name": "下沉花槽备餐岛",
+  "category": "岛台",
+  "label": "",
+  "variant": null,
+  "file": "../models/isle-ribbon.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2.52,
+    "depth": 0.98,
+    "height": 1.265
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "isle-ribbon",
+    "下沉花槽备餐岛",
+    "岛台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.6325,
+      0
+    ],
+    "size": [
+      2.52,
+      1.265,
+      0.98
+    ]
+  },
+  "triangles": 17088,
+  "bytes": 739124,
+  "actions": 8,
+  "collection": "islands",
+  "tier": "高定"
+}

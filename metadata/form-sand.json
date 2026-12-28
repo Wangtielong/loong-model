@@ -1,0 +1,42 @@
+{
+  "id": "form-sand",
+  "family": 106,
+  "name": "折面低坐椅",
+  "category": "休闲椅",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-sand.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.891,
+    "depth": 0.97595,
+    "height": 0.75808
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-sand",
+    "折面低坐椅",
+    "休闲椅"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.37904,
+      0
+    ],
+    "size": [
+      0.891,
+      0.75808,
+      0.97595
+    ]
+  },
+  "triangles": 7168,
+  "bytes": 130476,
+  "actions": 0,
+  "collection": "classics"
+}

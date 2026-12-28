@@ -1,0 +1,42 @@
+{
+  "id": "form-crescent",
+  "family": 148,
+  "name": "月牙对几",
+  "category": "茶几",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-crescent.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.23742,
+    "depth": 1.01405,
+    "height": 0.407
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-crescent",
+    "月牙对几",
+    "茶几"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.2035,
+      0
+    ],
+    "size": [
+      1.23742,
+      0.407,
+      1.01405
+    ]
+  },
+  "triangles": 8112,
+  "bytes": 147580,
+  "actions": 0,
+  "collection": "classics"
+}

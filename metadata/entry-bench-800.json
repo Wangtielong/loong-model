@@ -1,0 +1,40 @@
+{
+  "id": "entry-bench-800",
+  "family": 26,
+  "name": "换鞋凳",
+  "category": "书房与玄关",
+  "label": "0.8 米",
+  "variant": 0.8,
+  "file": "../models/entry-bench-800.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.8,
+    "depth": 0.373,
+    "height": 0.444
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "entry-bench",
+    "换鞋凳"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.222,
+      0
+    ],
+    "size": [
+      0.8,
+      0.444,
+      0.373
+    ]
+  },
+  "triangles": 1500,
+  "bytes": 28432,
+  "actions": 0
+}

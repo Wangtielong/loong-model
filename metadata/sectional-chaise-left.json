@@ -1,0 +1,57 @@
+{
+  "id": "sectional-chaise-left",
+  "family": 2,
+  "name": "L型沙发",
+  "category": "客厅",
+  "label": "左贵妃",
+  "variant": "chaise-left",
+  "file": "../models/sectional-chaise-left.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 3.18547,
+    "depth": 1.85682,
+    "height": 0.85677
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "sectional",
+    "L型沙发"
+  ],
+  "collision": {
+    "type": "compound-box",
+    "boxes": [
+      {
+        "center": [
+          0,
+          0.428385,
+          -0.42091
+        ],
+        "size": [
+          3.18547,
+          0.85677,
+          1.015
+        ]
+      },
+      {
+        "center": [
+          -0.9414016666666667,
+          0.428385,
+          0.5075
+        ],
+        "size": [
+          0.9526666666666668,
+          0.85677,
+          0.84182
+        ]
+      }
+    ]
+  },
+  "triangles": 11836,
+  "bytes": 215884,
+  "seatCount": 3,
+  "sideViewedFromFront": "left"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "wall-wc",
+  "family": 30,
+  "name": "壁挂坐便器",
+  "category": "卫浴",
+  "label": "",
+  "variant": null,
+  "file": "../models/wall-wc.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.364,
+    "depth": 0.548,
+    "height": 0.334
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "wall-wc",
+    "壁挂坐便器"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.167,
+      0
+    ],
+    "size": [
+      0.364,
+      0.334,
+      0.548
+    ]
+  },
+  "triangles": 3360,
+  "bytes": 66104,
+  "actions": 2,
+  "placement": "wall",
+  "baseHeight": 0.11
+}

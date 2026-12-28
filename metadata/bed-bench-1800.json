@@ -1,0 +1,40 @@
+{
+  "id": "bed-bench-1800",
+  "family": 19,
+  "name": "床尾凳",
+  "category": "卧室",
+  "label": "1.8 米",
+  "variant": 1.8,
+  "file": "../models/bed-bench-1800.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.8,
+    "depth": 0.439,
+    "height": 0.42884
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "bed-bench",
+    "床尾凳"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.21442,
+      0
+    ],
+    "size": [
+      1.8,
+      0.42884,
+      0.439
+    ]
+  },
+  "triangles": 1048,
+  "bytes": 25736,
+  "actions": 0
+}

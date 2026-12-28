@@ -1,0 +1,43 @@
+{
+  "id": "ritual-tower",
+  "family": 222,
+  "name": "多层点心台",
+  "category": "茶室",
+  "label": "",
+  "variant": null,
+  "file": "../models/ritual-tower.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.35,
+    "depth": 0.35,
+    "height": 0.478
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "ritual-tower",
+    "多层点心台",
+    "茶室"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.239,
+      0
+    ],
+    "size": [
+      0.35,
+      0.478,
+      0.35
+    ]
+  },
+  "triangles": 12432,
+  "bytes": 249264,
+  "actions": 0,
+  "collection": "studio",
+  "placement": "countertop"
+}

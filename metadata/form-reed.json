@@ -1,0 +1,42 @@
+{
+  "id": "form-reed",
+  "family": 115,
+  "name": "双轨软垫躺椅",
+  "category": "躺椅",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-reed.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.724,
+    "depth": 1.70788,
+    "height": 0.84149
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-reed",
+    "双轨软垫躺椅",
+    "躺椅"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.420745,
+      0
+    ],
+    "size": [
+      0.724,
+      0.84149,
+      1.70788
+    ]
+  },
+  "triangles": 9296,
+  "bytes": 174184,
+  "actions": 0,
+  "collection": "classics"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "isle-gallery",
+  "family": 165,
+  "name": "玻璃展廊茶岛",
+  "category": "岛台",
+  "label": "",
+  "variant": null,
+  "file": "../models/isle-gallery.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2.588,
+    "depth": 0.835,
+    "height": 1.073
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "isle-gallery",
+    "玻璃展廊茶岛",
+    "岛台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.5365,
+      0
+    ],
+    "size": [
+      2.588,
+      1.073,
+      0.835
+    ]
+  },
+  "triangles": 8880,
+  "bytes": 213988,
+  "actions": 5,
+  "collection": "islands",
+  "tier": "高定"
+}

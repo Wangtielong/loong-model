@@ -1,0 +1,43 @@
+{
+  "id": "life-sun",
+  "family": 94,
+  "name": "户外可调躺椅",
+  "category": "露台",
+  "label": "",
+  "variant": null,
+  "file": "../models/life-sun.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2.102,
+    "depth": 0.704,
+    "height": 0.877
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "life-sun",
+    "户外可调躺椅",
+    "露台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.4385,
+      0
+    ],
+    "size": [
+      2.102,
+      0.877,
+      0.704
+    ]
+  },
+  "triangles": 3732,
+  "bytes": 73476,
+  "actions": 0,
+  "collection": "residence",
+  "placement": "floor"
+}

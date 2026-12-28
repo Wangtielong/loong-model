@@ -1,0 +1,42 @@
+{
+  "id": "form-lens",
+  "family": 153,
+  "name": "透镜边几",
+  "category": "边几",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-lens.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.674,
+    "depth": 0.54931,
+    "height": 0.4855
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-lens",
+    "透镜边几",
+    "边几"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.24275,
+      0
+    ],
+    "size": [
+      0.674,
+      0.4855,
+      0.54931
+    ]
+  },
+  "triangles": 4096,
+  "bytes": 76164,
+  "actions": 0,
+  "collection": "classics"
+}

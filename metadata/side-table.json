@@ -1,0 +1,40 @@
+{
+  "id": "side-table",
+  "family": 8,
+  "name": "小边几",
+  "category": "客厅",
+  "label": "",
+  "variant": null,
+  "file": "../models/side-table.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.46,
+    "depth": 0.46,
+    "height": 0.542
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "side-table",
+    "小边几"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.271,
+      0
+    ],
+    "size": [
+      0.46,
+      0.542,
+      0.46
+    ]
+  },
+  "triangles": 3016,
+  "bytes": 55648,
+  "actions": 0
+}

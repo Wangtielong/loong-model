@@ -1,0 +1,42 @@
+{
+  "id": "form-fork",
+  "family": 122,
+  "name": "双叉腿餐椅",
+  "category": "餐椅",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-fork.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.5067,
+    "depth": 0.53523,
+    "height": 0.84139
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-fork",
+    "双叉腿餐椅",
+    "餐椅"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.420695,
+      0
+    ],
+    "size": [
+      0.5067,
+      0.84139,
+      0.53523
+    ]
+  },
+  "triangles": 6320,
+  "bytes": 116248,
+  "actions": 0,
+  "collection": "classics"
+}

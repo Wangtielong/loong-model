@@ -1,0 +1,40 @@
+{
+  "id": "laundry",
+  "family": 40,
+  "name": "洗烘组合",
+  "category": "厨房与家政",
+  "label": "",
+  "variant": null,
+  "file": "../models/laundry.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.596,
+    "depth": 0.62372,
+    "height": 1.689
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "laundry",
+    "洗烘组合"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.8445,
+      0
+    ],
+    "size": [
+      0.596,
+      1.689,
+      0.62372
+    ]
+  },
+  "triangles": 16492,
+  "bytes": 386704,
+  "actions": 7
+}

@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.glb binary
+*.gz binary
+*.png binary
+*.jpg binary
+metadata/*.json linguist-generated=true
+catalog.json linguist-generated=true
+units/catalog.json linguist-generated=true

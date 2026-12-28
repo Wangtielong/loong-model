@@ -1,0 +1,43 @@
+{
+  "id": "isle-atoll",
+  "family": 164,
+  "name": "双弧侍酒岛",
+  "category": "岛台",
+  "label": "",
+  "variant": null,
+  "file": "../models/isle-atoll.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2.58,
+    "depth": 1,
+    "height": 1.263
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "isle-atoll",
+    "双弧侍酒岛",
+    "岛台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.6315,
+      0
+    ],
+    "size": [
+      2.58,
+      1.263,
+      1
+    ]
+  },
+  "triangles": 7616,
+  "bytes": 305552,
+  "actions": 4,
+  "collection": "islands",
+  "tier": "高定"
+}

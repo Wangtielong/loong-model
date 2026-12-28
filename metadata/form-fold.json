@@ -1,0 +1,42 @@
+{
+  "id": "form-fold",
+  "family": 133,
+  "name": "交叉折凳",
+  "category": "凳",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-fold.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.508,
+    "depth": 0.40177,
+    "height": 0.45614
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-fold",
+    "交叉折凳",
+    "凳"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.22807,
+      0
+    ],
+    "size": [
+      0.508,
+      0.45614,
+      0.40177
+    ]
+  },
+  "triangles": 4176,
+  "bytes": 81496,
+  "actions": 0,
+  "collection": "classics"
+}

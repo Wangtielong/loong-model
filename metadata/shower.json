@@ -1,0 +1,42 @@
+{
+  "id": "shower",
+  "family": 33,
+  "name": "淋浴花洒",
+  "category": "卫浴",
+  "label": "",
+  "variant": null,
+  "file": "../models/shower.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.32571,
+    "depth": 0.645,
+    "height": 1.69755
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "shower",
+    "淋浴花洒"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.848775,
+      0
+    ],
+    "size": [
+      0.32571,
+      1.69755,
+      0.645
+    ]
+  },
+  "triangles": 6584,
+  "bytes": 174192,
+  "actions": 4,
+  "placement": "wall",
+  "baseHeight": 0.44
+}

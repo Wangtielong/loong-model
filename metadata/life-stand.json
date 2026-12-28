@@ -1,0 +1,43 @@
+{
+  "id": "life-stand",
+  "family": 73,
+  "name": "三脚谱架",
+  "category": "影音琴房",
+  "label": "",
+  "variant": null,
+  "file": "../models/life-stand.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.557,
+    "depth": 0.47332,
+    "height": 1.44892
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "life-stand",
+    "三脚谱架",
+    "影音琴房"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.72446,
+      0
+    ],
+    "size": [
+      0.557,
+      1.44892,
+      0.47332
+    ]
+  },
+  "triangles": 1000,
+  "bytes": 29336,
+  "actions": 0,
+  "collection": "residence",
+  "placement": "floor"
+}

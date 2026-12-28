@@ -1,0 +1,51 @@
+{
+  "id": "basin-cabinet-800",
+  "family": 31,
+  "name": "浴室柜",
+  "category": "卫浴",
+  "label": "0.8 米",
+  "variant": 0.8,
+  "file": "../models/basin-cabinet-800.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.8,
+    "depth": 0.505,
+    "height": 0.695
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "regenerate",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "basin-cabinet",
+    "浴室柜"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.3475,
+      0
+    ],
+    "size": [
+      0.8,
+      0.695,
+      0.505
+    ]
+  },
+  "triangles": 4112,
+  "bytes": 91280,
+  "actions": 4,
+  "modules": [
+    {
+      "id": "bay-basin",
+      "width": 800,
+      "height": 695,
+      "depth": 505,
+      "base": 0
+    }
+  ],
+  "placement": "wall",
+  "baseHeight": 0.3
+}

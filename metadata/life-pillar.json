@@ -1,0 +1,43 @@
+{
+  "id": "life-pillar",
+  "family": 63,
+  "name": "环翼庭院柱灯",
+  "category": "灯具",
+  "label": "",
+  "variant": null,
+  "file": "../models/life-pillar.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.24,
+    "depth": 0.24,
+    "height": 0.862
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "life-pillar",
+    "环翼庭院柱灯",
+    "灯具"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.431,
+      0
+    ],
+    "size": [
+      0.24,
+      0.862,
+      0.24
+    ]
+  },
+  "triangles": 1728,
+  "bytes": 53516,
+  "actions": 0,
+  "collection": "residence",
+  "placement": "floor"
+}

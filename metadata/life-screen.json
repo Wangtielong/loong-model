@@ -1,0 +1,43 @@
+{
+  "id": "life-screen",
+  "family": 100,
+  "name": "四折格片屏风",
+  "category": "露台",
+  "label": "",
+  "variant": null,
+  "file": "../models/life-screen.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2.194,
+    "depth": 0.31779,
+    "height": 1.9585
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "life-screen",
+    "四折格片屏风",
+    "露台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.97925,
+      0
+    ],
+    "size": [
+      2.194,
+      1.9585,
+      0.31779
+    ]
+  },
+  "triangles": 6504,
+  "bytes": 132084,
+  "actions": 0,
+  "collection": "residence",
+  "placement": "floor"
+}

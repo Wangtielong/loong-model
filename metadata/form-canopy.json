@@ -1,0 +1,42 @@
+{
+  "id": "form-canopy",
+  "family": 103,
+  "name": "屏翼高背转椅",
+  "category": "休闲椅",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-canopy.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.83305,
+    "depth": 0.7967,
+    "height": 1.05
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-canopy",
+    "屏翼高背转椅",
+    "休闲椅"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.525,
+      0
+    ],
+    "size": [
+      0.83305,
+      1.05,
+      0.7967
+    ]
+  },
+  "triangles": 11024,
+  "bytes": 205252,
+  "actions": 1,
+  "collection": "classics"
+}

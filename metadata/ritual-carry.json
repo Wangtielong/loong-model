@@ -1,0 +1,43 @@
+{
+  "id": "ritual-carry",
+  "family": 198,
+  "name": "双层提篮茶车",
+  "category": "茶室",
+  "label": "",
+  "variant": null,
+  "file": "../models/ritual-carry.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.85076,
+    "depth": 0.47385,
+    "height": 0.93784
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "ritual-carry",
+    "双层提篮茶车",
+    "茶室"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.46892,
+      0
+    ],
+    "size": [
+      0.85076,
+      0.93784,
+      0.47385
+    ]
+  },
+  "triangles": 6912,
+  "bytes": 142988,
+  "actions": 0,
+  "collection": "studio",
+  "placement": "floor"
+}

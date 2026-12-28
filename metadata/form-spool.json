@@ -1,0 +1,42 @@
+{
+  "id": "form-spool",
+  "family": 131,
+  "name": "束腰脚凳",
+  "category": "凳",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-spool.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.484,
+    "depth": 0.484,
+    "height": 0.44406
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-spool",
+    "束腰脚凳",
+    "凳"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.22203,
+      0
+    ],
+    "size": [
+      0.484,
+      0.44406,
+      0.484
+    ]
+  },
+  "triangles": 10752,
+  "bytes": 195552,
+  "actions": 0,
+  "collection": "classics"
+}

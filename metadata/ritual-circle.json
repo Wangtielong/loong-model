@@ -1,0 +1,43 @@
+{
+  "id": "ritual-circle",
+  "family": 195,
+  "name": "环席矮茶桌",
+  "category": "茶室",
+  "label": "",
+  "variant": null,
+  "file": "../models/ritual-circle.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2.164,
+    "depth": 1.276,
+    "height": 0.526
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "ritual-circle",
+    "环席矮茶桌",
+    "茶室"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.263,
+      0
+    ],
+    "size": [
+      2.164,
+      0.526,
+      1.276
+    ]
+  },
+  "triangles": 4380,
+  "bytes": 94724,
+  "actions": 0,
+  "collection": "studio",
+  "placement": "floor"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "sectional-corner-left",
+  "family": 2,
+  "name": "L型沙发",
+  "category": "客厅",
+  "label": "左转角",
+  "variant": "corner-left",
+  "file": "../models/sectional-corner-left.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 3.36374,
+    "depth": 2.76174,
+    "height": 0.85677
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "sectional",
+    "L型沙发"
+  ],
+  "collision": {
+    "type": "compound-box",
+    "boxes": [
+      {
+        "center": [
+          0,
+          0.428385,
+          -0.8733700000000001
+        ],
+        "size": [
+          3.36374,
+          0.85677,
+          1.015
+        ]
+      },
+      {
+        "center": [
+          -1.1788699999999999,
+          0.428385,
+          0.5075
+        ],
+        "size": [
+          1.02,
+          0.85677,
+          1.7467400000000002
+        ]
+      }
+    ]
+  },
+  "triangles": 15768,
+  "bytes": 286852,
+  "seatCount": 5,
+  "sideViewedFromFront": "left"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "isle-charcoal",
+  "family": 182,
+  "name": "双灶煎烤岛",
+  "category": "岛台",
+  "label": "",
+  "variant": null,
+  "file": "../models/isle-charcoal.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2.234,
+    "depth": 0.997,
+    "height": 1.006
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "isle-charcoal",
+    "双灶煎烤岛",
+    "岛台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.503,
+      0
+    ],
+    "size": [
+      2.234,
+      1.006,
+      0.997
+    ]
+  },
+  "triangles": 9492,
+  "bytes": 266780,
+  "actions": 8,
+  "collection": "islands",
+  "tier": "中定"
+}

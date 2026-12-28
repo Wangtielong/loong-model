@@ -1,0 +1,40 @@
+{
+  "id": "spindle-chair",
+  "family": 12,
+  "name": "细腿餐椅",
+  "category": "餐厅",
+  "label": "",
+  "variant": null,
+  "file": "../models/spindle-chair.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.4857,
+    "depth": 0.47231,
+    "height": 0.808
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "spindle-chair",
+    "细腿餐椅"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.404,
+      0
+    ],
+    "size": [
+      0.4857,
+      0.808,
+      0.47231
+    ]
+  },
+  "triangles": 4776,
+  "bytes": 94988,
+  "actions": 0
+}

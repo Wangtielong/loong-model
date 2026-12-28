@@ -1,0 +1,43 @@
+{
+  "id": "isle-bent",
+  "family": 166,
+  "name": "折返茶席半岛",
+  "category": "岛台",
+  "label": "",
+  "variant": null,
+  "file": "../models/isle-bent.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2.43,
+    "depth": 2.27,
+    "height": 1.0088
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "isle-bent",
+    "折返茶席半岛",
+    "岛台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.5044,
+      0
+    ],
+    "size": [
+      2.43,
+      1.0088,
+      2.27
+    ]
+  },
+  "triangles": 7412,
+  "bytes": 185764,
+  "actions": 7,
+  "collection": "islands",
+  "tier": "高定"
+}

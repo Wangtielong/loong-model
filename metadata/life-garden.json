@@ -1,0 +1,43 @@
+{
+  "id": "life-garden",
+  "family": 99,
+  "name": "层架种植台",
+  "category": "露台",
+  "label": "",
+  "variant": null,
+  "file": "../models/life-garden.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.278,
+    "depth": 0.408,
+    "height": 1.58266
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "life-garden",
+    "层架种植台",
+    "露台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.79133,
+      0
+    ],
+    "size": [
+      1.278,
+      1.58266,
+      0.408
+    ]
+  },
+  "triangles": 9336,
+  "bytes": 186860,
+  "actions": 0,
+  "collection": "residence",
+  "placement": "floor"
+}

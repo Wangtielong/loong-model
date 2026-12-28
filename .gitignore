@@ -1,0 +1,22 @@
+.DS_Store
+.env
+.env.*
+node_modules/
+__pycache__/
+*.py[cod]
+.compile.mjs
+*.log
+*.zip
+dist/
+index.html
+*.key
+*.pem
+._*
+
+# Reproducible outputs. Fixed sofa and bed meshes are build inputs.
+/models/*.glb
+!/models/sofa-*.glb
+!/models/sectional-*.glb
+!/models/sculptural.glb
+!/models/bed-[0-9]*.glb
+/units/*.glb

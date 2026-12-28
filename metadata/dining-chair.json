@@ -1,0 +1,40 @@
+{
+  "id": "dining-chair",
+  "family": 11,
+  "name": "软包餐椅",
+  "category": "餐厅",
+  "label": "",
+  "variant": null,
+  "file": "../models/dining-chair.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.55015,
+    "depth": 0.54555,
+    "height": 0.819
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "dining-chair",
+    "软包餐椅"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.4095,
+      0
+    ],
+    "size": [
+      0.55015,
+      0.819,
+      0.54555
+    ]
+  },
+  "triangles": 5296,
+  "bytes": 102464,
+  "actions": 0
+}

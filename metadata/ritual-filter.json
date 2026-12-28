@@ -1,0 +1,43 @@
+{
+  "id": "ritual-filter",
+  "family": 205,
+  "name": "手冲台",
+  "category": "小电器",
+  "label": "",
+  "variant": null,
+  "file": "../models/ritual-filter.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.461,
+    "depth": 0.247,
+    "height": 0.367
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "ritual-filter",
+    "手冲台",
+    "小电器"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.1835,
+      0
+    ],
+    "size": [
+      0.461,
+      0.367,
+      0.247
+    ]
+  },
+  "triangles": 1540,
+  "bytes": 34356,
+  "actions": 0,
+  "collection": "studio",
+  "placement": "countertop"
+}

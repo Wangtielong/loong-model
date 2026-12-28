@@ -1,0 +1,43 @@
+{
+  "id": "life-cart",
+  "family": 91,
+  "name": "推行绘本车",
+  "category": "亲子",
+  "label": "",
+  "variant": null,
+  "file": "../models/life-cart.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.601,
+    "depth": 0.504,
+    "height": 0.633
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "life-cart",
+    "推行绘本车",
+    "亲子"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.3165,
+      0
+    ],
+    "size": [
+      0.601,
+      0.633,
+      0.504
+    ]
+  },
+  "triangles": 2824,
+  "bytes": 64188,
+  "actions": 0,
+  "collection": "residence",
+  "placement": "floor"
+}

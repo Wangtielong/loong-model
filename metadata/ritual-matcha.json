@@ -1,0 +1,43 @@
+{
+  "id": "ritual-matcha",
+  "family": 227,
+  "name": "抹茶研磨台",
+  "category": "茶室",
+  "label": "",
+  "variant": null,
+  "file": "../models/ritual-matcha.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.637,
+    "depth": 0.312,
+    "height": 0.304
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "ritual-matcha",
+    "抹茶研磨台",
+    "茶室"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.152,
+      0
+    ],
+    "size": [
+      0.637,
+      0.304,
+      0.312
+    ]
+  },
+  "triangles": 5032,
+  "bytes": 105600,
+  "actions": 0,
+  "collection": "studio",
+  "placement": "countertop"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "sofa-double",
+  "family": 1,
+  "name": "直排沙发",
+  "category": "客厅",
+  "label": "双人",
+  "variant": "double",
+  "file": "../models/sofa-double.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2.8,
+    "depth": 1.00885,
+    "height": 0.85509
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "sofa",
+    "直排沙发"
+  ],
+  "collision": {
+    "type": "compound-box",
+    "boxes": [
+      {
+        "center": [
+          0,
+          0.427545,
+          0
+        ],
+        "size": [
+          2.8,
+          0.85509,
+          1.00885
+        ]
+      }
+    ]
+  },
+  "triangles": 7624,
+  "bytes": 139652,
+  "seatCount": 2,
+  "sideViewedFromFront": null
+}

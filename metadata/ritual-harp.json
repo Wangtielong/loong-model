@@ -1,0 +1,43 @@
+{
+  "id": "ritual-harp",
+  "family": 225,
+  "name": "双面挂杯屏",
+  "category": "酒吧",
+  "label": "",
+  "variant": null,
+  "file": "../models/ritual-harp.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.39,
+    "depth": 0.619,
+    "height": 2.096
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "ritual-harp",
+    "双面挂杯屏",
+    "酒吧"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      1.048,
+      0
+    ],
+    "size": [
+      1.39,
+      2.096,
+      0.619
+    ]
+  },
+  "triangles": 14484,
+  "bytes": 273860,
+  "actions": 0,
+  "collection": "studio",
+  "placement": "floor"
+}

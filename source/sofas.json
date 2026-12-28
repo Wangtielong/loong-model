@@ -1,0 +1,402 @@
+[
+  {
+    "id": "sofa-double",
+    "name": "双人位",
+    "unit": "m",
+    "file": "models/sofa-double.glb",
+    "dimensions": {
+      "width": 2.8,
+      "depth": 1.00885,
+      "height": 0.85509
+    },
+    "up": "+Y",
+    "front": "+Z",
+    "anchor": "floor-center",
+    "seatCount": 2,
+    "layout": "straight",
+    "sideViewedFromFront": null,
+    "scalePolicy": "fixed",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "compound-box",
+      "boxes": [
+        {
+          "center": [
+            0,
+            0.427545,
+            0
+          ],
+          "size": [
+            2.8,
+            0.85509,
+            1.00885
+          ]
+        }
+      ]
+    },
+    "cadMapping": [
+      "sofa",
+      "straight",
+      "double"
+    ],
+    "triangles": 7624,
+    "bytes": 139652,
+    "source": "Original procedural geometry, source/sofas.py"
+  },
+  {
+    "id": "sofa-triple",
+    "name": "三人位",
+    "unit": "m",
+    "file": "models/sofa-triple.glb",
+    "dimensions": {
+      "width": 3.18547,
+      "depth": 1.01082,
+      "height": 0.85677
+    },
+    "up": "+Y",
+    "front": "+Z",
+    "anchor": "floor-center",
+    "seatCount": 3,
+    "layout": "straight",
+    "sideViewedFromFront": null,
+    "scalePolicy": "fixed",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "compound-box",
+      "boxes": [
+        {
+          "center": [
+            0,
+            0.428385,
+            0
+          ],
+          "size": [
+            3.18547,
+            0.85677,
+            1.01082
+          ]
+        }
+      ]
+    },
+    "cadMapping": [
+      "sofa",
+      "straight",
+      "triple"
+    ],
+    "triangles": 9104,
+    "bytes": 166440,
+    "source": "Original procedural geometry, source/sofas.py"
+  },
+  {
+    "id": "sofa-four",
+    "name": "四人位",
+    "unit": "m",
+    "file": "models/sofa-four.glb",
+    "dimensions": {
+      "width": 3.88547,
+      "depth": 1.01082,
+      "height": 0.85677
+    },
+    "up": "+Y",
+    "front": "+Z",
+    "anchor": "floor-center",
+    "seatCount": 4,
+    "layout": "straight",
+    "sideViewedFromFront": null,
+    "scalePolicy": "fixed",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "compound-box",
+      "boxes": [
+        {
+          "center": [
+            0,
+            0.428385,
+            0
+          ],
+          "size": [
+            3.88547,
+            0.85677,
+            1.01082
+          ]
+        }
+      ]
+    },
+    "cadMapping": [
+      "sofa",
+      "straight",
+      "four"
+    ],
+    "triangles": 10416,
+    "bytes": 190104,
+    "source": "Original procedural geometry, source/sofas.py"
+  },
+  {
+    "id": "sectional-chaise-left",
+    "name": "左贵妃",
+    "unit": "m",
+    "file": "models/sectional-chaise-left.glb",
+    "dimensions": {
+      "width": 3.18547,
+      "depth": 1.85682,
+      "height": 0.85677
+    },
+    "up": "+Y",
+    "front": "+Z",
+    "anchor": "floor-center",
+    "seatCount": 3,
+    "layout": "chaise",
+    "sideViewedFromFront": "left",
+    "scalePolicy": "fixed",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "compound-box",
+      "boxes": [
+        {
+          "center": [
+            0,
+            0.428385,
+            -0.42091
+          ],
+          "size": [
+            3.18547,
+            0.85677,
+            1.015
+          ]
+        },
+        {
+          "center": [
+            -0.9414016666666667,
+            0.428385,
+            0.5075
+          ],
+          "size": [
+            0.9526666666666668,
+            0.85677,
+            0.84182
+          ]
+        }
+      ]
+    },
+    "cadMapping": [
+      "sofa",
+      "chaise",
+      "chaise-left"
+    ],
+    "triangles": 11836,
+    "bytes": 215884,
+    "source": "Original procedural geometry, source/sofas.py"
+  },
+  {
+    "id": "sectional-chaise-right",
+    "name": "右贵妃",
+    "unit": "m",
+    "file": "models/sectional-chaise-right.glb",
+    "dimensions": {
+      "width": 3.18547,
+      "depth": 1.85682,
+      "height": 0.85677
+    },
+    "up": "+Y",
+    "front": "+Z",
+    "anchor": "floor-center",
+    "seatCount": 3,
+    "layout": "chaise",
+    "sideViewedFromFront": "right",
+    "scalePolicy": "fixed",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "compound-box",
+      "boxes": [
+        {
+          "center": [
+            0,
+            0.428385,
+            -0.42091
+          ],
+          "size": [
+            3.18547,
+            0.85677,
+            1.015
+          ]
+        },
+        {
+          "center": [
+            0.9414016666666667,
+            0.428385,
+            0.5075
+          ],
+          "size": [
+            0.9526666666666668,
+            0.85677,
+            0.84182
+          ]
+        }
+      ]
+    },
+    "cadMapping": [
+      "sofa",
+      "chaise",
+      "chaise-right"
+    ],
+    "triangles": 11836,
+    "bytes": 215884,
+    "source": "Original procedural geometry, source/sofas.py"
+  },
+  {
+    "id": "sectional-corner-left",
+    "name": "左转角",
+    "unit": "m",
+    "file": "models/sectional-corner-left.glb",
+    "dimensions": {
+      "width": 3.36374,
+      "depth": 2.76174,
+      "height": 0.85677
+    },
+    "up": "+Y",
+    "front": "+Z",
+    "anchor": "floor-center",
+    "seatCount": 5,
+    "layout": "corner",
+    "sideViewedFromFront": "left",
+    "scalePolicy": "fixed",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "compound-box",
+      "boxes": [
+        {
+          "center": [
+            0,
+            0.428385,
+            -0.8733700000000001
+          ],
+          "size": [
+            3.36374,
+            0.85677,
+            1.015
+          ]
+        },
+        {
+          "center": [
+            -1.1788699999999999,
+            0.428385,
+            0.5075
+          ],
+          "size": [
+            1.02,
+            0.85677,
+            1.7467400000000002
+          ]
+        }
+      ]
+    },
+    "cadMapping": [
+      "sofa",
+      "corner",
+      "corner-left"
+    ],
+    "triangles": 15768,
+    "bytes": 286852,
+    "source": "Original procedural geometry, source/sofas.py"
+  },
+  {
+    "id": "sectional-corner-right",
+    "name": "右转角",
+    "unit": "m",
+    "file": "models/sectional-corner-right.glb",
+    "dimensions": {
+      "width": 3.36374,
+      "depth": 2.76174,
+      "height": 0.85677
+    },
+    "up": "+Y",
+    "front": "+Z",
+    "anchor": "floor-center",
+    "seatCount": 5,
+    "layout": "corner",
+    "sideViewedFromFront": "right",
+    "scalePolicy": "fixed",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "compound-box",
+      "boxes": [
+        {
+          "center": [
+            0,
+            0.428385,
+            -0.8733700000000001
+          ],
+          "size": [
+            3.36374,
+            0.85677,
+            1.015
+          ]
+        },
+        {
+          "center": [
+            1.1788699999999999,
+            0.428385,
+            0.5075
+          ],
+          "size": [
+            1.02,
+            0.85677,
+            1.7467400000000002
+          ]
+        }
+      ]
+    },
+    "cadMapping": [
+      "sofa",
+      "corner",
+      "corner-right"
+    ],
+    "triangles": 15768,
+    "bytes": 286856,
+    "source": "Original procedural geometry, source/sofas.py"
+  },
+  {
+    "id": "sculptural",
+    "name": "异形沙发",
+    "unit": "m",
+    "file": "models/sculptural.glb",
+    "dimensions": {
+      "width": 2.8,
+      "depth": 1.21721,
+      "height": 0.90288
+    },
+    "up": "+Y",
+    "front": "+Z",
+    "anchor": "floor-center",
+    "seatCount": null,
+    "layout": "freeform",
+    "sideViewedFromFront": null,
+    "scalePolicy": "fixed",
+    "allowedScaleAxes": [],
+    "collision": {
+      "type": "compound-box",
+      "boxes": [
+        {
+          "center": [
+            0,
+            0.45144,
+            0
+          ],
+          "size": [
+            2.8,
+            0.90288,
+            1.21721
+          ]
+        }
+      ]
+    },
+    "cadMapping": [
+      "sofa",
+      "freeform",
+      "sculptural"
+    ],
+    "triangles": 23808,
+    "bytes": 431512,
+    "source": "Original procedural geometry, source/sofas.py"
+  }
+]

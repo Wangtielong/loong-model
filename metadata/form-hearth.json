@@ -1,0 +1,42 @@
+{
+  "id": "form-hearth",
+  "family": 110,
+  "name": "宽肩阅读椅",
+  "category": "休闲椅",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-hearth.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.79849,
+    "depth": 0.7517,
+    "height": 0.97825
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-hearth",
+    "宽肩阅读椅",
+    "休闲椅"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.489125,
+      0
+    ],
+    "size": [
+      0.79849,
+      0.97825,
+      0.7517
+    ]
+  },
+  "triangles": 11264,
+  "bytes": 208528,
+  "actions": 0,
+  "collection": "classics"
+}

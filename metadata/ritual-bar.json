@@ -1,0 +1,43 @@
+{
+  "id": "ritual-bar",
+  "family": 199,
+  "name": "错位备酒车",
+  "category": "酒吧",
+  "label": "",
+  "variant": null,
+  "file": "../models/ritual-bar.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.15576,
+    "depth": 0.47385,
+    "height": 1.046
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "ritual-bar",
+    "错位备酒车",
+    "酒吧"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.523,
+      0
+    ],
+    "size": [
+      1.15576,
+      1.046,
+      0.47385
+    ]
+  },
+  "triangles": 6160,
+  "bytes": 129488,
+  "actions": 0,
+  "collection": "studio",
+  "placement": "floor"
+}

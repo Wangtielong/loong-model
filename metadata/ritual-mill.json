@@ -1,0 +1,43 @@
+{
+  "id": "ritual-mill",
+  "family": 207,
+  "name": "单剂量磨豆机",
+  "category": "小电器",
+  "label": "",
+  "variant": null,
+  "file": "../models/ritual-mill.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.218,
+    "depth": 0.2675,
+    "height": 0.4915
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "ritual-mill",
+    "单剂量磨豆机",
+    "小电器"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.24575,
+      0
+    ],
+    "size": [
+      0.218,
+      0.4915,
+      0.2675
+    ]
+  },
+  "triangles": 1560,
+  "bytes": 46940,
+  "actions": 0,
+  "collection": "studio",
+  "placement": "countertop"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "isle-reed",
+  "family": 163,
+  "name": "凹廊竖棂长岛",
+  "category": "岛台",
+  "label": "",
+  "variant": null,
+  "file": "../models/isle-reed.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2.89,
+    "depth": 1.072,
+    "height": 0.9947
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "isle-reed",
+    "凹廊竖棂长岛",
+    "岛台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.49735,
+      0
+    ],
+    "size": [
+      2.89,
+      0.9947,
+      1.072
+    ]
+  },
+  "triangles": 12768,
+  "bytes": 248888,
+  "actions": 5,
+  "collection": "islands",
+  "tier": "高定"
+}

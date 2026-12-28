@@ -1,0 +1,41 @@
+{
+  "id": "table-lamp",
+  "family": 43,
+  "name": "床头台灯",
+  "category": "灯具与软装",
+  "label": "",
+  "variant": null,
+  "file": "../models/table-lamp.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.36,
+    "depth": 0.36,
+    "height": 0.413
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "table-lamp",
+    "床头台灯"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.2065,
+      0
+    ],
+    "size": [
+      0.36,
+      0.413,
+      0.36
+    ]
+  },
+  "triangles": 4544,
+  "bytes": 85484,
+  "actions": 0,
+  "placement": "countertop"
+}

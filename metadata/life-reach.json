@@ -1,0 +1,43 @@
+{
+  "id": "life-reach",
+  "family": 55,
+  "name": "偏心长弧落地灯",
+  "category": "灯具",
+  "label": "",
+  "variant": null,
+  "file": "../models/life-reach.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2.0975,
+    "depth": 0.398,
+    "height": 2.12291
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "life-reach",
+    "偏心长弧落地灯",
+    "灯具"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      1.061455,
+      0
+    ],
+    "size": [
+      2.0975,
+      2.12291,
+      0.398
+    ]
+  },
+  "triangles": 4404,
+  "bytes": 85216,
+  "actions": 0,
+  "collection": "residence",
+  "placement": "floor"
+}

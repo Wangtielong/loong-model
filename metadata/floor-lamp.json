@@ -1,0 +1,40 @@
+{
+  "id": "floor-lamp",
+  "family": 41,
+  "name": "落地灯",
+  "category": "灯具与软装",
+  "label": "",
+  "variant": null,
+  "file": "../models/floor-lamp.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.964,
+    "depth": 0.35,
+    "height": 1.7415
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "floor-lamp",
+    "落地灯"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.87075,
+      0
+    ],
+    "size": [
+      0.964,
+      1.7415,
+      0.35
+    ]
+  },
+  "triangles": 6724,
+  "bytes": 124820,
+  "actions": 0
+}

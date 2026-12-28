@@ -1,0 +1,95 @@
+{
+  "id": "bookcase",
+  "family": 24,
+  "name": "开放书柜",
+  "category": "书房与玄关",
+  "label": "书柜",
+  "variant": "bookcase",
+  "file": "../models/bookcase.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2.4,
+    "depth": 0.36,
+    "height": 2.25
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "regenerate",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "bookcase",
+    "开放书柜"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      1.125,
+      0
+    ],
+    "size": [
+      2.4,
+      2.25,
+      0.36
+    ]
+  },
+  "triangles": 18000,
+  "bytes": 333356,
+  "actions": 6,
+  "config": {
+    "type": "bookcase",
+    "width": 2400,
+    "height": 2250,
+    "depth": 360,
+    "bays": [
+      "open",
+      "niche",
+      "open",
+      "open",
+      "niche"
+    ]
+  },
+  "modules": [
+    {
+      "id": "bay-bookcase",
+      "layout": "open",
+      "width": 480,
+      "height": 2250,
+      "depth": 360,
+      "base": 0
+    },
+    {
+      "id": "bay-bookcase",
+      "layout": "niche",
+      "width": 480,
+      "height": 2250,
+      "depth": 360,
+      "base": 0
+    },
+    {
+      "id": "bay-bookcase",
+      "layout": "open",
+      "width": 480,
+      "height": 2250,
+      "depth": 360,
+      "base": 0
+    },
+    {
+      "id": "bay-bookcase",
+      "layout": "open",
+      "width": 480,
+      "height": 2250,
+      "depth": 360,
+      "base": 0
+    },
+    {
+      "id": "bay-bookcase",
+      "layout": "niche",
+      "width": 480,
+      "height": 2250,
+      "depth": 360,
+      "base": 0
+    }
+  ]
+}

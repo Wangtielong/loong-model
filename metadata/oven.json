@@ -1,0 +1,41 @@
+{
+  "id": "oven",
+  "family": 39,
+  "name": "嵌入式蒸烤箱",
+  "category": "厨房与家政",
+  "label": "",
+  "variant": null,
+  "file": "../models/oven.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.595,
+    "depth": 0.599,
+    "height": 0.595
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "oven",
+    "嵌入式蒸烤箱"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.2975,
+      0
+    ],
+    "size": [
+      0.595,
+      0.595,
+      0.599
+    ]
+  },
+  "triangles": 4752,
+  "bytes": 109224,
+  "actions": 5,
+  "placement": "wall"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "court-dresser",
+  "family": 53,
+  "name": "圆镜弧形梳妆台",
+  "category": "卧室",
+  "label": "",
+  "variant": null,
+  "file": "../models/court-dresser.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.89001,
+    "depth": 0.71,
+    "height": 1.46
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "court-dresser",
+    "圆镜弧形梳妆台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.73,
+      0
+    ],
+    "size": [
+      1.89001,
+      1.46,
+      0.71
+    ]
+  },
+  "triangles": 4864,
+  "bytes": 128908,
+  "actions": 3
+}

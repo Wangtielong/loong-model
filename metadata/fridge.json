@@ -1,0 +1,40 @@
+{
+  "id": "fridge",
+  "family": 38,
+  "name": "双开门冰箱",
+  "category": "厨房与家政",
+  "label": "",
+  "variant": null,
+  "file": "../models/fridge.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.9,
+    "depth": 0.74,
+    "height": 1.8345
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "fridge",
+    "双开门冰箱"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.91725,
+      0
+    ],
+    "size": [
+      0.9,
+      1.8345,
+      0.74
+    ]
+  },
+  "triangles": 5760,
+  "bytes": 113376,
+  "actions": 4
+}

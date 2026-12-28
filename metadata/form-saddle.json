@@ -1,0 +1,42 @@
+{
+  "id": "form-saddle",
+  "family": 129,
+  "name": "鞍面吧凳",
+  "category": "凳",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-saddle.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.4967,
+    "depth": 0.36793,
+    "height": 0.81016
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-saddle",
+    "鞍面吧凳",
+    "凳"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.40508,
+      0
+    ],
+    "size": [
+      0.4967,
+      0.81016,
+      0.36793
+    ]
+  },
+  "triangles": 5368,
+  "bytes": 105404,
+  "actions": 0,
+  "collection": "classics"
+}

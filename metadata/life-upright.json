@@ -1,0 +1,43 @@
+{
+  "id": "life-upright",
+  "family": 68,
+  "name": "立式钢琴",
+  "category": "影音琴房",
+  "label": "",
+  "variant": null,
+  "file": "../models/life-upright.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.49,
+    "depth": 0.681,
+    "height": 1.2545
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "life-upright",
+    "立式钢琴",
+    "影音琴房"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.62725,
+      0
+    ],
+    "size": [
+      1.49,
+      1.2545,
+      0.681
+    ]
+  },
+  "triangles": 11852,
+  "bytes": 226100,
+  "actions": 0,
+  "collection": "residence",
+  "placement": "floor"
+}

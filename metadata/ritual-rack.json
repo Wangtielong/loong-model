@@ -1,0 +1,43 @@
+{
+  "id": "ritual-rack",
+  "family": 217,
+  "name": "沥水碗架",
+  "category": "餐具",
+  "label": "",
+  "variant": null,
+  "file": "../models/ritual-rack.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.481,
+    "depth": 0.285,
+    "height": 0.247
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "ritual-rack",
+    "沥水碗架",
+    "餐具"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.1235,
+      0
+    ],
+    "size": [
+      0.481,
+      0.247,
+      0.285
+    ]
+  },
+  "triangles": 3772,
+  "bytes": 82340,
+  "actions": 0,
+  "collection": "studio",
+  "placement": "countertop"
+}

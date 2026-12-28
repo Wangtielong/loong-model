@@ -1,0 +1,42 @@
+{
+  "id": "form-cage",
+  "family": 146,
+  "name": "线笼圆几",
+  "category": "茶几",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-cage.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.002,
+    "depth": 0.99699,
+    "height": 0.37446
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-cage",
+    "线笼圆几",
+    "茶几"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.18723,
+      0
+    ],
+    "size": [
+      1.002,
+      0.37446,
+      0.99699
+    ]
+  },
+  "triangles": 12392,
+  "bytes": 225352,
+  "actions": 0,
+  "collection": "classics"
+}

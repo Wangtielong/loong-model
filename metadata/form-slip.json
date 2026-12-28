@@ -1,0 +1,42 @@
+{
+  "id": "form-slip",
+  "family": 126,
+  "name": "裙座餐椅",
+  "category": "餐椅",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-slip.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.494,
+    "depth": 0.52636,
+    "height": 0.96247
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-slip",
+    "裙座餐椅",
+    "餐椅"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.481235,
+      0
+    ],
+    "size": [
+      0.494,
+      0.96247,
+      0.52636
+    ]
+  },
+  "triangles": 8768,
+  "bytes": 163504,
+  "actions": 0,
+  "collection": "classics"
+}

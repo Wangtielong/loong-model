@@ -1,0 +1,41 @@
+{
+  "id": "washbasin",
+  "family": 32,
+  "name": "台上盆",
+  "category": "卫浴",
+  "label": "",
+  "variant": null,
+  "file": "../models/washbasin.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.56,
+    "depth": 0.455,
+    "height": 0.276
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "washbasin",
+    "台上盆"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.138,
+      0
+    ],
+    "size": [
+      0.56,
+      0.276,
+      0.455
+    ]
+  },
+  "triangles": 2520,
+  "bytes": 60184,
+  "actions": 2,
+  "placement": "countertop"
+}

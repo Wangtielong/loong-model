@@ -1,0 +1,42 @@
+{
+  "id": "form-flute",
+  "family": 154,
+  "name": "喇叭口茶几",
+  "category": "边几",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-flute.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.58,
+    "depth": 0.58,
+    "height": 0.583
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-flute",
+    "喇叭口茶几",
+    "边几"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.2915,
+      0
+    ],
+    "size": [
+      0.58,
+      0.583,
+      0.58
+    ]
+  },
+  "triangles": 4896,
+  "bytes": 89420,
+  "actions": 0,
+  "collection": "classics"
+}

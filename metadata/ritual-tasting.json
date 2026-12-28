@@ -1,0 +1,43 @@
+{
+  "id": "ritual-tasting",
+  "family": 202,
+  "name": "单柱试饮桌",
+  "category": "酒吧",
+  "label": "",
+  "variant": null,
+  "file": "../models/ritual-tasting.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.79,
+    "depth": 0.79,
+    "height": 1.333
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "ritual-tasting",
+    "单柱试饮桌",
+    "酒吧"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.6665,
+      0
+    ],
+    "size": [
+      0.79,
+      1.333,
+      0.79
+    ]
+  },
+  "triangles": 2000,
+  "bytes": 40724,
+  "actions": 0,
+  "collection": "studio",
+  "placement": "floor"
+}

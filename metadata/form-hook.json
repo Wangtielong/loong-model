@@ -1,0 +1,42 @@
+{
+  "id": "form-hook",
+  "family": 156,
+  "name": "提梁边几",
+  "category": "边几",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-hook.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.53965,
+    "depth": 0.438,
+    "height": 0.813
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-hook",
+    "提梁边几",
+    "边几"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.4065,
+      0
+    ],
+    "size": [
+      0.53965,
+      0.813,
+      0.438
+    ]
+  },
+  "triangles": 5784,
+  "bytes": 108188,
+  "actions": 0,
+  "collection": "classics"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "isle-lift",
+  "family": 175,
+  "name": "抬高早餐吧台",
+  "category": "岛台",
+  "label": "",
+  "variant": null,
+  "file": "../models/isle-lift.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2.34,
+    "depth": 1.064,
+    "height": 1.183
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "isle-lift",
+    "抬高早餐吧台",
+    "岛台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.5915,
+      0
+    ],
+    "size": [
+      2.34,
+      1.183,
+      1.064
+    ]
+  },
+  "triangles": 5120,
+  "bytes": 109128,
+  "actions": 6,
+  "collection": "islands",
+  "tier": "中定"
+}

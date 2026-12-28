@@ -1,0 +1,41 @@
+{
+  "id": "curtain-2400",
+  "family": 44,
+  "name": "褶皱窗帘",
+  "category": "灯具与软装",
+  "label": "2.4 米",
+  "variant": 2.4,
+  "file": "../models/curtain-2400.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 2.4,
+    "depth": 0.14724,
+    "height": 2.71
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "curtain",
+    "褶皱窗帘"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      1.355,
+      0
+    ],
+    "size": [
+      2.4,
+      2.71,
+      0.14724
+    ]
+  },
+  "triangles": 12700,
+  "bytes": 274304,
+  "actions": 2,
+  "placement": "wall"
+}

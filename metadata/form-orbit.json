@@ -1,0 +1,42 @@
+{
+  "id": "form-orbit",
+  "family": 151,
+  "name": "偏轴托盘几",
+  "category": "边几",
+  "label": "",
+  "variant": null,
+  "file": "../models/form-orbit.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.52373,
+    "depth": 0.52269,
+    "height": 0.641
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "form-orbit",
+    "偏轴托盘几",
+    "边几"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.3205,
+      0
+    ],
+    "size": [
+      0.52373,
+      0.641,
+      0.52269
+    ]
+  },
+  "triangles": 6592,
+  "bytes": 125112,
+  "actions": 0,
+  "collection": "classics"
+}

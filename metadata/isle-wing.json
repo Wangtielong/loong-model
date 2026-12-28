@@ -1,0 +1,43 @@
+{
+  "id": "isle-wing",
+  "family": 161,
+  "name": "透光端翼早餐岛",
+  "category": "岛台",
+  "label": "",
+  "variant": null,
+  "file": "../models/isle-wing.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 3.406,
+    "depth": 1.102,
+    "height": 1.0416
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "isle-wing",
+    "透光端翼早餐岛",
+    "岛台"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.5208,
+      0
+    ],
+    "size": [
+      3.406,
+      1.0416,
+      1.102
+    ]
+  },
+  "triangles": 7260,
+  "bytes": 177852,
+  "actions": 5,
+  "collection": "islands",
+  "tier": "高定"
+}

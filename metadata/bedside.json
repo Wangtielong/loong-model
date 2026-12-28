@@ -1,0 +1,40 @@
+{
+  "id": "bedside",
+  "family": 18,
+  "name": "床头柜",
+  "category": "卧室",
+  "label": "",
+  "variant": null,
+  "file": "../models/bedside.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 0.544,
+    "depth": 0.45,
+    "height": 0.489
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "bedside",
+    "床头柜"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.2445,
+      0
+    ],
+    "size": [
+      0.544,
+      0.489,
+      0.45
+    ]
+  },
+  "triangles": 2604,
+  "bytes": 50680,
+  "actions": 2
+}

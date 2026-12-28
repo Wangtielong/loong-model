@@ -1,0 +1,43 @@
+{
+  "id": "life-house",
+  "family": 86,
+  "name": "屋架游戏角",
+  "category": "亲子",
+  "label": "",
+  "variant": null,
+  "file": "../models/life-house.glb",
+  "unit": "m",
+  "dimensions": {
+    "width": 1.205,
+    "depth": 0.987,
+    "height": 1.6485
+  },
+  "front": "+Z",
+  "up": "+Y",
+  "anchor": "floor-center",
+  "scalePolicy": "fixed",
+  "allowedScaleAxes": [],
+  "cadMapping": [
+    "life-house",
+    "屋架游戏角",
+    "亲子"
+  ],
+  "collision": {
+    "type": "box",
+    "center": [
+      0,
+      0.82425,
+      0
+    ],
+    "size": [
+      1.205,
+      1.6485,
+      0.987
+    ]
+  },
+  "triangles": 2028,
+  "bytes": 51760,
+  "actions": 0,
+  "collection": "residence",
+  "placement": "floor"
+}
