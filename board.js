@@ -114,16 +114,14 @@ export function board(canvas,load,open,manual){
  const cameraHome=()=>({x:home.x*(1+appearance.gap/100),y:(home.y+(home!==initialHome&&W>=600&&W<=855?.65:0))*(1+appearance.gap/100),s:origin})
  function positions(){
    const enabled=tags.classList.contains('show'),occupied=[]
-   const compact=!enabled&&!filter
-   tags.classList.toggle('compact',compact)
    for(const a of objects.values()){
      const {tag,center,bottom}=a
      const x=W/2+(center.x-cx)*ppm
-     const y=compact?H/2+(center.y-cy)*ppm-7:H/2+(bottom.y-cy)*ppm+2
+     const y=H/2+(bottom.y-cy)*ppm+2
      const inside=x>10&&x<W-10&&y>42&&y<H-46&&!a.dim
-     const show=inside&&(enabled||['ok','fix'].includes(tag.dataset.status)||!!filter)
+     const show=inside&&(enabled||!!filter)
      if(!show){tag.hidden=true;continue}
-     const width=enabled||filter?Math.min(134,tag.textContent.length*12+22):16
+     const width=Math.min(134,tag.textContent.length*12+22)
      const taken=occupied.some(r=>Math.abs(y-r.y)<21&&Math.abs(x-r.x)<(width+r.width)/2+3)
      tag.hidden=taken
      if(!taken){
@@ -266,6 +264,6 @@ export function board(canvas,load,open,manual){
  new ResizeObserver(resize).observe(canvas.parentElement);resize()
  return {set,update,focus,zoom,style,filter:setFilter,
    labels:on=>{tags.classList.toggle('show',on);positions()},
-   status:fn=>{for(const a of objects.values())a.tag.dataset.status=fn(a.m);positions()}
+   capture:()=>{draw();return canvas}
  }
 }

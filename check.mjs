@@ -10,7 +10,7 @@ const catalog=[...req('./catalog.json'),...req('./units/catalog.json')].filter(d
 const ids=catalog.map(m=>m.id).sort()
 const index=new URL('index.html',import.meta.url).href
 
-// Run each suite in its own offline profile so tests never change the user's review data.
+// Run each suite in its own offline profile so tests never change the user's saved dimensions.
 export async function runBoard(test){
  const dir=mkdtempSync(tmpdir()+'/boardcheck-')
  console.log(dir)
@@ -53,7 +53,7 @@ export async function runBoard(test){
   await p.goto(index)
   await map()
   await inventory()
-  await test({p,click,ready,map,inventory,pic,open,download,json,cabinet})
+  await test({dir,p,click,ready,map,inventory,pic,open,download,json,cabinet})
   assert.deepEqual(errors,[])
   console.log('PASS')
  }finally{await browser.close()}
@@ -74,14 +74,13 @@ if(process.argv[1]&&pathToFileURL(process.argv[1]).href===import.meta.url)await 
  await p.mouse.up()
  await ready()
  await pic('spin')
- await click('ok')
+ assert.equal(await p.textContent('#modelId'),'loong-model:sofa-double')
  await p.keyboard.press('ArrowRight')
  await ready()
  await pic('next')
  const second=(await json()).id
  assert.notEqual(second,'sofa-double')
- await p.fill('#note','test')
- await click('fix')
+ assert.equal(await p.textContent('#modelId'),'loong-model:'+second)
  await click('close')
  await map()
 
@@ -129,16 +128,16 @@ if(process.argv[1]&&pathToFileURL(process.argv[1]).href===import.meta.url)await 
  await p.reload()
  await map()
  await inventory()
- const report=await json('export')
- assert.deepEqual(report.items.map(m=>m.id).sort(),ids)
- assert.equal(report.items.find(m=>m.id===second)?.note,'test')
- assert.equal(report.items.filter(m=>m.status!=='未看').length,2)
- assert.equal(report.edits['storage-wardrobe'].width,2000)
- assert.deepEqual(report.combo.map(m=>m.id),pair)
+ await open('storage-wardrobe')
+ assert.equal((await json()).config.width,2000)
+ await click('close');await map()
+ await click('combo');await ready()
+ assert.deepEqual((await json()).modules.map(m=>m.id),pair)
+ await click('close');await map()
  await p.setViewportSize({width:390,height:844})
  await map()
  await pic('mobile')
  await open('sofa-double')
  await pic('mobile-one')
- assert.equal(await p.locator('#ok').getAttribute('aria-pressed'),'true')
+ assert.equal(await p.textContent('#modelId'),'loong-model:sofa-double')
 })

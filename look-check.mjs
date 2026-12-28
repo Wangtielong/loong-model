@@ -31,7 +31,8 @@ assert.equal(counts.size,4)
 console.log({minGap,counts,centers,complete})
 await runBoard(async({p,inventory,map,ready,click,pic,download,json})=>{
  const main=p.locator('#map')
- const screen=()=>p.screenshot({clip:{x:100,y:112,width:1176,height:666}})
+ // Exclude the floating controls and their shadow only for pixel comparisons.
+ const screen=()=>p.screenshot({style:'#looks{visibility:hidden!important}',clip:{x:100,y:112,width:1176,height:666}})
  const swap=async id=>{await click(id);await map();await inventory()}
  const control=async id=>p.locator('#'+id).getAttribute('aria-pressed')
  const sample=readFileSync('models/sofa-double.glb')
@@ -47,6 +48,7 @@ await runBoard(async({p,inventory,map,ready,click,pic,download,json})=>{
  await pic('test-double')
  await click('close');await map()
  assert((await screen()).equals(initial),'Returning from the 360 view changed the camera')
+ await click('settings')
  await swap('reference')
  assert.equal(await control('reference'),'true')
  await pic('original')
@@ -84,7 +86,7 @@ await runBoard(async({p,inventory,map,ready,click,pic,download,json})=>{
    await p.setViewportSize({width,height:width>500?665:820})
    await map()
    const ok=await p.evaluate(()=>{
-     const rects=Array.from(document.querySelectorAll('header>.group,footer>.group,#cats'),m=>m.getBoundingClientRect())
+     const rects=Array.from(document.querySelectorAll('header>.group:not([hidden]),footer>.group,#cats'),m=>m.getBoundingClientRect())
      return rects.every((r,i)=>r.left>=-1&&r.right<=innerWidth+1&&rects.slice(0,i).every(s=>r.left>=s.right||r.right<=s.left||r.top>=s.bottom||r.bottom<=s.top))
    })
    await pic('width-'+width)

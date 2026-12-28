@@ -4,7 +4,7 @@ import fs from 'node:fs'
 import {fileURLToPath} from 'node:url'
 import {titles,categories,options,names,slugs} from './list.js'
 import {defaults} from './options.js'
-import {pack} from './pack.mjs'
+import {modelSlot,fillViewer} from './pack.mjs'
 const dir=fileURLToPath(new URL('.',import.meta.url));process.chdir(dir)
 const read=f=>fs.readFileSync(f,'utf8'),save=(f,v)=>fs.writeFileSync(f,JSON.stringify(v,null,2))
 const bundle={absWorkingDir:dir,bundle:true,write:false}
@@ -12,8 +12,11 @@ if(process.argv[2]==='app'){
  const js=buildSync({...bundle,entryPoints:['app.js'],minify:true,format:'iife',legalComments:'inline',target:'es2020'}).outputFiles[0].text
  const catalog=JSON.parse(read('catalog.json'))
  const storage=JSON.parse(read('units/catalog.json')).map(m=>({...m,file:'units/'+m.file}))
- const src='/*'+read('THREE-LICENSE.txt')+'*/\nconst catalog='+JSON.stringify(catalog)+';\n'+pack([...catalog,...storage])+';\n'+js
- fs.writeFileSync('index.html',read('template.html').replace('<!--app-->',()=>'<script type="module">'+src.replace(/<\/script/gi,'<\\/script')+'</script>'))
+ const src='/*'+read('THREE-LICENSE.txt')+'*/\nconst catalog='+JSON.stringify(catalog)+';\n'+modelSlot+';\n'+js
+ const template=read('template.html').replace('<!--app-->',()=>'<script type="module">'+src.replace(/<\/script/gi,'<\\/script')+'</script>')
+ fs.mkdirSync('dist',{recursive:true})
+ fs.writeFileSync('dist/viewer.tpl',template)
+ fs.writeFileSync('index.html',fillViewer(template,[...catalog,...storage]))
  console.log(catalog.length,fs.statSync('index.html').size)
  process.exit()
 }

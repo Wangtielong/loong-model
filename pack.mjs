@@ -2,11 +2,17 @@
 // compressible without changing any GLB precision or requiring a decoder library.
 import {readFileSync} from 'node:fs'
 import {gzipSync} from 'node:zlib'
-export function pack(records){
+// The offline HTML and the compact Skill use exactly the same data stream.
+export const modelSlot='/*__LOONG_MODEL_PACK__*/'
+export function fillViewer(template,records,read=readFileSync){
+ if(template.split(modelSlot).length!==2)throw Error('Invalid loong-model viewer template')
+ return template.replace(modelSlot,()=>pack(records,read).replace(/<\/script/gi,'<\\/script'))
+}
+export function pack(records,read=readFileSync){
  let start=0
  const table={},blocks=[]
  for(const {id,file} of records){
-   const b=readFileSync(file),end=20+b.readUInt32LE(12)
+   const b=read(file),end=20+b.readUInt32LE(12)
    const gltf=JSON.parse(b.subarray(20,end))
    const data=Buffer.from(b),ranges=[]
    for(const v of gltf.bufferViews){

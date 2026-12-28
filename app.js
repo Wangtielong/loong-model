@@ -2,6 +2,7 @@ import * as T from 'three'
 import {GLTFLoader} from 'three/examples/jsm/loaders/GLTFLoader.js'
 import {GLTFExporter} from 'three/examples/jsm/exporters/GLTFExporter.js'
 import {fronts} from './atelier.js'
+import {shareCard,copyValue} from './share.js'
 import {board} from './board.js'
 import {createStage} from './stage.js'
 import {columns,bayUnits} from './modules.js'
@@ -13,18 +14,17 @@ const $=id=>document.getElementById(id),on=(id,fn)=>$(id).onclick=fn
 const pressed=(b,yes)=>b.setAttribute('aria-pressed',String(yes))
 function button(text,fn,active){const b=document.createElement('button');b.textContent=text;b.onclick=fn;if(active!==undefined)pressed(b,active);return b}
 function save(file,data){
- const blob=data instanceof ArrayBuffer?new Blob([data],{type:'model/gltf-binary'}):new Blob([JSON.stringify(data,null,2)],{type:'application/json'})
+ const blob=data instanceof Blob?data:data instanceof ArrayBuffer?new Blob([data],{type:'model/gltf-binary'}):new Blob([JSON.stringify(data,null,2)],{type:'application/json'})
  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=file;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)
 }
 let toastTimer
 function tell(msg){$('toast').textContent=msg;$('toast').hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').hidden=true,2200)}
 const store=(name,fallback)=>{try{return JSON.parse(localStorage.getItem(name))??fallback}catch{return fallback}}
-const persist=(name,data)=>{try{localStorage.setItem(name,JSON.stringify(data))}catch{tell('本地保存不可用，请导出审核记录')}}
-const marks=store('whiteReviewV1',{}),edits=store('cabinetEditsV1',{})
+const persist=(name,data)=>{try{localStorage.setItem(name,JSON.stringify(data))}catch{tell('本次设置仅在当前页面有效')}}
+const edits=store('cabinetEditsV1',{})
 const individual=m=>m.bespoke||m.tier==='高定'
 const libraryParts=[...bayUnits,...units]
 let combo=store('whiteAssemblyV1',[]).filter(p=>libraryParts.some(u=>u.id===p.id))
-const status=m=>marks[m.id]?.state||'todo'
 const groups=new Map()
 for(const m of catalog){
  if(!groups.has(m.family))groups.set(m.family,[])
@@ -118,11 +118,15 @@ on('reference',()=>{
 $('spread').oninput=()=>{look.gap=Number($('spread').value);applyLook(true)}
 $('spread').onchange=()=>applyLook()
 showLook()
-function markBoard(){
- const n=all.filter(m=>status(m)!=='todo').length
- $('progress').textContent=n+' / '+all.length+' 已审'
- map.status(status)
+function toggleSettings(show){
+ $('looks').hidden=!show
+ $('settings').setAttribute('aria-expanded',String(show))
 }
+on('settings',()=>toggleSettings($('looks').hidden))
+on('brandHome',()=>fly(0))
+document.addEventListener('pointerdown',e=>{
+ if(!$('looks').contains(e.target)&&!$('settings').contains(e.target))toggleSettings(false)
+})
 function select(i){
  selectedZone=i
  $('rail').classList.remove('expanded')
@@ -130,7 +134,7 @@ function select(i){
  for(const [n,b] of Array.from($('cats').children).entries())pressed(b,n===i)
 }
 function fly(i,instant=false){
- $('query').value='';$('filter').value='';$('empty').hidden=true
+ $('query').value='';$('empty').hidden=true
  select(i);list=zones[i][1]||all
  map.filter(null);map.focus(zones[i][1],instant)
  const nav=$('cats'),b=nav.children[i]
@@ -144,10 +148,23 @@ for(const [i,[label]] of zones.entries()){
  }
  $('cats').append(b)
 }
+// Bed widths occupy one board position but remain distinct, addressable assets.
+const records=new Map([...catalog,...cabinets].map(m=>[m.id,m]))
+const cleanId=text=>text.trim().toLowerCase().replace(/^loong-model[:：]\s*/,'')
+const byId=text=>records.get(cleanId(text))
+const slot=m=>m.family===15?bed:m
+function openRecord(m){
+ if(m.family===15&&m.id!==bedRecord().id)return changeBed(m.id,bedOptions.sides)
+ return open(slot(m))
+}
 function refresh(){
- const q=$('query').value.trim().toLowerCase(),f=$('filter').value
- if(!q&&!f){fly(0);return}
- list=all.filter(m=>(!f||status(m)===f)&&(!q||[m.title,m.id,m.category,m.name,m.tier,m.collection,m.collection==='classics'?'经典桌椅':'',m.collection==='cabinets'?'柜体':'',m.category==='小电器'?'咖啡家电':''].join(' ').toLowerCase().includes(q)))
+ const text=$('query').value.trim(),q=cleanId(text),hit=byId(text)
+ if(!text){fly(0);return}
+ const terms=q.split(/\s+/)
+ list=hit?[slot(hit)]:/^loong-model[:：]/i.test(text)?[]:all.filter(m=>{
+   const tokens=[m.title,m.id,m.category,m.name,m.tier,m.collection,m.collection==='classics'?'经典桌椅':'',m.unitModel?'柜体':'',m.category==='小电器'?'咖啡家电':''].join(' ').toLowerCase()
+   return terms.every(t=>tokens.includes(t))
+ })
  select(-1)
  $('empty').hidden=!!list.length
  map.filter(list);map.focus(list,true)
@@ -165,27 +182,25 @@ function dismissZones(){
  $('zonesToggle').setAttribute('aria-expanded','false')
 }
 document.addEventListener('pointerdown',e=>{if(!$('rail').contains(e.target))dismissZones()})
-$('query').oninput=refresh;$('filter').onchange=refresh
-$('query').onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing&&list.length){e.preventDefault();open(list[0])}}
-on('export',()=>save('白模审核.json',{time:new Date().toISOString(),bed:bedOptions,items:all.map(m=>({id:m.id,name:m.title,group:m.category,status:{todo:'未看',fix:'待改',ok:'通过'}[status(m)],note:marks[m.id]?.note||''})),edits,combo}))
-function setReview(){
- $('note').value=marks[active.id]?.note||''
- for(const key of ['ok','fix'])pressed($(key),key===status(active))
+$('query').oninput=refresh
+$('query').onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing&&list.length){e.preventDefault();const exact=byId(e.target.value);exact?openRecord(exact):open(list[0])}}
+function modelRef(){
+ return assembling?null:'loong-model:'+(active===bed?bedRecord():active).id
 }
-function changeMark(key){
- const record=marks[active.id]??={}
- if(key)record.state=key===status(active)?'todo':key
- record.note=$('note').value
- persist('whiteReviewV1',marks);if(key)setReview();markBoard()
+function enableActions(enabled){
+ for(const id of ['copyId','shareItem','glb','json'])$(id).disabled=!enabled
 }
-$('note').oninput=()=>changeMark()
-for(const key of ['ok','fix'])on(key,()=>changeMark(key))
 function showGroup(model){
  current=model
  const dims=new T.Box3().setFromObject(model,true).getSize(new T.Vector3())
  const size=[dims.x,dims.z,dims.y].map(n=>Math.round(n*1000)).join(' × ')+' mm'
  $('dims').textContent=active.tier?active.tier+' · '+size:size
  stage.setModel(exploded?assemble(components(),140,140):model)
+ const ref=modelRef()
+ $('modelId').textContent=ref||'复制组合配置'
+ $('copyId').title=ref?'复制模型 ID':'复制组合配置'
+ $('copyId').setAttribute('aria-label',ref?'复制模型 ID '+ref:'复制组合配置')
+ enableActions(true)
 }
 function section(msg){const p=document.createElement('p');p.className='section';p.textContent=msg;$('cab').append(p)}
 function wrap(){const div=document.createElement('div');div.className='wrap';$('cab').append(div);return div}
@@ -324,13 +339,18 @@ function drawEdit(){
 let cursor=0
 async function open(m,variant=false){
  if(!m)return
+ // A tap on a search result must select the same width as pressing Enter.
+ const match=byId($('query').value)
+ if(!variant&&m===bed&&match?.family===15&&match.id!==bedRecord().id)return openRecord(match)
+ toggleSettings(false)
+ enableActions(false)
  if(!variant&&!m.assembly&&!list.includes(m)){select(-1);list=all}
  const ticket=++busy
  active=m;selected=0;assembling=!!m.assembly;exploded=false
  if(!variant||list.some(t=>t.id===m.id))cursor=list.findIndex(t=>t.id===m.id)
  $('detail').hidden=false;$('sheet').inert=true
  stage??=createStage($('view'),i=>{if((assembling||config||active.modules)&&i<components().length){selected=i;drawEdit()}})
- $('head').hidden=$('reviews').hidden=assembling
+ $('head').hidden=assembling
  $('fields').scrollTop=0;$('fields').parentElement.scrollTop=0
  $('title').textContent=m.family===27?m.label:m.name
  $('step').textContent=(cursor+1)+' / '+list.length
@@ -341,7 +361,7 @@ async function open(m,variant=false){
    button(v.label,()=>changeBed(v.id,bedOptions.sides),v===bedRecord()):button(v.label,()=>open(v,true),v===m))
  config=m.config?structuredClone(edits[m.id]||m.config):null
  parts=assembling?combo:m.unitModel?[{...(edits[m.id]||part(m))}]:m.modules&&!config?structuredClone(edits[m.id]||m.modules):null
- drawEdit();setReview()
+ drawEdit()
  const model=components()?assemble(components()):await load(m)
  if(ticket!==busy)return
  showGroup(model);if(!variant)stage.reset()
@@ -352,9 +372,9 @@ async function close(){
  $('detail').hidden=true;$('sheet').inert=false;busy++
  if(dirty.size){
    const changed=Array.from(dirty);dirty.clear()
-   await map.update(changed);markBoard()
+   await map.update(changed)
  }
- if($('filter').value)refresh()
+ if($('query').value.trim())refresh()
 }
 function combine(){
  if(!combo.length){
@@ -368,9 +388,10 @@ on('combo',combine);on('close',close)
 on('front',()=>stage.front());on('home',()=>stage.reset());on('top',()=>stage.top())
 on('prev',()=>open(list[cursor-1]));on('next',()=>open(list[cursor+1]))
 window.addEventListener('keydown',e=>{
- if($('detail').hidden){if(e.key==='Escape')dismissZones();return}
+ if($('shareDialog').open)return
+ if($('detail').hidden){if(e.key==='Escape'){dismissZones();toggleSettings(false)}return}
  if(e.key==='Escape'){close();return}
- if(assembling||e.target.matches('textarea,input,select'))return
+ if(assembling||e.target.matches('input,select'))return
  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();open(list[cursor+(e.key==='ArrowLeft'?-1:1)])}
 })
 on('glb',async()=>{
@@ -378,20 +399,34 @@ on('glb',async()=>{
  const key=selectedBed?.id||active.id
  try{const bin=parts||config||selectedBed?.pieces?await new GLTFExporter().parseAsync(current,{binary:true,trs:true}):buffer(selectedBed||active);save(key+'.glb',bin)}catch(e){tell('导出失败 · '+e.message)}
 })
-on('json',()=>{
- if(active===bed){
-   const {metadata}=selection()
-   return save(metadata.id+'.json',metadata)
- }
- if(!parts&&!config)return save(active.id+'.json',{...active,file:active.id+'.glb'})
+function metadata(){
+ const ref=modelRef()
+ if(active===bed)return {...selection().metadata,ref}
+ if(!parts&&!config)return {...active,ref,file:active.id+'.glb'}
  const bounds=new T.Box3().setFromObject(current,true),size=bounds.getSize(new T.Vector3())
- save(active.id+'.json',{id:active.id,unit:'m',dimensions:{width:size.x,height:size.y,depth:size.z},anchor:'floor-center',front:'+Z',up:'+Y',configUnit:'mm',config:config||parts,modules:components(),file:active.id+'.glb',allowedScaleAxes:[]})
-})
+ return {id:active.id,ref,unit:'m',dimensions:{width:size.x,height:size.y,depth:size.z},anchor:'floor-center',front:'+Z',up:'+Y',configUnit:'mm',config:config||parts,modules:components(),file:active.id+'.glb',allowedScaleAxes:[]}
+}
+on('json',()=>{const data=metadata();save(data.id+'.json',data)})
+on('copyId',()=>copyValue(modelRef()||JSON.stringify(metadata()),tell))
+on('shareItem',()=>shareCard({
+ capture:()=>stage.capture(),
+ name:active===bed?bed.title:active.title||active.name,
+ metadata:metadata(), save,tell
+}))
+on('shareBoard',()=>shareCard({capture:map.capture,save,tell}))
+function fromHash(){
+ const id=new URLSearchParams(location.hash.slice(1)).get('model')
+ if(!id)return
+ const item=byId(id)
+ if(!item){tell('未找到这个模型 ID');return}
+ return openRecord(item)
+}
 map.set(all,look).then(async()=>{
- markBoard()
  const zone=({'#tea':'茶酒空间','#appliances':'咖啡与餐具','#islands':'岛台','#classics':'经典桌椅','#mid':'中定柜','#basic':'基础柜','#units':'柜体单元','#custom':'高定柜','#doors':'门型','#curtains':'窗帘','#bed':'卧室'})[location.hash]
  fly(Math.max(0,zones.findIndex(([label])=>label===zone)),true)
  $('loading').hidden=true;$('sheet').inert=false
+ window.addEventListener('hashchange',fromHash)
+ await fromHash()
  if(location.hash==='#motion'){
    await open(all.find(m=>m.id==='island-2400'))
    stage.motion.demo()

@@ -1,12 +1,20 @@
 # loong-model · 住宅交互白模库
 
-在同一张看板上选家具，点进单品旋转查看，试开柜门、抽屉和窗帘。选好尺寸与组合后，可以导出 GLB 和 JSON。
+[![loong-model 住宅交互白模库 · 将这张图片发给你的 Agent](images/loong-model.png)](https://github.com/Wangtielong/loong-model/releases/latest/download/loong-model.png)
 
-**[下载离线看板](https://github.com/Wangtielong/loong-model/releases/latest/download/loong-model-viewer.zip)**　·　**[下载模型与 Skill](https://github.com/Wangtielong/loong-model/releases/latest/download/loong-model.zip)**　·　[查看版本](https://github.com/Wangtielong/loong-model/releases)
+**[下载离线看板](https://github.com/Wangtielong/loong-model/releases/latest/download/loong-model-viewer.zip)**　·　**[下载模型与 Skill](https://github.com/Wangtielong/loong-model/releases/latest/download/loong-model.zip)**　·　[保存分享卡](https://github.com/Wangtielong/loong-model/releases/latest/download/loong-model.png)
 
-![loong-model 住宅白模看板，按真实比例陈列沙发、桌椅、柜体、岛台与灯具](images/board.png)
+在同一张看板上选家具，转到喜欢的角度，试开柜门和抽屉。选好尺寸与组合后，可以分享单品图片、导出 GLB 和 JSON。
 
-## 先试一件
+## 将这张图片发给你的 Agent
+
+把上方分享卡交给能下载文件、操作本机的 Agent，告诉它「帮我加载 loong-model」。首次加载时，它会问「要现在打开白模看板吗？」答「是」，就会用默认浏览器在本地打开。
+
+**给 Agent**　用户要求加载本库时，请下载上方 `loong-model.zip` 并解压，先读 [SKILL.md](SKILL.md)。用户同意打开后，在解压目录运行 `node open.mjs`。仅下载文件不会启动程序。
+
+## 直接看模型
+
+![按真实比例陈列的沙发、桌椅、柜体、岛台与灯具](images/board.png)
 
 解压看板，双击 `index.html`，使用支持 WebGL 2 的浏览器打开。模型和渲染代码都在本地，无需安装 Blender、Node.js 或启动服务器。
 
@@ -21,19 +29,24 @@
   <img width="49%" src="images/bed-pair.png" alt="同一款床独立选配床头柜">
 </p>
 
+## 把一件家具发给 Agent
+
+点单品名称下方的编号即可复制，例如 `loong-model:sofa-double`。把它粘贴到看板搜索框或发给 Agent，都能找到同一件模型。
+
+改过尺寸或选配时，点「分享图片」→「保存图片」，把 **PNG 原文件** 发给 Agent。[这张衣柜图](images/wardrobe.png)记录了 2.4 米总宽和五列单元。压缩转发或截图可能丢失配置，图上的编号仍能定位基础款。
+
 ## 用在自己的项目里
 
 **438 个 GLB** 包括 264 个主库文件和 174 个柜体文件，含不同尺寸规格。床的三个宽度共用一个位置，看板共展示 436 项。249 个文件带有可动部件，共 1,084 项独立操作。
 
-需要全部 GLB 时请下载上方的模型包。把模型包解压到本机，让能访问该目录的 Agent 读取 [SKILL.md](SKILL.md)。例如，可以让它查找符合尺寸的家具。
-
-> 帮我找一张 2.8 米宽的双人直排沙发，再找一组 2.4 米宽的橱柜。列出尺寸、文件位置和可动部件数量。
-
-也可以打开终端，在解压目录运行以下命令。检索只读取索引，无需安装依赖。
+解压模型与 Skill 包后，在该目录使用 Node.js 22 或更新版本，无需安装依赖。
 
 ```sh
+node open.mjs loong-model:sofa-double
+node lookup.mjs --id loong-model:sofa-double
+node lookup.mjs --image "./我的衣柜.png"
 node lookup.mjs 直排沙发 双人
-node lookup.mjs kitchen-2400
+node lookup.mjs --list
 node freeze.mjs
 ```
 

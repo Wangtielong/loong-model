@@ -32,7 +32,7 @@ await runBoard(async({p,click,ready,map,inventory,pic,open,download,json,cabinet
  const goto=async name=>{
    await click('zonesToggle');await p.locator('#cats').getByRole('button',{name,exact:true}).click();await map()
  }
- assert.equal(await p.locator('header select').count(),1)
+ assert.equal(await p.locator('header select,aside textarea').count(),0)
  for(const id of ['isle-span','form-loop','design-tea','home-hinged']){
    const query=records.find(m=>m.id===id).name
    await p.fill('#query',query);await map()

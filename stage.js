@@ -183,7 +183,7 @@ export function createStage(canvas,onPick) {
   renderer.setClearColor(0,0);
   let model=null,dimensions=null,geometries=new Set(),width=0,height=0;
   let frameId,delay,step=0,dirty=true;
-  function draw(){
+  function draw(print=false){
     if(!model || !width || !height || context.isContextLost())return;
     if(interactive){
       stable.draw(dirty)
@@ -210,6 +210,7 @@ export function createStage(canvas,onPick) {
     output.uniforms.frame.value=dest.texture;
     renderer.render(screen,screenCam);
     step++;
+    if(print===true)return;
     if(step===1)delay=setTimeout(()=>frameId=requestAnimationFrame(draw),135);
     else if(step<steps)frameId=requestAnimationFrame(draw);
     else view.dataset.ready='1';
@@ -324,5 +325,28 @@ export function createStage(canvas,onPick) {
   orbit.addEventListener('change',fit);
   view.addEventListener('webglcontextrestored',()=>{dirty=true;resize();});
   resize();
-  return {setModel,reset,front,motion,top:()=>pointCamera(new T.Vector3(0,16,.0001))};
+  // Render directly into the poster at a fixed aspect ratio. Keep the
+  // orientation and joint angles but fit the entire object, even on phones.
+  function capture(){
+    if(!model||context.isContextLost())throw Error('模型尚未就绪')
+    const zoom=camera.zoom
+    const image=document.createElement('canvas')
+    image.width=1440;image.height=1120
+    try{
+      width=image.width;height=image.height
+      camera.zoom=.94
+      renderer.setSize(width,height,false)
+      renderer.getDrawingBufferSize(size)
+      if(!interactive)for(const target of targets)target.setSize(width,height)
+      fit();cancelAnimationFrame(frameId)
+      dirty=true
+      for(let n=0;n<(interactive?1:5);n++)draw(true)
+      image.getContext('2d').drawImage(view,0,0)
+    }finally{
+      camera.zoom=zoom
+      dirty=true;resize()
+    }
+    return image
+  }
+  return {setModel,reset,front,motion,capture,top:()=>pointCamera(new T.Vector3(0,16,.0001))};
 }

@@ -1,10 +1,34 @@
 # 住宅白模资产包
 
-给已有 Three.js / WebGL2 项目提供模型。解压后保留目录结构。使用项目现有的 Three.js，开发时以 0.183.2 验证。看板、截图和开发测试不需要装进 Skill。
+解压后保留目录结构。离线看板可以独立打开。在已有的 Three.js / WebGL2 项目中，只加载所选模型即可。开发时验证的 Three.js 版本为 0.183.2。
+
+## 用分享图找到模型
+
+**拿到原始单品 PNG**，先从终端读取图内配置。相对路径从当前工作目录计算。
+
+```sh
+node lookup.mjs --image "./我的衣柜.png"
+```
+
+- `items[0]` 对应本地索引中的基础款，`metadata.dimensions` 是图中方案的宽、高、深（米）。柜体按 `metadata.modules` 交给 `assemble` 复现，分列参数保存在 `metadata.config`（毫米）。床和床头柜的 ID 与位置见 `metadata.pieces`。
+- 自由组合柜返回 `ref: null`、`count: 0` 和配置，退出码仍为 0。它没有单独的预制 GLB。`bay-` 开头的派生单元由组装器生成。
+- 只读取本地 PNG（最大 32 MiB）里的 `loong-model` 未压缩 iTXt 字段（最大 64 KiB）。仅采用校验后的配置，文件路径取自本地索引。参数、文件或数据无效时退出码为 2。截图或转发后的图片若缺少该字段，会返回 `NO_METADATA`，退出码为 3。
+
+**只有可见标识**，读取图上的完整文字，例如 `loong-model:sofa-double`。前缀后的 `sofa-double` 是模型 ID。仅凭标识可取回基础款。要复现自行调整的尺寸和组合，请使用原图或导出的 JSON。
+
+```sh
+node lookup.mjs --id loong-model:sofa-double
+```
+
+命中时读取 `items[0]`。其中 `ref` 是完整标识，`file` 是相对包根目录的路径（本例为 `models/sofa-double.glb`），`dimensions` 以 `unit` 为单位，`actions` 是可动项数。精确匹配失败返回 `{"count":0,"items":[],"error":"NOT_FOUND"}`，退出码为 1。请核对图上的标识，避免误用相似款。
+
+- `--id` 也接受裸 ID。直接运行 `node lookup.mjs loong-model:sofa-double` 同样精确匹配。Node.js 项目可从 [lookup.mjs](lookup.mjs) 导入 `findModel(ref)`，未命中返回 `undefined`。
+- `node lookup.mjs --list` 返回全部条目。按关键词检索可用 `node lookup.mjs 中定 衣帽`、`node lookup.mjs 岛台` 或 `node lookup.mjs form-loop`。关键词取交集，返回总匹配数和最多 12 个条目。关键词与 ID 检索只读两份 JSON，无需安装依赖。
+- 无法运行 Node.js 时，在 [主库](catalog.json) 和 [单元库](units/catalog.json) 中按原始 `id` 查询。两份原始索引的 `file` 都相对各自所在文件夹。
+
+## 加载与组合
 
 - 只需静态模型时，用 GLTFLoader 加载匹配的 GLB。无需执行生成器。
-- 如果有 Node，可以用 `node lookup.mjs 中定 衣帽`、`node lookup.mjs 岛台` 或 `node lookup.mjs form-loop` 检索。检索只读两份 JSON，返回最多 12 个条目和总匹配数。输出中的 file 相对本目录。
-- 直接读索引时，catalog.json 的 file 相对本目录，units/catalog.json 的 file 相对 units 目录。两份原始索引均以自身文件夹为基准。
 - 单位为米，Y 向上，正面为 +Z，原点在支撑面中心。落地、台面、墙面和吊装要按 placement、baseHeight 与房间标高定位。固定模型按实际外包选型，避免单轴缩放。床宽按床垫标称尺寸选择，组合时可用 bed-set.js。
 - 参数柜体以毫米输入。把独立单元的 id、width、height、depth、base 和可选的 stack 传给 units.js 的 assemble。调整支持换门型的单元时，将门型键传给单元配置的 front，例如 reed。索引的 front 值 +Z 表示朝向，默认门型键见 defaultFront。整组高定保留其构成。组合默认背面靠齐，叠放取前件顶标高与最小安装标高的较大者。
 - 相同家具建议缓存一次，再进行多次实例化。模型尺寸用于住宅布局和空间推敲，下单前需按实物规格复核。

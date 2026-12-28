@@ -15,7 +15,8 @@ common = ['LICENSE', 'NOTICE.md', 'THREE-LICENSE.txt']
 data = json.loads((root / 'models.lock.json').read_text())
 scripts = ('kinematics casework atelier units home-units service-units modules wet '
            'geometry options bed-set collection-cabinets collection-special').split()
-runtime = [*common, 'SKILL.md', 'RUNTIME.md', 'lookup.mjs', 'freeze.mjs',
+runtime = [*common, 'AGENTS.md', 'SKILL.md', 'RUNTIME.md', 'lookup.mjs', 'freeze.mjs',
+           'open.mjs', 'viewer.mjs', 'viewer.tpl', 'pack.mjs',
            'models.lock.json', *data['files'], *(s + '.js' for s in scripts)]
 for name in scripts:
     for dep in re.findall(r"""from\s*['"]\./([^'"]+)['"]""", (root / (name + '.js')).read_text()):
@@ -31,7 +32,7 @@ def package(name, entries):
             runtime_meta = {k: meta[k] for k in ['name', 'version', 'type', 'private', 'dependencies']}
             entries = [*entries, 'package.json']
         for path in sorted(entries):
-            f = root / path
+            f = (out if path == 'viewer.tpl' else root) / path
             if f.is_symlink() or not f.resolve().is_relative_to(root):
                 raise ValueError(path)
             info = ZipInfo(name + '/' + path)
@@ -42,6 +43,8 @@ def package(name, entries):
     with ZipFile(temp) as z:
         if z.testzip() or len(set(z.namelist())) != len(entries):
             raise ValueError('Archive check failed')
+    if name == 'loong-model' and temp.stat().st_size >= 20_000_000:
+        raise ValueError('Skill archive must be under 20 MB')
     temp.replace(target)
     print(name, target.stat().st_size, 'bytes')
     return target

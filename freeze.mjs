@@ -24,4 +24,4 @@ for (const [prefix,dir] of [['','models/'],['units/','units/']]) {
 }
 assert.equal(Object.keys(lock.files).length,ids.size+2)
 assert.deepEqual([ids.size,moving,actions],[lock.count,lock.moving,lock.actions])
-console.log('loong-model',lock.version,ids.size,'GLB,',moving,'interactive,',actions,'controls. SHA-256 OK.')
+console.log('loong-model GLB snapshot',lock.version,ids.size,'GLB,',moving,'interactive,',actions,'controls. SHA-256 OK.')
