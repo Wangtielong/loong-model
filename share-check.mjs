@@ -6,9 +6,33 @@ import {pathToFileURL} from 'node:url'
 
 await runBoard(async({p,click,ready,map,open,json,download,cabinet,pic,dir})=>{
  const share=async (label,ref,button='shareItem')=>{
+   // Check what the offline canvas actually draws, independently of PNG metadata.
+   await p.evaluate(()=>{
+     const proto=CanvasRenderingContext2D.prototype
+     const {fillText,fill}=proto
+     const labels=[]
+     let marks=0
+     proto.fillText=function(value,...args){
+       if(this.canvas.width===1440 && this.canvas.height===1560)labels.push(value)
+       return fillText.call(this,value,...args)
+     }
+     proto.fill=function(...args){
+       if(this.canvas.width===1440 && this.canvas.height===1560 && args[0] instanceof Path2D)marks++
+       return fill.apply(this,args)
+     }
+     window.readSharePrint=()=>{
+       Object.assign(proto,{fillText,fill})
+       delete window.readSharePrint
+       return {labels,marks}
+     }
+   })
    await click(button)
    await p.locator('#shareDialog[open] #poster:not([hidden])').waitFor({timeout:18000})
    await p.locator('#poster').evaluate(i=>i.decode())
+   const {labels,marks}=await p.evaluate(()=>window.readSharePrint())
+   assert.deepEqual(labels.slice(-2),['将这张图片发给你的 Agent','Wangtielong/loong-model'])
+   assert.doesNotMatch(labels.join(' '),/github|https?:|www\.|\.[a-z]{2,}\b/i)
+   assert.equal(marks,1,'Missing or duplicated repository icon')
    const bounds=await p.locator('#shareDialog').boundingBox()
    assert(bounds.x>=0 && bounds.width<=p.viewportSize().width)
    await pic('share-'+label)
